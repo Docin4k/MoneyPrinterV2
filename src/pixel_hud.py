@@ -105,9 +105,11 @@ def box(layer, x0, y0, x1, y1, border, fill_alpha=0.82, width=2):
 def title_layout(title):
     """Pick the biggest title size that fits in three lines."""
     inner = HW - 2 * MARGIN - 20
+    longest = max((len(w) for w in title.split()), default=0)
     for scale, most in ((4, 3), (3, 4), (2, 5)):
         lines = _lines(title, scale, inner)
-        if len(lines) <= most:
+        # Every line must fit, including a single long word like GIGANOTOSAURUS
+        if len(lines) <= most and longest * 6 * scale - scale <= inner:
             return scale, lines
     return 2, _lines(title, 2, inner)[:4]
 
