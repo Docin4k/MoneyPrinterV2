@@ -1,0 +1,38 @@
+{
+  "topic": "The Big Dipper isn't a constellation",
+  "script": "The Big Dipper is not actually a constellation. It is a pattern of seven stars inside the larger constellation Ursa Major, the Great Bear. A star pattern like this is called an asterism. Two of its stars point toward Polaris, the North Star. Most of its stars are moving through space together as a group. Over tens of thousands of years, its shape will slowly change. Follow WonderBytes for more facts that sound fake but are true.",
+  "title": "The Big Dipper Isn't a Constellation #BigDipper #SpaceFacts #Shorts",
+  "description": "The Big Dipper is an asterism, a pattern of seven stars within the constellation Ursa Major.\n\nFollow WonderBytes for more facts that sound fake but are true.\n\n#BigDipper #Stars #Astronomy #ScienceFacts #Shorts",
+  "last_sentence_is_cta": true,
+  "scenes": [
+    {
+      "scene": "starfield"
+    },
+    {
+      "scene": "starfield"
+    },
+    {
+      "scene": "nebula"
+    },
+    {
+      "scene": "starfield"
+    },
+    {
+      "scene": "galaxy"
+    },
+    {
+      "scene": "starfield"
+    },
+    {
+      "scene": "nebula"
+    }
+  ],
+  "music_style": "chill",
+  "stat": "IT IS PART OF THE GREAT BEAR",
+  "gauge": {
+    "label": "STARS",
+    "value": 7,
+    "max": 8,
+    "unit": ""
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "topic": "The first landing on a comet",
+  "script": "In 2014, a spacecraft landed on a comet for the first time. Europe's Rosetta mission dropped a small lander called Philae onto comet 67P. Its harpoons failed to fire, so it bounced and came to rest in a shadowy spot. With little sunlight for its solar panels, it ran out of power after about 60 hours. The comet is about 4 kilometers across and shaped a bit like a rubber duck. In 2016, Rosetta ended its mission by gently crashing into the comet. Follow WonderBytes for more facts that sound fake but are true.",
+  "title": "We Landed on a Comet in 2014 #Comet #SpaceFacts #Shorts",
+  "description": "In 2014 the Philae lander bounced onto comet 67P, the first landing on a comet.\n\nFollow WonderBytes for more facts that sound fake but are true.\n\n#Comet #Rosetta #Space #SpaceFacts #Shorts",
+  "last_sentence_is_cta": true,
+  "scenes": [
+    {
+      "scene": "comet"
+    },
+    {
+      "scene": "rocket"
+    },
+    {
+      "scene": "comet"
+    },
+    {
+      "scene": "asteroids"
+    },
+    {
+      "scene": "comet"
+    },
+    {
+      "scene": "comet"
+    },
+    {
+      "scene": "starfield"
+    }
+  ],
+  "music_style": "space ambient",
+  "stat": "IT BOUNCED BEFORE IT STOPPED",
+  "gauge": {
+    "label": "BATTERY",
+    "value": 60,
+    "max": 72,
+    "unit": "HRS"
+  }
+}

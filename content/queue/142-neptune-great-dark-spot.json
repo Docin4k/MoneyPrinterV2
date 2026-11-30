@@ -1,0 +1,40 @@
+{
+  "topic": "Neptune's vanishing storm",
+  "script": "In 1989, Voyager 2 spotted a giant dark storm on Neptune. It was nicknamed the Great Dark Spot, and it was roughly as wide as Earth. When the Hubble Space Telescope looked again in 1994, it was gone. Since then, new dark spots have appeared and faded away. Bright white clouds, likely of methane ice, often drift beside them. Voyager 2 is still the only spacecraft ever to visit Neptune. Follow WonderBytes for more facts that sound fake but are true.",
+  "title": "Neptune's Giant Storm Vanished #Neptune #SpaceFacts #Shorts",
+  "description": "Voyager 2 found an Earth-sized storm on Neptune in 1989, but by 1994 Hubble found it had vanished.\n\nFollow WonderBytes for more facts that sound fake but are true.\n\n#Neptune #Voyager #Planets #ScienceFacts #Shorts",
+  "last_sentence_is_cta": true,
+  "scenes": [
+    {
+      "scene": "planet",
+      "preset": "neptune"
+    },
+    {
+      "scene": "planet",
+      "preset": "neptune",
+      "radius": 80,
+      "y": 225
+    },
+    {
+      "scene": "telescope"
+    },
+    {
+      "scene": "planet",
+      "preset": "neptune",
+      "radius": 45,
+      "y": 200
+    },
+    {
+      "scene": "planet",
+      "preset": "neptune"
+    },
+    {
+      "scene": "rocket"
+    },
+    {
+      "scene": "galaxy"
+    }
+  ],
+  "music_style": "waltz",
+  "stat": "SPOTTED BY VOYAGER 2 IN 1989"
+}

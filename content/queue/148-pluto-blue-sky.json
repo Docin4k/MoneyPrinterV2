@@ -1,0 +1,44 @@
+{
+  "topic": "Pluto has blue skies",
+  "script": "Pluto has blue skies. NASA's New Horizons photographed a blue haze around it in 2015. The haze is made of tiny particles formed when sunlight breaks apart methane and nitrogen. Like the air on Earth, those particles scatter blue light. Pluto's thin air is mostly nitrogen, like ours, but bitterly cold. It also has mountains of water ice about as tall as the Rockies. Follow WonderBytes for more facts that sound fake but are true.",
+  "title": "Pluto Has Blue Skies #Pluto #SpaceFacts #Shorts",
+  "description": "New Horizons found a blue haze around Pluto in 2015, made of tiny particles that scatter blue light.\n\nFollow WonderBytes for more facts that sound fake but are true.\n\n#Pluto #NewHorizons #Space #ScienceFacts #Shorts",
+  "last_sentence_is_cta": true,
+  "scenes": [
+    {
+      "scene": "planet",
+      "preset": "pluto"
+    },
+    {
+      "scene": "planet",
+      "preset": "pluto",
+      "radius": 80,
+      "y": 225
+    },
+    {
+      "scene": "planet",
+      "preset": "pluto",
+      "radius": 45,
+      "y": 200
+    },
+    {
+      "scene": "planet",
+      "preset": "earth"
+    },
+    {
+      "scene": "planet",
+      "preset": "pluto"
+    },
+    {
+      "scene": "planet",
+      "preset": "pluto",
+      "radius": 75,
+      "y": 215
+    },
+    {
+      "scene": "starfield"
+    }
+  ],
+  "music_style": "boss battle",
+  "stat": "SEEN BY NEW HORIZONS IN 2015"
+}

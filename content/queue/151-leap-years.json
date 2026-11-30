@@ -1,0 +1,40 @@
+{
+  "topic": "Why we have leap years",
+  "script": "A year on Earth is not exactly 365 days. It takes about 365 and a quarter days for Earth to circle the Sun. That is why we add an extra day, February 29, almost every four years. Years ending in 00 skip the leap day unless they divide evenly by 400. That is why 2000 was a leap year, but 1900 was not. This rule was set up with the Gregorian calendar in 1582. Follow WonderBytes for more facts that sound fake but are true.",
+  "title": "Why We Have Leap Years #Earth #SpaceFacts #Shorts",
+  "description": "Earth takes about 365 and a quarter days to orbit the Sun, so we add a leap day almost every four years.\n\nFollow WonderBytes for more facts that sound fake but are true.\n\n#LeapYear #Earth #Calendar #ScienceFacts #Shorts",
+  "last_sentence_is_cta": true,
+  "scenes": [
+    {
+      "scene": "planet",
+      "preset": "earth"
+    },
+    {
+      "scene": "sun"
+    },
+    {
+      "scene": "planet",
+      "preset": "earth",
+      "radius": 80,
+      "y": 225
+    },
+    {
+      "scene": "planet",
+      "preset": "earth",
+      "radius": 45,
+      "y": 200
+    },
+    {
+      "scene": "sun"
+    },
+    {
+      "scene": "planet",
+      "preset": "earth"
+    },
+    {
+      "scene": "comet"
+    }
+  ],
+  "music_style": "music box",
+  "stat": "1900 WAS NOT A LEAP YEAR"
+}

@@ -1,0 +1,32 @@
+{
+  "topic": "The Oort cloud",
+  "script": "The solar system may be wrapped in a giant shell of icy objects called the Oort cloud. It could stretch out a light-year or more from the Sun. Nobody has ever seen it directly, because its objects are so small and far away. Scientists think it exists because of long-period comets that fall in from every direction. Some of those comets take thousands or even millions of years to orbit once. Voyager 1 would need hundreds of years just to reach its inner edge. Follow WonderBytes for more facts that sound fake but are true.",
+  "title": "The Solar System Is Wrapped in Ice #OortCloud #SpaceFacts #Shorts",
+  "description": "The Oort cloud is thought to be a vast shell of icy objects around the solar system, the home of long-period comets.\n\nFollow WonderBytes for more facts that sound fake but are true.\n\n#OortCloud #Comets #Space #ScienceFacts #Shorts",
+  "last_sentence_is_cta": true,
+  "scenes": [
+    {
+      "scene": "comet"
+    },
+    {
+      "scene": "starfield"
+    },
+    {
+      "scene": "asteroids"
+    },
+    {
+      "scene": "comet"
+    },
+    {
+      "scene": "comet"
+    },
+    {
+      "scene": "rocket"
+    },
+    {
+      "scene": "nebula"
+    }
+  ],
+  "music_style": "funk",
+  "stat": "NOBODY HAS EVER SEEN IT"
+}

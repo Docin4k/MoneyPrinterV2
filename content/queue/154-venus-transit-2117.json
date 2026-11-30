@@ -1,0 +1,33 @@
+{
+  "topic": "The next transit of Venus",
+  "script": "The next time Venus crosses in front of the Sun, as seen from Earth, will be in 2117. These transits come in pairs, eight years apart. The last pair happened in 2004 and 2012. After each pair, there is a gap of more than a century. In the 1700s, scientists traveled the world to time transits and work out the distance to the Sun. Never look straight at the Sun to see one, because it can damage your eyes. Follow WonderBytes for more facts that sound fake but are true.",
+  "title": "The Next Transit of Venus Is in 2117 #Venus #SpaceFacts #Shorts",
+  "description": "Transits of Venus come in pairs eight years apart; after 2004 and 2012, the next is in 2117.\n\nFollow WonderBytes for more facts that sound fake but are true.\n\n#Venus #Transit #Astronomy #ScienceFacts #Shorts",
+  "last_sentence_is_cta": true,
+  "scenes": [
+    {
+      "scene": "sun"
+    },
+    {
+      "scene": "planet",
+      "preset": "venus"
+    },
+    {
+      "scene": "sun"
+    },
+    {
+      "scene": "sun"
+    },
+    {
+      "scene": "telescope"
+    },
+    {
+      "scene": "sun"
+    },
+    {
+      "scene": "galaxy"
+    }
+  ],
+  "music_style": "adventure",
+  "stat": "THE LAST ONE WAS IN 2012"
+}

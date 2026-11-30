@@ -1,0 +1,44 @@
+{
+  "topic": "Earth's magnetic field has flipped",
+  "script": "Earth's magnetic field has flipped many times in its history. After a flip, a compass needle that pointed north would point south. The last full flip happened about 780,000 years ago. Scientists find the record frozen into volcanic rocks on the sea floor. Right now, the magnetic north pole is wandering across the Arctic by tens of kilometers a year. No one can predict exactly when the next flip will happen. Follow WonderBytes for more facts that sound fake but are true.",
+  "title": "Earth's Magnetic Field Has Flipped Before #Earth #SpaceFacts #Shorts",
+  "description": "Earth's magnetic field has reversed many times; the last full flip was about 780,000 years ago.\n\nFollow WonderBytes for more facts that sound fake but are true.\n\n#Earth #MagneticField #Space #ScienceFacts #Shorts",
+  "last_sentence_is_cta": true,
+  "scenes": [
+    {
+      "scene": "planet",
+      "preset": "earth"
+    },
+    {
+      "scene": "aurora"
+    },
+    {
+      "scene": "planet",
+      "preset": "earth",
+      "radius": 80,
+      "y": 225
+    },
+    {
+      "scene": "planet",
+      "preset": "lava"
+    },
+    {
+      "scene": "aurora"
+    },
+    {
+      "scene": "planet",
+      "preset": "earth"
+    },
+    {
+      "scene": "comet"
+    }
+  ],
+  "music_style": "music box",
+  "stat": "COMPASSES WOULD POINT SOUTH",
+  "gauge": {
+    "label": "LAST FLIP",
+    "value": 780000,
+    "max": 1000000,
+    "unit": "YRS"
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "topic": "Callisto, the crater-covered moon",
+  "script": "Jupiter's moon Callisto has one of the most heavily cratered surfaces in the solar system. It is almost as big as the planet Mercury. Its surface is thought to be around 4 billion years old, barely changed since then. Unlike Io and Europa, it is hardly heated by Jupiter's pull. Scientists think a salty ocean may still hide deep beneath its icy crust. Because it orbits outside Jupiter's worst radiation, it has been suggested as a future base. Follow WonderBytes for more facts that sound fake but are true.",
+  "title": "This Moon Is Covered in Craters #Callisto #SpaceFacts #Shorts",
+  "description": "Jupiter's moon Callisto is almost as big as Mercury and has one of the most heavily cratered surfaces in the solar system.\n\nFollow WonderBytes for more facts that sound fake but are true.\n\n#Callisto #Jupiter #Moons #ScienceFacts #Shorts",
+  "last_sentence_is_cta": true,
+  "scenes": [
+    {
+      "scene": "planet",
+      "preset": "moon"
+    },
+    {
+      "scene": "planet",
+      "preset": "moon",
+      "radius": 80,
+      "y": 225
+    },
+    {
+      "scene": "asteroids"
+    },
+    {
+      "scene": "planet",
+      "preset": "jupiter"
+    },
+    {
+      "scene": "planet",
+      "preset": "ice"
+    },
+    {
+      "scene": "planet",
+      "preset": "moon",
+      "radius": 45,
+      "y": 200
+    },
+    {
+      "scene": "nebula"
+    }
+  ],
+  "music_style": "chill",
+  "stat": "ALMOST AS BIG AS MERCURY",
+  "gauge": {
+    "label": "AGE",
+    "value": 4,
+    "max": 4.6,
+    "unit": "BN YRS"
+  }
+}

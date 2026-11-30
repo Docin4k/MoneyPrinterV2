@@ -1,0 +1,38 @@
+{
+  "topic": "Webb sees galaxies from the dawn of time",
+  "script": "The James Webb Space Telescope has seen galaxies from when the universe was very young. In 2024, astronomers confirmed one from about 290 million years after the Big Bang. Its light traveled for more than 13 billion years to reach us. Webb can see that far back because it detects infrared light. Early galaxies like this one seem brighter than many scientists expected. Each discovery helps show how the first stars and galaxies formed. Follow WonderBytes for more facts that sound fake but are true.",
+  "title": "Webb Saw a Galaxy From the Dawn of Time #JWST #SpaceFacts #Shorts",
+  "description": "In 2024 Webb confirmed a galaxy seen as it was about 290 million years after the Big Bang.\n\nFollow WonderBytes for more facts that sound fake but are true.\n\n#JWST #Galaxies #Space #ScienceFacts #Shorts",
+  "last_sentence_is_cta": true,
+  "scenes": [
+    {
+      "scene": "telescope"
+    },
+    {
+      "scene": "galaxy"
+    },
+    {
+      "scene": "galaxy"
+    },
+    {
+      "scene": "telescope"
+    },
+    {
+      "scene": "nebula"
+    },
+    {
+      "scene": "galaxy"
+    },
+    {
+      "scene": "galaxy"
+    }
+  ],
+  "music_style": "waltz",
+  "stat": "290 MILLION YEARS AFTER THE BIG BANG",
+  "gauge": {
+    "label": "LIGHT AGE",
+    "value": 13,
+    "max": 14,
+    "unit": "BN YRS"
+  }
+}

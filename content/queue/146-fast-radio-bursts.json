@@ -1,0 +1,32 @@
+{
+  "topic": "Mystery radio flashes",
+  "script": "Space is full of mysterious radio flashes that last only a few thousandths of a second. They are called fast radio bursts, and the first was reported in 2007. Most come from galaxies far beyond our own. In a split second, one burst can release as much energy as the Sun gives off in days. In 2020, one was traced to a magnetar inside our own galaxy. Scientists think magnetars cause at least some of them, but many remain a mystery. Follow WonderBytes for more facts that sound fake but are true.",
+  "title": "Mystery Radio Flashes From Deep Space #FastRadioBursts #SpaceFacts #Shorts",
+  "description": "Fast radio bursts are millisecond flashes from distant galaxies; in 2020 one was traced to a magnetar in our galaxy.\n\nFollow WonderBytes for more facts that sound fake but are true.\n\n#FastRadioBursts #Magnetar #Space #ScienceFacts #Shorts",
+  "last_sentence_is_cta": true,
+  "scenes": [
+    {
+      "scene": "pulsar"
+    },
+    {
+      "scene": "telescope"
+    },
+    {
+      "scene": "galaxy"
+    },
+    {
+      "scene": "pulsar"
+    },
+    {
+      "scene": "pulsar"
+    },
+    {
+      "scene": "nebula"
+    },
+    {
+      "scene": "galaxy"
+    }
+  ],
+  "music_style": "adventure",
+  "stat": "FIRST REPORTED IN 2007"
+}

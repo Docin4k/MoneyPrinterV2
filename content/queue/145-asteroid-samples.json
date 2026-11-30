@@ -1,0 +1,38 @@
+{
+  "topic": "We brought asteroid dust home",
+  "script": "Spacecraft have brought pieces of asteroids back to Earth. Japan's Hayabusa2 returned samples from asteroid Ryugu in 2020. NASA's OSIRIS-REx dropped off samples from asteroid Bennu in 2023. The Bennu capsule held about 120 grams of rock and dust. Scientists found amino acids, some of the building blocks of life, in the Bennu samples. Rocks like these have barely changed since the solar system formed. Follow WonderBytes for more facts that sound fake but are true.",
+  "title": "We Brought Asteroid Dust Back to Earth #Asteroid #SpaceFacts #Shorts",
+  "description": "Hayabusa2 and OSIRIS-REx brought asteroid samples to Earth, and Bennu's contained amino acids.\n\nFollow WonderBytes for more facts that sound fake but are true.\n\n#Asteroid #OSIRISREx #Space #SpaceFacts #Shorts",
+  "last_sentence_is_cta": true,
+  "scenes": [
+    {
+      "scene": "asteroids"
+    },
+    {
+      "scene": "rocket"
+    },
+    {
+      "scene": "asteroids"
+    },
+    {
+      "scene": "asteroids"
+    },
+    {
+      "scene": "nebula"
+    },
+    {
+      "scene": "asteroids"
+    },
+    {
+      "scene": "nebula"
+    }
+  ],
+  "music_style": "funk",
+  "stat": "BENNU SAMPLES LANDED IN 2023",
+  "gauge": {
+    "label": "BENNU",
+    "value": 120,
+    "max": 150,
+    "unit": "G"
+  }
+}

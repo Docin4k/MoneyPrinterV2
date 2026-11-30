@@ -1,0 +1,43 @@
+{
+  "topic": "Earth is closest to the Sun in January",
+  "script": "Earth is closest to the Sun in early January. That is winter in the Northern Hemisphere. Seasons are not caused by our distance from the Sun. They come from Earth's tilt, about 23 and a half degrees. When your half of Earth tilts toward the Sun, sunlight hits it more directly, and it is summer. In early July, Earth is about 5 million kilometers farther from the Sun than in January. Follow WonderBytes for more facts that sound fake but are true.",
+  "title": "Earth Is Closest to the Sun in January #Earth #SpaceFacts #Shorts",
+  "description": "Earth is nearest the Sun in early January; seasons come from Earth's tilt, not its distance.\n\nFollow WonderBytes for more facts that sound fake but are true.\n\n#Earth #Seasons #Sun #ScienceFacts #Shorts",
+  "last_sentence_is_cta": true,
+  "scenes": [
+    {
+      "scene": "planet",
+      "preset": "earth"
+    },
+    {
+      "scene": "aurora"
+    },
+    {
+      "scene": "sun"
+    },
+    {
+      "scene": "planet",
+      "preset": "earth",
+      "radius": 80,
+      "y": 225
+    },
+    {
+      "scene": "sun"
+    },
+    {
+      "scene": "planet",
+      "preset": "earth"
+    },
+    {
+      "scene": "starfield"
+    }
+  ],
+  "music_style": "space ambient",
+  "stat": "SEASONS COME FROM THE TILT",
+  "gauge": {
+    "label": "TILT",
+    "value": 23.5,
+    "max": 90,
+    "unit": "DEG"
+  }
+}

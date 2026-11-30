@@ -1,0 +1,40 @@
+{
+  "topic": "Astronauts lose bone in space",
+  "script": "In space, astronauts can lose about 1 percent of the bone in their hips and legs each month. Without gravity, bones and muscles do not have to work to hold the body up. To fight this, astronauts exercise about two hours every day. They use treadmills with harnesses and special weightlifting machines. Back on Earth, it can take years for their bones to fully recover. Solving this will matter a lot for long trips to Mars. Follow WonderBytes for more facts that sound fake but are true.",
+  "title": "Astronauts Lose Bone in Space #Astronauts #SpaceFacts #Shorts",
+  "description": "Without gravity, astronauts can lose about 1 percent of hip and leg bone a month, so they exercise two hours a day.\n\nFollow WonderBytes for more facts that sound fake but are true.\n\n#Astronauts #ISS #Space #SpaceFacts #Shorts",
+  "last_sentence_is_cta": true,
+  "scenes": [
+    {
+      "scene": "orbit"
+    },
+    {
+      "scene": "orbit"
+    },
+    {
+      "scene": "orbit"
+    },
+    {
+      "scene": "orbit"
+    },
+    {
+      "scene": "planet",
+      "preset": "earth"
+    },
+    {
+      "scene": "planet",
+      "preset": "mars"
+    },
+    {
+      "scene": "comet"
+    }
+  ],
+  "music_style": "march",
+  "stat": "2 HOURS OF EXERCISE A DAY",
+  "gauge": {
+    "label": "PER MONTH",
+    "value": 1,
+    "max": 2,
+    "unit": "%"
+  }
+}
