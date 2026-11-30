@@ -1,0 +1,38 @@
+{
+  "topic": "Hallucigenia was drawn upside down",
+  "script": "Hallucigenia was first drawn upside down and backwards. It lived about 500 million years ago in the Cambrian seas. Its fossils come from the Burgess Shale in Canada. Scientists first thought its spines were legs and its legs were tentacles on its back. Later fossils showed it walked on soft legs with its spines pointing up. In 2015, researchers finally worked out which end was its head. Follow DinoBytes for more prehistoric facts.",
+  "title": "This Animal Was Drawn Upside Down #Hallucigenia #Prehistoric #Shorts",
+  "description": "Hallucigenia, a 500 million year old animal from the Burgess Shale, was first reconstructed upside down and backwards.\n\nFollow DinoBytes for more prehistoric facts.\n\n#Hallucigenia #Cambrian #Prehistoric #DinoFacts #Shorts",
+  "last_sentence_is_cta": true,
+  "scenes": [
+    {
+      "scene": "cambrian"
+    },
+    {
+      "scene": "cambrian"
+    },
+    {
+      "scene": "fossil"
+    },
+    {
+      "scene": "cambrian"
+    },
+    {
+      "scene": "cambrian"
+    },
+    {
+      "scene": "cambrian"
+    },
+    {
+      "scene": "pterosaur"
+    }
+  ],
+  "music_style": "march",
+  "stat": "ITS HEAD WAS FOUND IN 2015",
+  "gauge": {
+    "label": "AGE",
+    "value": 500,
+    "max": 600,
+    "unit": "M YRS"
+  }
+}

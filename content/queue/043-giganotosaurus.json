@@ -1,0 +1,40 @@
+{
+  "topic": "Giganotosaurus never met T. rex",
+  "script": "Giganotosaurus was one of the biggest meat-eating dinosaurs, about the size of T. rex. It may have reached around 12 to 13 meters long. Its fossils were found in Argentina in 1993 by an amateur fossil hunter. It lived around 98 million years ago, about 30 million years before T. rex. So the two giants never met. It was more lightly built than T. rex, with narrower, blade-like teeth for slicing. Follow DinoBytes for more prehistoric facts.",
+  "title": "Giganotosaurus Never Met T. rex #Giganotosaurus #Dinosaurs #Shorts",
+  "description": "Giganotosaurus rivaled T. rex in size but lived about 30 million years earlier, in what is now Argentina.\n\nFollow DinoBytes for more prehistoric facts.\n\n#Giganotosaurus #Dinosaurs #Paleontology #DinoFacts #Shorts",
+  "last_sentence_is_cta": true,
+  "scenes": [
+    {
+      "scene": "trex",
+      "mood": "dusk"
+    },
+    {
+      "scene": "trex"
+    },
+    {
+      "scene": "fossil"
+    },
+    {
+      "scene": "volcano"
+    },
+    {
+      "scene": "trex",
+      "mood": "dusk"
+    },
+    {
+      "scene": "trex"
+    },
+    {
+      "scene": "fossil"
+    }
+  ],
+  "music_style": "explorer",
+  "stat": "FOUND IN ARGENTINA IN 1993",
+  "gauge": {
+    "label": "LENGTH",
+    "value": 13,
+    "max": 15,
+    "unit": "M"
+  }
+}

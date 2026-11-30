@@ -1,0 +1,39 @@
+{
+  "topic": "A giant feathered tyrannosaur",
+  "script": "A relative of T. rex was covered in feathers. Yutyrannus was described from fossils found in China in 2012. It grew to about 9 meters long. That makes it the largest known animal with direct evidence of feathers. Its feathers were simple and fluffy, more like down than flight feathers. They may have kept it warm in a cool climate. Follow DinoBytes for more prehistoric facts.",
+  "title": "A Giant Feathered Tyrannosaur #Yutyrannus #Dinosaurs #Shorts",
+  "description": "Yutyrannus, a 9 meter tyrannosaur relative from China, is the largest known animal with direct evidence of feathers.\n\nFollow DinoBytes for more prehistoric facts.\n\n#Yutyrannus #FeatheredDinosaurs #Dinosaurs #DinoFacts #Shorts",
+  "last_sentence_is_cta": true,
+  "scenes": [
+    {
+      "scene": "trex"
+    },
+    {
+      "scene": "fossil"
+    },
+    {
+      "scene": "trex"
+    },
+    {
+      "scene": "trex"
+    },
+    {
+      "scene": "raptor"
+    },
+    {
+      "scene": "trex",
+      "mood": "dusk"
+    },
+    {
+      "scene": "fossil"
+    }
+  ],
+  "music_style": "adventure",
+  "stat": "DESCRIBED IN 2012",
+  "gauge": {
+    "label": "LENGTH",
+    "value": 9,
+    "max": 12,
+    "unit": "M"
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "topic": "Maiasaura, the good mother lizard",
+  "script": "Maiasaura's name means good mother lizard. In 1978, scientists in Montana found a huge nesting ground full of its eggs and babies. Young found in the nests were too weak to leave, suggesting parents brought them food. The nests were spaced roughly one adult's body length apart. It was a duck-billed plant-eater about 9 meters long. It is the state fossil of Montana. Follow DinoBytes for more prehistoric facts.",
+  "title": "The Dinosaur Called Good Mother #Maiasaura #Dinosaurs #Shorts",
+  "description": "Maiasaura nesting grounds found in Montana in 1978 suggest these dinosaurs cared for their babies.\n\nFollow DinoBytes for more prehistoric facts.\n\n#Maiasaura #DinosaurEggs #Dinosaurs #DinoFacts #Shorts",
+  "last_sentence_is_cta": true,
+  "scenes": [
+    {
+      "scene": "eggs"
+    },
+    {
+      "scene": "eggs"
+    },
+    {
+      "scene": "eggs"
+    },
+    {
+      "scene": "sauropod"
+    },
+    {
+      "scene": "eggs"
+    },
+    {
+      "scene": "fossil"
+    },
+    {
+      "scene": "pterosaur"
+    }
+  ],
+  "music_style": "march",
+  "stat": "FOUND IN MONTANA IN 1978",
+  "gauge": {
+    "label": "LENGTH",
+    "value": 9,
+    "max": 12,
+    "unit": "M"
+  }
+}

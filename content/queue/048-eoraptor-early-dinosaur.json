@@ -1,0 +1,38 @@
+{
+  "topic": "Eoraptor, one of the first dinosaurs",
+  "script": "Some of the very first dinosaurs were only about the size of a dog. Eoraptor lived about 231 million years ago in what is now Argentina. It was only about 1 meter long. Its name means dawn thief. It walked on two legs and may have eaten both plants and small animals. Dinosaurs started out small and only later grew into giants. Follow DinoBytes for more prehistoric facts.",
+  "title": "One of the First Dinosaurs Was 1 Meter Long #Eoraptor #Dinosaurs #Shorts",
+  "description": "Eoraptor, one of the earliest known dinosaurs, was only about 1 meter long and lived about 231 million years ago.\n\nFollow DinoBytes for more prehistoric facts.\n\n#Eoraptor #Dinosaurs #Paleontology #DinoFacts #Shorts",
+  "last_sentence_is_cta": true,
+  "scenes": [
+    {
+      "scene": "raptor"
+    },
+    {
+      "scene": "volcano"
+    },
+    {
+      "scene": "raptor"
+    },
+    {
+      "scene": "raptor"
+    },
+    {
+      "scene": "raptor"
+    },
+    {
+      "scene": "sauropod"
+    },
+    {
+      "scene": "volcano"
+    }
+  ],
+  "music_style": "primeval",
+  "stat": "ITS NAME MEANS DAWN THIEF",
+  "gauge": {
+    "label": "LENGTH",
+    "value": 1,
+    "max": 2,
+    "unit": "M"
+  }
+}

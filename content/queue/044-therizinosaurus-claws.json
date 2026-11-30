@@ -1,0 +1,38 @@
+{
+  "topic": "Therizinosaurus and its giant claws",
+  "script": "Therizinosaurus had some of the longest claws of any animal ever. The bony core of each claw could be about 50 centimeters long. Despite those claws, it was probably a plant-eater. It may have used them to pull down branches or defend itself. When its claws were first found in Mongolia in the 1940s, scientists thought they came from a giant turtle-like reptile. It had a small head, a long neck and a big belly. Follow DinoBytes for more prehistoric facts.",
+  "title": "This Dinosaur Had Claws Half a Meter Long #Therizinosaurus #Dinosaurs #Shorts",
+  "description": "Therizinosaurus had claws with bony cores about 50 centimeters long, yet it was probably a plant-eater.\n\nFollow DinoBytes for more prehistoric facts.\n\n#Therizinosaurus #Dinosaurs #Paleontology #DinoFacts #Shorts",
+  "last_sentence_is_cta": true,
+  "scenes": [
+    {
+      "scene": "raptor"
+    },
+    {
+      "scene": "raptor"
+    },
+    {
+      "scene": "sauropod"
+    },
+    {
+      "scene": "raptor"
+    },
+    {
+      "scene": "fossil"
+    },
+    {
+      "scene": "sauropod"
+    },
+    {
+      "scene": "volcano"
+    }
+  ],
+  "music_style": "chill",
+  "stat": "PROBABLY A PLANT-EATER",
+  "gauge": {
+    "label": "CLAW",
+    "value": 50,
+    "max": 60,
+    "unit": "CM"
+  }
+}

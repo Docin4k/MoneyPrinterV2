@@ -1,0 +1,38 @@
+{
+  "topic": "The clay layer that solved the mystery",
+  "script": "Clues to the dinosaur-killing asteroid are hidden in a thin layer of clay. This layer, about 66 million years old, is found in rocks around the world. In 1980, Luis and Walter Alvarez found it was rich in a metal called iridium. Iridium is rare on Earth's surface but more common in asteroids. They proposed a giant impact, and the Chicxulub crater was later identified as the site. Below the layer there are dinosaur fossils, but above it the only dinosaurs left are birds. Follow DinoBytes for more prehistoric facts.",
+  "title": "The Clay Layer That Solved the Dinosaur Mystery #Dinosaurs #Asteroid #Shorts",
+  "description": "A thin, iridium-rich clay layer found worldwide helped show that an asteroid ended the age of dinosaurs.\n\nFollow DinoBytes for more prehistoric facts.\n\n#Asteroid #Extinction #Dinosaurs #DinoFacts #Shorts",
+  "last_sentence_is_cta": true,
+  "scenes": [
+    {
+      "scene": "fossil"
+    },
+    {
+      "scene": "fossil"
+    },
+    {
+      "scene": "fossil"
+    },
+    {
+      "scene": "impact"
+    },
+    {
+      "scene": "impact"
+    },
+    {
+      "scene": "fossil"
+    },
+    {
+      "scene": "sauropod"
+    }
+  ],
+  "music_style": "boss battle",
+  "stat": "RICH IN IRIDIUM",
+  "gauge": {
+    "label": "AGE",
+    "value": 66,
+    "max": 100,
+    "unit": "M YRS"
+  }
+}

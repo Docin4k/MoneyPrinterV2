@@ -1,0 +1,39 @@
+{
+  "topic": "Carnotaurus had bull horns",
+  "script": "Carnotaurus had two horns above its eyes, like a bull. Its name means meat-eating bull. Its arms were even tinier than T. rex's, with very short forearms. It is one of the few dinosaurs found with large patches of skin impressions. They show small scales with rows of bigger bumps. It was found in Argentina in 1984 and grew to about 8 meters long. Follow DinoBytes for more prehistoric facts.",
+  "title": "This Dinosaur Had Bull Horns #Carnotaurus #Dinosaurs #Shorts",
+  "description": "Carnotaurus, the meat-eating bull, had horns above its eyes and arms even tinier than T. rex's.\n\nFollow DinoBytes for more prehistoric facts.\n\n#Carnotaurus #Dinosaurs #Paleontology #DinoFacts #Shorts",
+  "last_sentence_is_cta": true,
+  "scenes": [
+    {
+      "scene": "trex"
+    },
+    {
+      "scene": "trex"
+    },
+    {
+      "scene": "trex"
+    },
+    {
+      "scene": "fossil"
+    },
+    {
+      "scene": "trex"
+    },
+    {
+      "scene": "trex",
+      "mood": "dusk"
+    },
+    {
+      "scene": "fossil"
+    }
+  ],
+  "music_style": "adventure",
+  "stat": "EVEN TINIER ARMS THAN T. REX",
+  "gauge": {
+    "label": "LENGTH",
+    "value": 8,
+    "max": 10,
+    "unit": "M"
+  }
+}

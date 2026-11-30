@@ -1,0 +1,38 @@
+{
+  "topic": "Pteranodon had no teeth",
+  "script": "Pteranodon's name means wing without teeth. It had a long, toothless beak, probably for catching fish. Many had a large bony crest sweeping back from the head. Its wings could span around 6 meters. Many of its fossils come from Kansas, which was then covered by a shallow sea. Like all pterosaurs, it was a flying reptile, not a dinosaur. Follow DinoBytes for more prehistoric facts.",
+  "title": "Pteranodon Had No Teeth #Pteranodon #Prehistoric #Shorts",
+  "description": "Pteranodon, a toothless flying reptile with a wingspan around 6 meters, fished over the sea that once covered Kansas.\n\nFollow DinoBytes for more prehistoric facts.\n\n#Pteranodon #Pterosaur #Prehistoric #DinoFacts #Shorts",
+  "last_sentence_is_cta": true,
+  "scenes": [
+    {
+      "scene": "pterosaur"
+    },
+    {
+      "scene": "pterosaur"
+    },
+    {
+      "scene": "pterosaur"
+    },
+    {
+      "scene": "pterosaur"
+    },
+    {
+      "scene": "pterosaur"
+    },
+    {
+      "scene": "fossil"
+    },
+    {
+      "scene": "sauropod"
+    }
+  ],
+  "music_style": "dino stomp",
+  "stat": "IT FISHED OVER ANCIENT KANSAS",
+  "gauge": {
+    "label": "WINGSPAN",
+    "value": 6,
+    "max": 8,
+    "unit": "M"
+  }
+}

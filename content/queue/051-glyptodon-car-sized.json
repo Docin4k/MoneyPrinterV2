@@ -1,0 +1,38 @@
+{
+  "topic": "Glyptodon, the car-sized armadillo",
+  "script": "Glyptodon was a relative of armadillos about the size of a small car. Its rounded shell was made of more than 1,000 small bony plates. It weighed around 2 tonnes. It lived in South America during the Ice Age. Some of its relatives even had a spiked club at the end of the tail. Glyptodonts died out roughly 10,000 years ago. Follow DinoBytes for more prehistoric facts.",
+  "title": "This Armadillo Was the Size of a Car #Glyptodon #IceAge #Shorts",
+  "description": "Glyptodon, an Ice Age armadillo relative, had a shell of over 1,000 bony plates and weighed around 2 tonnes.\n\nFollow DinoBytes for more prehistoric facts.\n\n#Glyptodon #IceAge #Prehistoric #DinoFacts #Shorts",
+  "last_sentence_is_cta": true,
+  "scenes": [
+    {
+      "scene": "fossil"
+    },
+    {
+      "scene": "fossil"
+    },
+    {
+      "scene": "mammoth"
+    },
+    {
+      "scene": "mammoth"
+    },
+    {
+      "scene": "stegosaurus"
+    },
+    {
+      "scene": "fossil"
+    },
+    {
+      "scene": "fossil"
+    }
+  ],
+  "music_style": "explorer",
+  "stat": "OVER 1,000 BONY PLATES",
+  "gauge": {
+    "label": "WEIGHT",
+    "value": 2,
+    "max": 3,
+    "unit": "TONNES"
+  }
+}

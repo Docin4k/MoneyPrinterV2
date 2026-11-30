@@ -1,0 +1,38 @@
+{
+  "topic": "Dippy the Diplodocus",
+  "script": "Copies of the same dinosaur skeleton stand in museums around the world. It is a Diplodocus nicknamed Dippy. Steel tycoon Andrew Carnegie had casts made from the original, found in Wyoming in 1899. The first cast was given to the Natural History Museum in London in 1905. Dippy is about 26 meters long. Diplodocus may have been able to crack its long tail like a whip. Follow DinoBytes for more prehistoric facts.",
+  "title": "One Dinosaur Skeleton Was Copied Around the World #Diplodocus #Dinosaurs #Shorts",
+  "description": "Andrew Carnegie gave casts of the Diplodocus nicknamed Dippy to museums around the world, starting with London in 1905.\n\nFollow DinoBytes for more prehistoric facts.\n\n#Diplodocus #Dippy #Dinosaurs #DinoFacts #Shorts",
+  "last_sentence_is_cta": true,
+  "scenes": [
+    {
+      "scene": "sauropod"
+    },
+    {
+      "scene": "fossil"
+    },
+    {
+      "scene": "fossil"
+    },
+    {
+      "scene": "fossil"
+    },
+    {
+      "scene": "sauropod"
+    },
+    {
+      "scene": "sauropod"
+    },
+    {
+      "scene": "sauropod"
+    }
+  ],
+  "music_style": "dino stomp",
+  "stat": "LONDON GOT THE FIRST IN 1905",
+  "gauge": {
+    "label": "LENGTH",
+    "value": 26,
+    "max": 30,
+    "unit": "M"
+  }
+}
