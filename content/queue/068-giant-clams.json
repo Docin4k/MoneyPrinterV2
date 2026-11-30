@@ -1,0 +1,38 @@
+{
+  "topic": "Giant clams",
+  "script": "Giant clams can weigh more than 200 kilograms. They can grow over 1 meter wide. Tiny algae living in their tissue use sunlight to make food for the clam. That is why giant clams are usually found in shallow, sunny water. They may live for 100 years or more. Once they settle as youngsters, they stay in the same spot for the rest of their lives. Follow Pixel Abyss for more strange facts from the deep.",
+  "title": "Giant Clams Weigh Over 200 kg #GiantClam #CoralReef #Shorts",
+  "description": "Giant clams can top 200 kilograms and are fed partly by algae living in their tissue.\n\nFollow Pixel Abyss for more strange facts from the deep.\n\n#GiantClam #CoralReef #Ocean #OceanFacts #Shorts",
+  "last_sentence_is_cta": true,
+  "scenes": [
+    {
+      "scene": "coral_reef"
+    },
+    {
+      "scene": "coral_reef"
+    },
+    {
+      "scene": "coral_reef"
+    },
+    {
+      "scene": "ocean_surface"
+    },
+    {
+      "scene": "coral_reef"
+    },
+    {
+      "scene": "coral_reef"
+    },
+    {
+      "scene": "deep_sea"
+    }
+  ],
+  "music_style": "tide pool",
+  "stat": "ALGAE FARMS INSIDE THEM",
+  "gauge": {
+    "label": "WEIGHT",
+    "value": 200,
+    "max": 250,
+    "unit": "KG"
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "topic": "Horseshoe crabs are older than dinosaurs",
+  "script": "Horseshoe crabs are older than the dinosaurs. Their family has been around for more than 400 million years. Despite the name, they are not crabs; they are closer to spiders and scorpions. Their blood is blue. A substance from their blood is used to test medicines and vaccines for harmful bacteria. Every spring, they crawl onto some beaches by the thousands to lay eggs. Follow Pixel Abyss for more strange facts from the deep.",
+  "title": "Horseshoe Crabs Are Older Than Dinosaurs #HorseshoeCrab #Ocean #Shorts",
+  "description": "Horseshoe crabs have been around for over 400 million years, and their blue blood helps keep medicines safe.\n\nFollow Pixel Abyss for more strange facts from the deep.\n\n#HorseshoeCrab #LivingFossil #Ocean #OceanFacts #Shorts",
+  "last_sentence_is_cta": true,
+  "scenes": [
+    {
+      "scene": "ocean_surface"
+    },
+    {
+      "scene": "shipwreck"
+    },
+    {
+      "scene": "kelp_forest"
+    },
+    {
+      "scene": "octopus"
+    },
+    {
+      "scene": "ocean_surface"
+    },
+    {
+      "scene": "ocean_surface"
+    },
+    {
+      "scene": "fish_school"
+    }
+  ],
+  "music_style": "deep current",
+  "stat": "THEIR BLOOD IS BLUE",
+  "gauge": {
+    "label": "AGE",
+    "value": 400,
+    "max": 500,
+    "unit": "M YRS"
+  }
+}

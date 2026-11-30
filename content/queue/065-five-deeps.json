@@ -1,0 +1,38 @@
+{
+  "topic": "Diving to the bottom of all five oceans",
+  "script": "In 2019, Victor Vescovo became the first person to dive to the deepest point of all five oceans. He used a submersible called Limiting Factor. His dives included the Challenger Deep, nearly 11,000 meters down. The sub was built to make very deep dives again and again. On one Mariana Trench dive, he reported seeing what looked like plastic trash. The expedition also collected animals that turned out to be new species. Follow Pixel Abyss for more strange facts from the deep.",
+  "title": "One Man Dived to the Bottom of All 5 Oceans #DeepSea #Ocean #Shorts",
+  "description": "In 2019 Victor Vescovo reached the deepest point of all five oceans in the submersible Limiting Factor.\n\nFollow Pixel Abyss for more strange facts from the deep.\n\n#FiveDeeps #DeepSea #Ocean #OceanFacts #Shorts",
+  "last_sentence_is_cta": true,
+  "scenes": [
+    {
+      "scene": "submarine"
+    },
+    {
+      "scene": "submarine"
+    },
+    {
+      "scene": "trench"
+    },
+    {
+      "scene": "submarine"
+    },
+    {
+      "scene": "trench"
+    },
+    {
+      "scene": "deep_sea"
+    },
+    {
+      "scene": "jellyfish"
+    }
+  ],
+  "music_style": "bioluminescence",
+  "stat": "THE SUB: LIMITING FACTOR",
+  "gauge": {
+    "label": "DEPTH",
+    "value": 11000,
+    "max": 12000,
+    "unit": "M"
+  }
+}

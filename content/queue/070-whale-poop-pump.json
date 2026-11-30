@@ -1,0 +1,32 @@
+{
+  "topic": "Whale poop feeds the ocean",
+  "script": "Whale poop helps feed the ocean. Whales dive deep to eat, then come up to breathe and poop near the surface. Their poop is rich in iron and nitrogen, which tiny plankton need to grow. Those plankton feed fish and make oxygen. Scientists call this the whale pump. Fewer whales means less of this natural fertilizer, which may affect the whole food web. Follow Pixel Abyss for more strange facts from the deep.",
+  "title": "Whale Poop Helps Feed the Ocean #Whales #Ocean #Shorts",
+  "description": "Whales bring nutrients up from the deep and release them near the surface, feeding plankton in a cycle called the whale pump.\n\nFollow Pixel Abyss for more strange facts from the deep.\n\n#Whales #WhalePump #Ocean #OceanFacts #Shorts",
+  "last_sentence_is_cta": true,
+  "scenes": [
+    {
+      "scene": "whale"
+    },
+    {
+      "scene": "deep_sea"
+    },
+    {
+      "scene": "whale"
+    },
+    {
+      "scene": "fish_school"
+    },
+    {
+      "scene": "ocean_surface"
+    },
+    {
+      "scene": "whale"
+    },
+    {
+      "scene": "kelp_forest"
+    }
+  ],
+  "music_style": "sonar",
+  "stat": "SCIENTISTS CALL IT THE WHALE PUMP"
+}

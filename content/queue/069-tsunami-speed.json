@@ -1,0 +1,38 @@
+{
+  "topic": "Tsunamis move as fast as jets",
+  "script": "In the deep ocean, a tsunami can race along at around 800 kilometers per hour. That is about as fast as a jet plane. Out at sea, the wave may be less than a meter tall, so ships barely notice it. As it reaches shallow water, it slows down and piles up into a towering wall of water. Most tsunamis are caused by undersea earthquakes. If the sea suddenly pulls far back from the shore, it can be a warning to head for high ground. Follow Pixel Abyss for more strange facts from the deep.",
+  "title": "Tsunamis Move as Fast as Jet Planes #Tsunami #Ocean #Shorts",
+  "description": "In deep water a tsunami can travel around 800 kilometers per hour, then pile up as it reaches the shore.\n\nFollow Pixel Abyss for more strange facts from the deep.\n\n#Tsunami #Waves #Ocean #OceanFacts #Shorts",
+  "last_sentence_is_cta": true,
+  "scenes": [
+    {
+      "scene": "ocean_surface"
+    },
+    {
+      "scene": "ocean_surface"
+    },
+    {
+      "scene": "ocean_surface"
+    },
+    {
+      "scene": "ocean_surface"
+    },
+    {
+      "scene": "trench"
+    },
+    {
+      "scene": "ocean_surface"
+    },
+    {
+      "scene": "jellyfish"
+    }
+  ],
+  "music_style": "midnight zone",
+  "stat": "WARNING: THE SEA PULLS BACK",
+  "gauge": {
+    "label": "SPEED",
+    "value": 800,
+    "max": 1000,
+    "unit": "KM/H"
+  }
+}

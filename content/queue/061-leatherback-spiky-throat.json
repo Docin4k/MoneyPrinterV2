@@ -1,0 +1,38 @@
+{
+  "topic": "Leatherbacks have spiky throats",
+  "script": "Leatherback sea turtles have spiky throats. Backward-pointing spines line the throat and help them swallow slippery jellyfish. Jellyfish are their main food, and they eat huge amounts of them. Leatherbacks are the largest turtles alive, growing up to about 2 meters long. Their shell is leathery skin over small bones, not a hard shell. Plastic bags can look like jellyfish to them, one reason ocean plastic is so dangerous. Follow Pixel Abyss for more strange facts from the deep.",
+  "title": "Leatherback Turtles Have Spiky Throats #SeaTurtle #Ocean #Shorts",
+  "description": "Leatherback turtles have spine-lined throats for swallowing jellyfish, their main food.\n\nFollow Pixel Abyss for more strange facts from the deep.\n\n#Leatherback #SeaTurtle #Ocean #OceanFacts #Shorts",
+  "last_sentence_is_cta": true,
+  "scenes": [
+    {
+      "scene": "sea_turtle"
+    },
+    {
+      "scene": "sea_turtle"
+    },
+    {
+      "scene": "jellyfish"
+    },
+    {
+      "scene": "sea_turtle"
+    },
+    {
+      "scene": "sea_turtle"
+    },
+    {
+      "scene": "jellyfish"
+    },
+    {
+      "scene": "jellyfish"
+    }
+  ],
+  "music_style": "midnight zone",
+  "stat": "THEIR FAVORITE FOOD: JELLYFISH",
+  "gauge": {
+    "label": "LENGTH",
+    "value": 2,
+    "max": 3,
+    "unit": "M"
+  }
+}

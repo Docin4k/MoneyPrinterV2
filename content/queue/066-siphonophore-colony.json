@@ -1,0 +1,38 @@
+{
+  "topic": "Siphonophores are colonies",
+  "script": "Some of the longest animals on Earth are not single animals at all. Siphonophores are colonies of many small bodies working together as one. Each part has a job, like swimming, catching food or digesting. In 2020, scientists filmed one off Australia estimated at around 45 meters long. The Portuguese man o' war is a siphonophore, not a true jellyfish. Many of them glow in the dark depths where they live. Follow Pixel Abyss for more strange facts from the deep.",
+  "title": "This Animal Is Really a Colony #Siphonophore #DeepSea #Shorts",
+  "description": "Siphonophores are colonies of small bodies working as one; one filmed in 2020 was estimated at about 45 meters long.\n\nFollow Pixel Abyss for more strange facts from the deep.\n\n#Siphonophore #DeepSea #Ocean #OceanFacts #Shorts",
+  "last_sentence_is_cta": true,
+  "scenes": [
+    {
+      "scene": "deep_sea"
+    },
+    {
+      "scene": "deep_sea"
+    },
+    {
+      "scene": "jellyfish"
+    },
+    {
+      "scene": "deep_sea"
+    },
+    {
+      "scene": "jellyfish"
+    },
+    {
+      "scene": "deep_sea"
+    },
+    {
+      "scene": "kelp_forest"
+    }
+  ],
+  "music_style": "explorer",
+  "stat": "THE MAN O' WAR IS ONE",
+  "gauge": {
+    "label": "LENGTH",
+    "value": 45,
+    "max": 50,
+    "unit": "M"
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "topic": "Why some beaches glow blue",
+  "script": "Some beaches glow bright blue at night. The light comes from tiny plankton called dinoflagellates. When waves crash or someone splashes, the plankton flash blue. Scientists think the flash may startle predators or attract bigger hunters to them. The same plankton can turn the water reddish-brown by day, called a red tide. Each flash lasts only a fraction of a second. Follow Pixel Abyss for more strange facts from the deep.",
+  "title": "Why Some Beaches Glow Blue at Night #Bioluminescence #Ocean #Shorts",
+  "description": "Tiny plankton called dinoflagellates flash blue when disturbed, making waves glow at night.\n\nFollow Pixel Abyss for more strange facts from the deep.\n\n#Bioluminescence #Plankton #Ocean #OceanFacts #Shorts",
+  "last_sentence_is_cta": true,
+  "scenes": [
+    {
+      "scene": "ocean_surface"
+    },
+    {
+      "scene": "deep_sea"
+    },
+    {
+      "scene": "ocean_surface"
+    },
+    {
+      "scene": "jellyfish"
+    },
+    {
+      "scene": "ocean_surface"
+    },
+    {
+      "scene": "deep_sea"
+    },
+    {
+      "scene": "fish_school"
+    }
+  ],
+  "music_style": "kelp drift",
+  "stat": "TINY PLANKTON MAKE THE LIGHT"
+}

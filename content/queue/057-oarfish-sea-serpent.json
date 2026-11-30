@@ -1,0 +1,38 @@
+{
+  "topic": "The oarfish, a real sea serpent",
+  "script": "The oarfish is the longest bony fish in the world. It can grow to around 8 meters long, and possibly more. It is long, silver and ribbon-like, with a red fin running down its back. Oarfish usually live hundreds of meters deep, so they are rarely seen alive. Videos show they can hang upright in the water. Sightings of them may explain some old sea serpent legends. Follow Pixel Abyss for more strange facts from the deep.",
+  "title": "The Longest Bony Fish Looks Like a Sea Serpent #Oarfish #Ocean #Shorts",
+  "description": "The oarfish, a ribbon-like fish up to around 8 meters long, may be behind some sea serpent legends.\n\nFollow Pixel Abyss for more strange facts from the deep.\n\n#Oarfish #DeepSea #Ocean #OceanFacts #Shorts",
+  "last_sentence_is_cta": true,
+  "scenes": [
+    {
+      "scene": "deep_sea"
+    },
+    {
+      "scene": "deep_sea"
+    },
+    {
+      "scene": "fish_school"
+    },
+    {
+      "scene": "deep_sea"
+    },
+    {
+      "scene": "submarine"
+    },
+    {
+      "scene": "shipwreck"
+    },
+    {
+      "scene": "jellyfish"
+    }
+  ],
+  "music_style": "bioluminescence",
+  "stat": "RARELY SEEN ALIVE",
+  "gauge": {
+    "label": "LENGTH",
+    "value": 8,
+    "max": 10,
+    "unit": "M"
+  }
+}
