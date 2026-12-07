@@ -1,0 +1,38 @@
+{
+  "topic": "Sea otters have the thickest fur of any animal",
+  "script": "Sea otters have the thickest fur of any animal. They can have up to about 150,000 hairs in a single square centimeter. Unlike seals and whales, they have no blubber to keep warm. Their fur traps a layer of air that keeps their skin dry. They spend hours grooming to keep it clean and waterproof. To stay warm, they eat about a quarter of their body weight every day. Follow Pixel Abyss for more strange facts from the deep.",
+  "title": "Sea Otters Have the Thickest Fur on Earth #SeaOtter #OceanFacts #Shorts",
+  "description": "Sea otters have no blubber, so they rely on the thickest fur of any animal and eat about a quarter of their weight daily.\n\nFollow Pixel Abyss for more strange facts from the deep.\n\n#SeaOtter #KelpForest #Ocean #ScienceFacts #Shorts",
+  "last_sentence_is_cta": true,
+  "scenes": [
+    {
+      "scene": "kelp_forest"
+    },
+    {
+      "scene": "kelp_forest"
+    },
+    {
+      "scene": "whale"
+    },
+    {
+      "scene": "kelp_forest"
+    },
+    {
+      "scene": "kelp_forest"
+    },
+    {
+      "scene": "kelp_forest"
+    },
+    {
+      "scene": "fish_school"
+    }
+  ],
+  "music_style": "midnight zone",
+  "stat": "NO BLUBBER, JUST FUR",
+  "gauge": {
+    "label": "FOOD A DAY",
+    "value": 25,
+    "max": 30,
+    "unit": "%"
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "topic": "The dumbo octopus, the deepest-living octopus",
+  "script": "Dumbo octopuses live deeper than any other known octopus. One was filmed nearly 7,000 meters down in the Indian Ocean. They are named after Dumbo the elephant because of their ear-like fins. They flap those fins to swim and hover above the sea floor. They swallow their prey whole. Most are only about 20 to 30 cm long. Follow Pixel Abyss for more strange facts from the deep.",
+  "title": "The Deepest Octopus Has Ears Like an Elephant #Octopus #DeepSea #Shorts",
+  "description": "Dumbo octopuses live deeper than any other octopus, with one filmed nearly 7,000 meters down.\n\nFollow Pixel Abyss for more strange facts from the deep.\n\n#DumboOctopus #DeepSea #Ocean #ScienceFacts #Shorts",
+  "last_sentence_is_cta": true,
+  "scenes": [
+    {
+      "scene": "octopus"
+    },
+    {
+      "scene": "trench"
+    },
+    {
+      "scene": "octopus"
+    },
+    {
+      "scene": "deep_sea"
+    },
+    {
+      "scene": "octopus"
+    },
+    {
+      "scene": "submarine"
+    },
+    {
+      "scene": "deep_sea"
+    }
+  ],
+  "music_style": "explorer",
+  "stat": "THEY SWALLOW THEIR PREY WHOLE",
+  "gauge": {
+    "label": "DEPTH",
+    "value": 7000,
+    "max": 8000,
+    "unit": "M"
+  }
+}

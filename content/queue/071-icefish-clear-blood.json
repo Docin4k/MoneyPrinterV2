@@ -1,0 +1,32 @@
+{
+  "topic": "Antarctic icefish have clear blood",
+  "script": "Antarctic icefish are the only known backboned animals without hemoglobin, so their blood is clear. Hemoglobin is what carries oxygen in our blood and makes it red. They live in icy water near Antarctica, which holds lots of dissolved oxygen. They make up for it with big hearts, lots of blood and extra wide blood vessels. Their bodies also make antifreeze proteins that stop them from freezing. The seawater around them can be colder than the freezing point of fresh water. Follow Pixel Abyss for more strange facts from the deep.",
+  "title": "This Fish Has Clear Blood #Antarctica #OceanFacts #Shorts",
+  "description": "Antarctic icefish have no hemoglobin, so their blood is clear, and antifreeze proteins keep them from freezing.\n\nFollow Pixel Abyss for more strange facts from the deep.\n\n#Icefish #Antarctica #Ocean #ScienceFacts #Shorts",
+  "last_sentence_is_cta": true,
+  "scenes": [
+    {
+      "scene": "deep_sea"
+    },
+    {
+      "scene": "fish_school"
+    },
+    {
+      "scene": "ocean_surface"
+    },
+    {
+      "scene": "deep_sea"
+    },
+    {
+      "scene": "fish_school"
+    },
+    {
+      "scene": "ocean_surface"
+    },
+    {
+      "scene": "fish_school"
+    }
+  ],
+  "music_style": "bioluminescence",
+  "stat": "ANTIFREEZE KEEPS THEM FROM FREEZING"
+}

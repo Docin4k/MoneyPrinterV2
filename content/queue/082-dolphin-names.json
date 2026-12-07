@@ -1,0 +1,38 @@
+{
+  "topic": "Dolphins have names",
+  "script": "Bottlenose dolphins have names, in the form of signature whistles. Each dolphin develops its own unique whistle when it is young. Other dolphins copy that whistle to call out to a particular friend. Dolphins respond when they hear their own whistle played back. They seem to remember the whistles of old companions for over 20 years. Scientists think this helps them keep track of each other in the open sea. Follow Pixel Abyss for more strange facts from the deep.",
+  "title": "Dolphins Call Each Other by Name #Dolphins #OceanFacts #Shorts",
+  "description": "Bottlenose dolphins use signature whistles like names and can remember old friends' whistles for over 20 years.\n\nFollow Pixel Abyss for more strange facts from the deep.\n\n#Dolphins #Ocean #Animals #ScienceFacts #Shorts",
+  "last_sentence_is_cta": true,
+  "scenes": [
+    {
+      "scene": "fish_school"
+    },
+    {
+      "scene": "fish_school"
+    },
+    {
+      "scene": "ocean_surface"
+    },
+    {
+      "scene": "fish_school"
+    },
+    {
+      "scene": "fish_school"
+    },
+    {
+      "scene": "ocean_surface"
+    },
+    {
+      "scene": "kelp_forest"
+    }
+  ],
+  "music_style": "tide pool",
+  "stat": "EACH DOLPHIN HAS ITS OWN WHISTLE",
+  "gauge": {
+    "label": "MEMORY",
+    "value": 20,
+    "max": 25,
+    "unit": "YRS"
+  }
+}

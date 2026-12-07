@@ -1,0 +1,40 @@
+{
+  "topic": "The Great Barrier Reef",
+  "script": "The Great Barrier Reef is the biggest structure built by living things on Earth. It stretches about 2,300 km along the coast of Australia. It is made of about 2,900 separate reefs and hundreds of islands. It was built by tiny animals called coral polyps over thousands of years. Astronauts can see it from orbit. Warming seas have caused several mass coral bleaching events there since 1998. Follow Pixel Abyss for more strange facts from the deep.",
+  "title": "The Biggest Thing Ever Built by Living Things #CoralReef #OceanFacts #Shorts",
+  "description": "The Great Barrier Reef stretches about 2,300 km along Australia and is made of about 2,900 reefs.\n\nFollow Pixel Abyss for more strange facts from the deep.\n\n#GreatBarrierReef #CoralReef #Ocean #ScienceFacts #Shorts",
+  "last_sentence_is_cta": true,
+  "scenes": [
+    {
+      "scene": "coral_reef"
+    },
+    {
+      "scene": "planet",
+      "preset": "earth"
+    },
+    {
+      "scene": "coral_reef"
+    },
+    {
+      "scene": "coral_reef"
+    },
+    {
+      "scene": "planet",
+      "preset": "earth"
+    },
+    {
+      "scene": "coral_reef"
+    },
+    {
+      "scene": "fish_school"
+    }
+  ],
+  "music_style": "midnight zone",
+  "stat": "ABOUT 2,900 SEPARATE REEFS",
+  "gauge": {
+    "label": "LENGTH",
+    "value": 2300,
+    "max": 2500,
+    "unit": "KM"
+  }
+}

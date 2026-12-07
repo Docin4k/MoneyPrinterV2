@@ -1,0 +1,38 @@
+{
+  "topic": "The Vasa warship sank on its first voyage",
+  "script": "In 1628, the Swedish warship Vasa sank on its first voyage, after sailing about 1,300 meters. It tipped over in a gust of wind because it was top-heavy. It lay at the bottom of Stockholm's harbor for 333 years. The cold, brackish water had few of the shipworms that eat wood. In 1961, it was raised almost in one piece. About 98% of the ship is original, and today it has its own museum. Follow Pixel Abyss for more strange facts from the deep.",
+  "title": "This Warship Sank After Sailing Just 1,300 Meters #Shipwreck #OceanFacts #Shorts",
+  "description": "The Vasa sank in 1628 on its first voyage, lay in Stockholm's harbor for 333 years and was raised in 1961.\n\nFollow Pixel Abyss for more strange facts from the deep.\n\n#Vasa #Shipwreck #Ocean #History #Shorts",
+  "last_sentence_is_cta": true,
+  "scenes": [
+    {
+      "scene": "shipwreck"
+    },
+    {
+      "scene": "ocean_surface"
+    },
+    {
+      "scene": "shipwreck"
+    },
+    {
+      "scene": "shipwreck"
+    },
+    {
+      "scene": "submarine"
+    },
+    {
+      "scene": "shipwreck"
+    },
+    {
+      "scene": "kelp_forest"
+    }
+  ],
+  "music_style": "sunken treasure",
+  "stat": "333 YEARS ON THE SEA FLOOR",
+  "gauge": {
+    "label": "DISTANCE",
+    "value": 1300,
+    "max": 1500,
+    "unit": "M"
+  }
+}

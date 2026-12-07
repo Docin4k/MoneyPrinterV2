@@ -1,0 +1,39 @@
+{
+  "topic": "The gray whale's huge migration",
+  "script": "Gray whales make one of the longest migrations of any mammal, about 16,000 to 20,000 km a round trip. In summer, they feed in cold Arctic waters near Alaska. In winter, they travel to warm lagoons in Mexico to have their calves. They feed by sucking up mud from the sea floor and filtering out tiny animals. Their skin is often covered in barnacles and whale lice. They were hunted close to extinction, but the eastern Pacific population recovered. Follow Pixel Abyss for more strange facts from the deep.",
+  "title": "Gray Whales Swim 20,000 km Every Year #Whale #OceanFacts #Shorts",
+  "description": "Gray whales travel between the Arctic and Mexico each year, one of the longest migrations of any mammal.\n\nFollow Pixel Abyss for more strange facts from the deep.\n\n#GrayWhale #Whales #Ocean #ScienceFacts #Shorts",
+  "last_sentence_is_cta": true,
+  "scenes": [
+    {
+      "scene": "whale"
+    },
+    {
+      "scene": "ocean_surface"
+    },
+    {
+      "scene": "whale"
+    },
+    {
+      "scene": "whale"
+    },
+    {
+      "scene": "whale"
+    },
+    {
+      "scene": "planet",
+      "preset": "earth"
+    },
+    {
+      "scene": "jellyfish"
+    }
+  ],
+  "music_style": "deep current",
+  "stat": "FROM THE ARCTIC TO MEXICO AND BACK",
+  "gauge": {
+    "label": "ROUND TRIP",
+    "value": 20000,
+    "max": 22000,
+    "unit": "KM"
+  }
+}

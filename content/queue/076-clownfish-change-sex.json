@@ -1,0 +1,32 @@
+{
+  "topic": "Clownfish can change from male to female",
+  "script": "Every clownfish starts life as a male. Each group is led by one big female and her male mate. If the female dies, her mate changes into a female. The next biggest fish then becomes the new breeding male. Clownfish live in sea anemones, protected from the stings by a slimy coat. In return, they help clean the anemone and chase off fish that would eat it. Follow Pixel Abyss for more strange facts from the deep.",
+  "title": "Every Clownfish Starts Life as a Male #Clownfish #OceanFacts #Shorts",
+  "description": "Clownfish groups are led by one big female; if she dies, her male mate becomes a female.\n\nFollow Pixel Abyss for more strange facts from the deep.\n\n#Clownfish #CoralReef #Ocean #ScienceFacts #Shorts",
+  "last_sentence_is_cta": true,
+  "scenes": [
+    {
+      "scene": "coral_reef"
+    },
+    {
+      "scene": "coral_reef"
+    },
+    {
+      "scene": "coral_reef"
+    },
+    {
+      "scene": "fish_school"
+    },
+    {
+      "scene": "coral_reef"
+    },
+    {
+      "scene": "coral_reef"
+    },
+    {
+      "scene": "deep_sea"
+    }
+  ],
+  "music_style": "sonar",
+  "stat": "THE BIGGEST FISH IN THE GROUP IS THE FEMALE"
+}

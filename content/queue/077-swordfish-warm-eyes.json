@@ -1,0 +1,38 @@
+{
+  "topic": "Swordfish heat their eyes",
+  "script": "Swordfish have a special organ that heats their eyes and brain. It can keep them about 10 to 15 degrees Celsius warmer than the water. Warm eyes can follow fast movements much better in cold, deep water. Swordfish dive hundreds of meters down during the day to hunt. Adult swordfish have no scales and no teeth. Scientists think they slash at prey with their sword, rather than stabbing it. Follow Pixel Abyss for more strange facts from the deep.",
+  "title": "Swordfish Have Built-In Eye Heaters #Swordfish #OceanFacts #Shorts",
+  "description": "Swordfish warm their eyes and brain up to about 15 degrees Celsius above the water, helping them hunt in the cold deep.\n\nFollow Pixel Abyss for more strange facts from the deep.\n\n#Swordfish #DeepSea #Ocean #ScienceFacts #Shorts",
+  "last_sentence_is_cta": true,
+  "scenes": [
+    {
+      "scene": "shark"
+    },
+    {
+      "scene": "deep_sea"
+    },
+    {
+      "scene": "deep_sea"
+    },
+    {
+      "scene": "trench"
+    },
+    {
+      "scene": "shark"
+    },
+    {
+      "scene": "fish_school"
+    },
+    {
+      "scene": "jellyfish"
+    }
+  ],
+  "music_style": "kelp drift",
+  "stat": "NO SCALES AND NO TEETH AS ADULTS",
+  "gauge": {
+    "label": "EYE BOOST",
+    "value": 15,
+    "max": 20,
+    "unit": "C"
+  }
+}

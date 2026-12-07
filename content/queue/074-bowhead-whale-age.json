@@ -1,0 +1,38 @@
+{
+  "topic": "Bowhead whales live over 200 years",
+  "script": "Bowhead whales can live more than 200 years, longer than any other known mammal. Old harpoon tips from the 1800s have been found in living bowheads. Scientists also estimate their ages from chemicals in their eyes. They live in the Arctic and can break through sea ice with their huge heads. Their blubber can be up to about 50 cm thick. They may have the biggest mouth of any animal. Follow Pixel Abyss for more strange facts from the deep.",
+  "title": "This Whale Can Live Over 200 Years #Whale #OceanFacts #Shorts",
+  "description": "Bowhead whales can live more than 200 years; harpoon tips from the 1800s have been found in living whales.\n\nFollow Pixel Abyss for more strange facts from the deep.\n\n#BowheadWhale #Arctic #Ocean #ScienceFacts #Shorts",
+  "last_sentence_is_cta": true,
+  "scenes": [
+    {
+      "scene": "whale"
+    },
+    {
+      "scene": "shipwreck"
+    },
+    {
+      "scene": "whale"
+    },
+    {
+      "scene": "ocean_surface"
+    },
+    {
+      "scene": "whale"
+    },
+    {
+      "scene": "whale"
+    },
+    {
+      "scene": "kelp_forest"
+    }
+  ],
+  "music_style": "tide pool",
+  "stat": "HARPOONS FROM THE 1800S FOUND IN LIVING WHALES",
+  "gauge": {
+    "label": "LIFESPAN",
+    "value": 200,
+    "max": 250,
+    "unit": "YRS"
+  }
+}

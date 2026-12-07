@@ -1,0 +1,39 @@
+{
+  "topic": "The highest tides in the world",
+  "script": "The Bay of Fundy in Canada has the highest tides in the world, up to about 16 meters. That is about as tall as a five-story building. Billions of tons of water rush in and out twice a day. The bay's shape makes the water slosh in time with the tides, making them extra big. At low tide, people can walk on the sea floor around giant rock pillars. A few hours later, the same spot can be under many meters of water. Follow Pixel Abyss for more strange facts from the deep.",
+  "title": "The Highest Tides on Earth Rise 16 Meters #Tides #OceanFacts #Shorts",
+  "description": "Tides in Canada's Bay of Fundy can rise about 16 meters, the highest in the world.\n\nFollow Pixel Abyss for more strange facts from the deep.\n\n#BayOfFundy #Tides #Ocean #ScienceFacts #Shorts",
+  "last_sentence_is_cta": true,
+  "scenes": [
+    {
+      "scene": "ocean_surface"
+    },
+    {
+      "scene": "ocean_surface"
+    },
+    {
+      "scene": "planet",
+      "preset": "moon"
+    },
+    {
+      "scene": "ocean_surface"
+    },
+    {
+      "scene": "kelp_forest"
+    },
+    {
+      "scene": "ocean_surface"
+    },
+    {
+      "scene": "fish_school"
+    }
+  ],
+  "music_style": "bioluminescence",
+  "stat": "THE WATER RUSHES IN AND OUT TWICE A DAY",
+  "gauge": {
+    "label": "TIDE",
+    "value": 16,
+    "max": 20,
+    "unit": "M"
+  }
+}

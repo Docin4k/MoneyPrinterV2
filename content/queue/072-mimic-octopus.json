@@ -1,0 +1,38 @@
+{
+  "topic": "The mimic octopus impersonates other animals",
+  "script": "The mimic octopus can pretend to be other animals, like lionfish, flatfish and sea snakes. Scientists first reported it in 1998, off the coast of Indonesia. To copy a sea snake, it hides six arms in a hole and waves the other two. To look like a flatfish, it flattens its body and glides along the sand. Scientists think it copies animals that predators prefer to avoid. It is only about 60 cm long, including its arms. Follow Pixel Abyss for more strange facts from the deep.",
+  "title": "This Octopus Can Pretend to Be Other Animals #Octopus #OceanFacts #Shorts",
+  "description": "The mimic octopus copies lionfish, flatfish and sea snakes, probably to scare off predators.\n\nFollow Pixel Abyss for more strange facts from the deep.\n\n#Octopus #MimicOctopus #Ocean #ScienceFacts #Shorts",
+  "last_sentence_is_cta": true,
+  "scenes": [
+    {
+      "scene": "octopus"
+    },
+    {
+      "scene": "coral_reef"
+    },
+    {
+      "scene": "octopus"
+    },
+    {
+      "scene": "octopus"
+    },
+    {
+      "scene": "shark"
+    },
+    {
+      "scene": "octopus"
+    },
+    {
+      "scene": "deep_sea"
+    }
+  ],
+  "music_style": "explorer",
+  "stat": "FIRST REPORTED OFF INDONESIA IN 1998",
+  "gauge": {
+    "label": "LENGTH",
+    "value": 60,
+    "max": 70,
+    "unit": "CM"
+  }
+}

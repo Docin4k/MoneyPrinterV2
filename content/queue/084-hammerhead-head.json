@@ -1,0 +1,38 @@
+{
+  "topic": "Why hammerhead sharks have hammer heads",
+  "script": "A hammerhead shark's wide head is packed with sensors that pick up the electric fields of hidden prey. Its wide-set eyes may also give it a wider view and better depth vision. Great hammerheads hunt stingrays buried in the sand. They sometimes pin a ray down with their head while they eat it. Scalloped hammerheads gather in big schools by day, then hunt alone at night. The great hammerhead can grow to about 6 meters long. Follow Pixel Abyss for more strange facts from the deep.",
+  "title": "Why Hammerheads Have Hammer Heads #Sharks #OceanFacts #Shorts",
+  "description": "A hammerhead's wide head is full of electric sensors for finding hidden prey, like stingrays buried in sand.\n\nFollow Pixel Abyss for more strange facts from the deep.\n\n#Hammerhead #Sharks #Ocean #ScienceFacts #Shorts",
+  "last_sentence_is_cta": true,
+  "scenes": [
+    {
+      "scene": "shark"
+    },
+    {
+      "scene": "shark"
+    },
+    {
+      "scene": "coral_reef"
+    },
+    {
+      "scene": "shark"
+    },
+    {
+      "scene": "fish_school"
+    },
+    {
+      "scene": "shark"
+    },
+    {
+      "scene": "deep_sea"
+    }
+  ],
+  "music_style": "sonar",
+  "stat": "THEY PIN STINGRAYS DOWN WITH THEIR HEADS",
+  "gauge": {
+    "label": "LENGTH",
+    "value": 6,
+    "max": 7,
+    "unit": "M"
+  }
+}
