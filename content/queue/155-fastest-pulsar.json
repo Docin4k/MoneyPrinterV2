@@ -1,0 +1,38 @@
+{
+  "topic": "The fastest spinning star known",
+  "script": "The fastest spinning star we know of turns about 716 times every second. It is a pulsar, the collapsed core of a giant star that exploded. Pulsars like it are only about 20 km across, yet heavier than our Sun. At that speed, its surface may whip around at tens of thousands of km per second. It lives in a crowded star cluster called Terzan 5, deep inside our galaxy. Scientists think pulsars this fast were spun up by pulling gas from a companion star. Follow WonderBytes for more facts that sound fake but are true.",
+  "title": "This Dead Star Spins 716 Times a Second #Pulsar #SpaceFacts #Shorts",
+  "description": "The fastest spinning star known is a pulsar that turns about 716 times every second, probably spun up by gas from a companion star.\n\nFollow WonderBytes for more facts that sound fake but are true.\n\n#Pulsar #NeutronStar #Astronomy #ScienceFacts #Shorts",
+  "last_sentence_is_cta": true,
+  "scenes": [
+    {
+      "scene": "pulsar"
+    },
+    {
+      "scene": "supernova"
+    },
+    {
+      "scene": "pulsar"
+    },
+    {
+      "scene": "pulsar"
+    },
+    {
+      "scene": "galaxy"
+    },
+    {
+      "scene": "binary_suns"
+    },
+    {
+      "scene": "comet"
+    }
+  ],
+  "music_style": "chill",
+  "stat": "FASTER THAN A KITCHEN BLENDER",
+  "gauge": {
+    "label": "SPINS",
+    "value": 716,
+    "max": 800,
+    "unit": "/S"
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "topic": "Saturn's rings are incredibly thin",
+  "script": "Saturn's main rings are about 270,000 km across, but often only about 10 meters thick. For their size, that makes them far thinner than a sheet of paper. They are made of countless chunks of ice, from tiny grains to boulders as big as houses. Every 13 to 16 years, Earth lines up with the rings and they almost vanish from view. The last time this happened was in 2025. Galileo saw the rings in 1610 but could not tell what they were. Follow WonderBytes for more facts that sound fake but are true.",
+  "title": "Saturn's Rings Are Only About 10 Meters Thick #Saturn #SpaceFacts #Shorts",
+  "description": "Saturn's main rings are about 270,000 km across but often only about 10 meters thick, so they almost vanish when seen edge-on.\n\nFollow WonderBytes for more facts that sound fake but are true.\n\n#Saturn #Rings #Astronomy #ScienceFacts #Shorts",
+  "last_sentence_is_cta": true,
+  "scenes": [
+    {
+      "scene": "planet",
+      "preset": "saturn"
+    },
+    {
+      "scene": "planet",
+      "preset": "saturn",
+      "radius": 80,
+      "y": 225
+    },
+    {
+      "scene": "asteroids"
+    },
+    {
+      "scene": "planet",
+      "preset": "saturn",
+      "radius": 45,
+      "y": 200
+    },
+    {
+      "scene": "planet",
+      "preset": "saturn",
+      "radius": 60,
+      "y": 210
+    },
+    {
+      "scene": "telescope"
+    },
+    {
+      "scene": "starfield"
+    }
+  ],
+  "music_style": "adventure",
+  "stat": "ABOUT 270,000 KM ACROSS",
+  "gauge": {
+    "label": "THICKNESS",
+    "value": 10,
+    "max": 12,
+    "unit": "M"
+  }
+}

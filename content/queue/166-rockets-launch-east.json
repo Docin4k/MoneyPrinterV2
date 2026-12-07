@@ -1,0 +1,45 @@
+{
+  "topic": "Why rockets launch east",
+  "script": "Most rockets launch toward the east, and it's because Earth is spinning. At the equator, Earth's surface moves at about 1,670 km/h. Launching east adds that speed for free, which saves fuel. That is why many launch sites are built as close to the equator as possible. Europe launches from French Guiana in South America, only about 500 km from the equator. Israel launches its satellites westward over the sea, so its rockets avoid flying over neighbors. Follow WonderBytes for more facts that sound fake but are true.",
+  "title": "Why Rockets Launch East #Rocket #SpaceFacts #Shorts",
+  "description": "Earth's spin moves the equator at about 1,670 km/h, so launching east gives rockets a free boost.\n\nFollow WonderBytes for more facts that sound fake but are true.\n\n#Rocket #Space #Earth #ScienceFacts #Shorts",
+  "last_sentence_is_cta": true,
+  "scenes": [
+    {
+      "scene": "rocket"
+    },
+    {
+      "scene": "planet",
+      "preset": "earth"
+    },
+    {
+      "scene": "rocket"
+    },
+    {
+      "scene": "planet",
+      "preset": "earth",
+      "radius": 80,
+      "y": 225
+    },
+    {
+      "scene": "rocket"
+    },
+    {
+      "scene": "planet",
+      "preset": "earth",
+      "radius": 45,
+      "y": 200
+    },
+    {
+      "scene": "galaxy"
+    }
+  ],
+  "music_style": "space ambient",
+  "stat": "EARTH'S SPIN GIVES ROCKETS A FREE BOOST",
+  "gauge": {
+    "label": "SPIN SPEED",
+    "value": 1670,
+    "max": 2000,
+    "unit": "KM/H"
+  }
+}

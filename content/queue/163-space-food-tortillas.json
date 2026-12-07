@@ -1,0 +1,36 @@
+{
+  "topic": "Why astronauts eat tortillas instead of bread",
+  "script": "Astronauts often eat tortillas instead of bread, because bread makes crumbs. In weightlessness, crumbs float around and can get into equipment or eyes. Salt and pepper come as liquids, so the grains don't drift away. In 1965, an astronaut smuggled a corned beef sandwich onto a Gemini flight. It shed crumbs around the cabin, and NASA was not amused. Many astronauts say food tastes blander in space, so spicy sauces are popular. Follow WonderBytes for more facts that sound fake but are true.",
+  "title": "Why Astronauts Eat Tortillas Instead of Bread #Astronaut #SpaceFacts #Shorts",
+  "description": "Crumbs floating in weightlessness are a hazard, so astronauts eat tortillas and use liquid salt and pepper.\n\nFollow WonderBytes for more facts that sound fake but are true.\n\n#Astronaut #SpaceFood #Space #ScienceFacts #Shorts",
+  "last_sentence_is_cta": true,
+  "scenes": [
+    {
+      "scene": "orbit"
+    },
+    {
+      "scene": "orbit"
+    },
+    {
+      "scene": "planet",
+      "preset": "earth"
+    },
+    {
+      "scene": "rocket"
+    },
+    {
+      "scene": "orbit"
+    },
+    {
+      "scene": "planet",
+      "preset": "earth",
+      "radius": 45,
+      "y": 200
+    },
+    {
+      "scene": "comet"
+    }
+  ],
+  "music_style": "chill",
+  "stat": "SALT AND PEPPER COME AS LIQUIDS"
+}

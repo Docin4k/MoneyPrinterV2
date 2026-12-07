@@ -1,0 +1,39 @@
+{
+  "topic": "India's landing near the Moon's south pole",
+  "script": "In 2023, India became the first country to land near the Moon's south pole. The Chandrayaan-3 lander was named Vikram, and it carried a small rover named Pragyan. The south pole region is special because some craters there never see sunlight. Those dark craters may hold water ice that future explorers could use. Pragyan confirmed that there is sulfur in the soil near the pole. India became the fourth country to soft-land on the Moon, after the Soviet Union, the US and China. Follow WonderBytes for more facts that sound fake but are true.",
+  "title": "The First Landing Near the Moon's South Pole #Moon #SpaceFacts #Shorts",
+  "description": "In 2023, India's Chandrayaan-3 became the first mission to land near the Moon's south pole, where dark craters may hold ice.\n\nFollow WonderBytes for more facts that sound fake but are true.\n\n#Moon #Chandrayaan3 #Astronomy #ScienceFacts #Shorts",
+  "last_sentence_is_cta": true,
+  "scenes": [
+    {
+      "scene": "planet",
+      "preset": "moon"
+    },
+    {
+      "scene": "surface",
+      "preset": "moon"
+    },
+    {
+      "scene": "planet",
+      "preset": "moon",
+      "radius": 80,
+      "y": 225
+    },
+    {
+      "scene": "surface",
+      "preset": "moon"
+    },
+    {
+      "scene": "surface",
+      "preset": "moon"
+    },
+    {
+      "scene": "rocket"
+    },
+    {
+      "scene": "nebula"
+    }
+  ],
+  "music_style": "march",
+  "stat": "FOURTH NATION TO SOFT-LAND ON THE MOON"
+}

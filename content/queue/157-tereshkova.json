@@ -1,0 +1,42 @@
+{
+  "topic": "Valentina Tereshkova, the first woman in space",
+  "script": "The first woman in space flew in 1963, just two years after the first man. Valentina Tereshkova was only 26 years old. Before becoming a cosmonaut, she worked in a textile factory and was an amateur skydiver. She circled Earth 48 times in almost 3 days aboard Vostok 6. That one flight was longer than all of NASA's Mercury flights combined. The next woman in space did not fly until 1982. Follow WonderBytes for more facts that sound fake but are true.",
+  "title": "The First Woman in Space Was 26 #Space #History #Shorts",
+  "description": "In 1963, Valentina Tereshkova circled Earth 48 times in almost 3 days aboard Vostok 6, longer than all of NASA's Mercury flights combined.\n\nFollow WonderBytes for more facts that sound fake but are true.\n\n#Tereshkova #SpaceHistory #Astronomy #ScienceFacts #Shorts",
+  "last_sentence_is_cta": true,
+  "scenes": [
+    {
+      "scene": "rocket"
+    },
+    {
+      "scene": "starfield"
+    },
+    {
+      "scene": "rocket"
+    },
+    {
+      "scene": "orbit"
+    },
+    {
+      "scene": "planet",
+      "preset": "earth"
+    },
+    {
+      "scene": "planet",
+      "preset": "earth",
+      "radius": 45,
+      "y": 200
+    },
+    {
+      "scene": "nebula"
+    }
+  ],
+  "music_style": "music box",
+  "stat": "VOSTOK 6: LONGER THAN EVERY MERCURY FLIGHT",
+  "gauge": {
+    "label": "ORBITS",
+    "value": 48,
+    "max": 50,
+    "unit": "LAPS"
+  }
+}

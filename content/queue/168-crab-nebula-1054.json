@@ -1,0 +1,38 @@
+{
+  "topic": "The supernova of 1054 and the Crab Nebula",
+  "script": "In 1054, a new star appeared in the sky, so bright it could be seen in daytime. Chinese astronomers recorded it shining in daylight for about 23 days. It was really a supernova, the explosion of a giant star. Its glowing wreckage is now called the Crab Nebula. At its heart spins a pulsar that turns about 30 times every second. The Crab Nebula is about 6,500 light-years away and is still expanding. Follow WonderBytes for more facts that sound fake but are true.",
+  "title": "A Star Exploded So Bright It Was Seen in Daytime #Supernova #SpaceFacts #Shorts",
+  "description": "In 1054, a supernova was visible in daylight for about 23 days; its remains are the Crab Nebula.\n\nFollow WonderBytes for more facts that sound fake but are true.\n\n#Supernova #CrabNebula #Astronomy #ScienceFacts #Shorts",
+  "last_sentence_is_cta": true,
+  "scenes": [
+    {
+      "scene": "supernova"
+    },
+    {
+      "scene": "starfield"
+    },
+    {
+      "scene": "supernova"
+    },
+    {
+      "scene": "nebula"
+    },
+    {
+      "scene": "pulsar"
+    },
+    {
+      "scene": "nebula"
+    },
+    {
+      "scene": "starfield"
+    }
+  ],
+  "music_style": "adventure",
+  "stat": "THE CRAB NEBULA, 6,500 LIGHT-YEARS AWAY",
+  "gauge": {
+    "label": "IN DAYLIGHT",
+    "value": 23,
+    "max": 30,
+    "unit": "DAYS"
+  }
+}

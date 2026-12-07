@@ -1,0 +1,45 @@
+{
+  "topic": "KELT-9b, a planet hotter than most stars",
+  "script": "One planet is hotter than most stars, at about 4,300 C on its day side. It is called KELT-9b, and it is a gas giant bigger than Jupiter. It circles a very hot blue-white star in about a day and a half. The heat is so intense that molecules on its day side are thought to be torn apart. Its atmosphere is boiling away into space, and may trail behind it like a comet. It was discovered in 2017 and lies about 670 light-years away. Follow WonderBytes for more facts that sound fake but are true.",
+  "title": "This Planet Is Hotter Than Most Stars #Exoplanet #SpaceFacts #Shorts",
+  "description": "KELT-9b is a gas giant that reaches about 4,300 C on its day side, hotter than most stars.\n\nFollow WonderBytes for more facts that sound fake but are true.\n\n#Exoplanet #KELT9b #Astronomy #ScienceFacts #Shorts",
+  "last_sentence_is_cta": true,
+  "scenes": [
+    {
+      "scene": "planet",
+      "preset": "lava"
+    },
+    {
+      "scene": "planet",
+      "preset": "jupiter",
+      "radius": 45,
+      "y": 200
+    },
+    {
+      "scene": "sun"
+    },
+    {
+      "scene": "planet",
+      "preset": "lava",
+      "radius": 80,
+      "y": 225
+    },
+    {
+      "scene": "comet"
+    },
+    {
+      "scene": "starfield"
+    },
+    {
+      "scene": "galaxy"
+    }
+  ],
+  "music_style": "boss battle",
+  "stat": "ONE YEAR LASTS ABOUT A DAY AND A HALF",
+  "gauge": {
+    "label": "DAY SIDE",
+    "value": 4300,
+    "max": 5000,
+    "unit": "C"
+  }
+}

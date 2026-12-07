@@ -1,0 +1,33 @@
+{
+  "topic": "The Sun turns millions of tons into energy every second",
+  "script": "Every second, the Sun turns about 4 million tons of itself into pure energy. Deep in its core, it fuses about 600 million tons of hydrogen into helium each second. A tiny bit of mass goes missing in each reaction, and it becomes sunlight. That is Einstein's famous equation, E equals m c squared, at work. Even so, the Sun has lost only a tiny fraction of its mass in 4.6 billion years. Scientists expect it to keep shining like this for about 5 billion more years. Follow WonderBytes for more facts that sound fake but are true.",
+  "title": "The Sun Loses 4 Million Tons Every Second #Sun #SpaceFacts #Shorts",
+  "description": "The Sun fuses about 600 million tons of hydrogen each second, turning about 4 million tons of mass into sunlight.\n\nFollow WonderBytes for more facts that sound fake but are true.\n\n#Sun #Fusion #Astronomy #ScienceFacts #Shorts",
+  "last_sentence_is_cta": true,
+  "scenes": [
+    {
+      "scene": "sun"
+    },
+    {
+      "scene": "sun"
+    },
+    {
+      "scene": "eclipse"
+    },
+    {
+      "scene": "starfield"
+    },
+    {
+      "scene": "sun"
+    },
+    {
+      "scene": "planet",
+      "preset": "earth"
+    },
+    {
+      "scene": "galaxy"
+    }
+  ],
+  "music_style": "space ambient",
+  "stat": "600 MILLION TONS OF HYDROGEN FUSED EACH SECOND"
+}

@@ -1,0 +1,38 @@
+{
+  "topic": "Comet Hale-Bopp's record visibility",
+  "script": "Comet Hale-Bopp could be seen without a telescope for about 18 months. That is a record for any comet. It was discovered in 1995 by Alan Hale and Thomas Bopp on the same night. Its icy core is thought to be about 40 to 60 km wide, much bigger than most comets. It was brightest in 1997, and millions of people saw it. It will not come back for over 2,000 years. Follow WonderBytes for more facts that sound fake but are true.",
+  "title": "This Comet Was Visible for 18 Months #Comet #SpaceFacts #Shorts",
+  "description": "Comet Hale-Bopp stayed visible to the naked eye for about 18 months around 1997, a record for any comet.\n\nFollow WonderBytes for more facts that sound fake but are true.\n\n#Comet #HaleBopp #Astronomy #ScienceFacts #Shorts",
+  "last_sentence_is_cta": true,
+  "scenes": [
+    {
+      "scene": "comet"
+    },
+    {
+      "scene": "comet"
+    },
+    {
+      "scene": "telescope"
+    },
+    {
+      "scene": "asteroids"
+    },
+    {
+      "scene": "comet"
+    },
+    {
+      "scene": "starfield"
+    },
+    {
+      "scene": "starfield"
+    }
+  ],
+  "music_style": "waltz",
+  "stat": "FOUND BY TWO PEOPLE ON THE SAME NIGHT",
+  "gauge": {
+    "label": "VISIBLE",
+    "value": 18,
+    "max": 24,
+    "unit": "MONTHS"
+  }
+}

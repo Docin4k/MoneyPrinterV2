@@ -1,0 +1,38 @@
+{
+  "topic": "Auroras on other planets",
+  "script": "Earth isn't the only planet with auroras; Jupiter, Saturn, Uranus and Neptune have them too. Jupiter's auroras can be bigger than Earth and glow mostly in ultraviolet light. Some of their energy comes from material thrown out by its volcanic moon Io. Unlike Earth's, Jupiter's auroras almost never fade away. Mars has patchy auroras, even though it lost its global magnetic field long ago. The Hubble Space Telescope has photographed auroras on Jupiter and Saturn. Follow WonderBytes for more facts that sound fake but are true.",
+  "title": "Other Planets Have Northern Lights Too #Aurora #SpaceFacts #Shorts",
+  "description": "Jupiter, Saturn, Uranus, Neptune and even Mars have auroras, and Jupiter's can be bigger than Earth.\n\nFollow WonderBytes for more facts that sound fake but are true.\n\n#Aurora #Jupiter #Astronomy #ScienceFacts #Shorts",
+  "last_sentence_is_cta": true,
+  "scenes": [
+    {
+      "scene": "aurora"
+    },
+    {
+      "scene": "planet",
+      "preset": "jupiter"
+    },
+    {
+      "scene": "planet",
+      "preset": "io"
+    },
+    {
+      "scene": "planet",
+      "preset": "jupiter",
+      "radius": 80,
+      "y": 225
+    },
+    {
+      "scene": "planet",
+      "preset": "mars"
+    },
+    {
+      "scene": "telescope"
+    },
+    {
+      "scene": "comet"
+    }
+  ],
+  "music_style": "funk",
+  "stat": "JUPITER'S AURORAS CAN BE BIGGER THAN EARTH"
+}

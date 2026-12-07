@@ -1,0 +1,45 @@
+{
+  "topic": "Jupiter's giant magnetic field",
+  "script": "If you could see Jupiter's magnetic field from Earth, it would look bigger than the full Moon. It is by far the biggest magnetic bubble of any planet. Its tail stretches away from the Sun as far as the orbit of Saturn. The field is thought to come from liquid metallic hydrogen deep inside Jupiter. It traps charged particles in radiation belts strong enough to damage spacecraft. NASA's Juno spacecraft arrived at Jupiter in 2016 to study its magnetic field and interior. Follow WonderBytes for more facts that sound fake but are true.",
+  "title": "Jupiter's Invisible Giant Would Look Bigger Than the Moon #Jupiter #SpaceFacts #Shorts",
+  "description": "Jupiter's magnetic field is the biggest of any planet, with a tail reaching as far as Saturn's orbit.\n\nFollow WonderBytes for more facts that sound fake but are true.\n\n#Jupiter #Magnetosphere #Astronomy #ScienceFacts #Shorts",
+  "last_sentence_is_cta": true,
+  "scenes": [
+    {
+      "scene": "planet",
+      "preset": "jupiter"
+    },
+    {
+      "scene": "planet",
+      "preset": "jupiter",
+      "radius": 45,
+      "y": 200
+    },
+    {
+      "scene": "planet",
+      "preset": "saturn",
+      "radius": 45,
+      "y": 200
+    },
+    {
+      "scene": "planet",
+      "preset": "jupiter",
+      "radius": 80,
+      "y": 225
+    },
+    {
+      "scene": "aurora"
+    },
+    {
+      "scene": "planet",
+      "preset": "jupiter",
+      "radius": 60,
+      "y": 210
+    },
+    {
+      "scene": "starfield"
+    }
+  ],
+  "music_style": "waltz",
+  "stat": "ITS TAIL REACHES SATURN'S ORBIT"
+}

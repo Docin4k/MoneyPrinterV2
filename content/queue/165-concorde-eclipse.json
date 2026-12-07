@@ -1,0 +1,39 @@
+{
+  "topic": "A Concorde chased a solar eclipse",
+  "script": "In 1973, a Concorde jet chased a solar eclipse and stayed in the Moon's shadow for 74 minutes. From the ground, a total eclipse never lasts more than about seven and a half minutes. The supersonic jet flew at about twice the speed of sound to keep up with the shadow. Scientists on board watched the Sun's corona through special windows cut in the roof. The flight took off from the Canary Islands and raced the shadow across Africa. No one has ever watched a total eclipse for longer. Follow WonderBytes for more facts that sound fake but are true.",
+  "title": "A Jet Chased an Eclipse for 74 Minutes #Eclipse #SpaceFacts #Shorts",
+  "description": "In 1973, a Concorde flying at twice the speed of sound stayed in the Moon's shadow for 74 minutes.\n\nFollow WonderBytes for more facts that sound fake but are true.\n\n#Eclipse #Concorde #Astronomy #ScienceFacts #Shorts",
+  "last_sentence_is_cta": true,
+  "scenes": [
+    {
+      "scene": "eclipse"
+    },
+    {
+      "scene": "eclipse"
+    },
+    {
+      "scene": "rocket"
+    },
+    {
+      "scene": "sun"
+    },
+    {
+      "scene": "planet",
+      "preset": "earth"
+    },
+    {
+      "scene": "eclipse"
+    },
+    {
+      "scene": "nebula"
+    }
+  ],
+  "music_style": "music box",
+  "stat": "A SUPERSONIC JET RACED THE MOON'S SHADOW",
+  "gauge": {
+    "label": "TOTALITY",
+    "value": 74,
+    "max": 80,
+    "unit": "MIN"
+  }
+}
