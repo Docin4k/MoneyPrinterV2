@@ -1,0 +1,38 @@
+{
+  "topic": "The smallest living dinosaur",
+  "script": "The smallest dinosaur alive today is the bee hummingbird. It is about 5 to 6 cm long and weighs about 2 grams. It lives only in Cuba. Like all birds, it is a living dinosaur. Its tiny heart can beat over 1,000 times a minute. Its nest is about the size of a coin, made from cobwebs, lichen and bark. Follow DinoBytes for more prehistoric facts.",
+  "title": "The Smallest Dinosaur Weighs 2 Grams #Hummingbird #DinoFacts #Shorts",
+  "description": "The bee hummingbird of Cuba, about 5 to 6 cm long and 2 grams, is the smallest living dinosaur.\n\nFollow DinoBytes for more prehistoric facts.\n\n#Hummingbird #Birds #Dinosaurs #ScienceFacts #Shorts",
+  "last_sentence_is_cta": true,
+  "scenes": [
+    {
+      "scene": "raptor"
+    },
+    {
+      "scene": "raptor"
+    },
+    {
+      "scene": "raptor"
+    },
+    {
+      "scene": "trex"
+    },
+    {
+      "scene": "raptor"
+    },
+    {
+      "scene": "eggs"
+    },
+    {
+      "scene": "volcano"
+    }
+  ],
+  "music_style": "march",
+  "stat": "IT LIVES ONLY IN CUBA",
+  "gauge": {
+    "label": "WEIGHT",
+    "value": 2,
+    "max": 5,
+    "unit": "G"
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "topic": "Giant fossil poop from a T. rex",
+  "script": "Fossil poop is called a coprolite, and some are huge. One found in Canada, described in 1998, is about 44 cm long. It is full of crushed bone, and scientists think a T. rex made it. That shows T. rex crunched up bones as well as eating meat. Coprolites help scientists work out what extinct animals ate. Some contain seeds, fish scales or even traces of parasites. Follow DinoBytes for more prehistoric facts.",
+  "title": "Scientists Found Giant T. rex Poop #TRex #DinoFacts #Shorts",
+  "description": "A 44 cm coprolite from Canada full of crushed bone was probably made by a T. rex.\n\nFollow DinoBytes for more prehistoric facts.\n\n#TRex #Fossils #Dinosaurs #ScienceFacts #Shorts",
+  "last_sentence_is_cta": true,
+  "scenes": [
+    {
+      "scene": "fossil"
+    },
+    {
+      "scene": "fossil"
+    },
+    {
+      "scene": "trex"
+    },
+    {
+      "scene": "trex"
+    },
+    {
+      "scene": "fossil"
+    },
+    {
+      "scene": "fossil"
+    },
+    {
+      "scene": "sauropod"
+    }
+  ],
+  "music_style": "adventure",
+  "stat": "FULL OF CRUSHED BONE",
+  "gauge": {
+    "label": "LENGTH",
+    "value": 44,
+    "max": 50,
+    "unit": "CM"
+  }
+}

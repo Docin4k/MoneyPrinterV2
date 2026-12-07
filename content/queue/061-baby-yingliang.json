@@ -1,0 +1,38 @@
+{
+  "topic": "A dinosaur embryo curled like a bird chick",
+  "script": "A baby dinosaur was found curled up inside its egg, just like a bird about to hatch. Scientists nicknamed it Baby Yingliang. It is an oviraptorosaur, a feathered dinosaur with a toothless beak. It is about 66 to 72 million years old and was found in southern China. Its head was tucked under its body, a pose bird chicks use just before hatching. Its egg was found in 2000, but scientists only described it in 2021. Follow DinoBytes for more prehistoric facts.",
+  "title": "A Baby Dinosaur Found Curled Up in Its Egg #Dinosaur #DinoFacts #Shorts",
+  "description": "Baby Yingliang, a 66 to 72 million year old dinosaur embryo, is tucked inside its egg like a bird chick.\n\nFollow DinoBytes for more prehistoric facts.\n\n#Dinosaurs #DinosaurEggs #Prehistoric #ScienceFacts #Shorts",
+  "last_sentence_is_cta": true,
+  "scenes": [
+    {
+      "scene": "eggs"
+    },
+    {
+      "scene": "eggs"
+    },
+    {
+      "scene": "raptor"
+    },
+    {
+      "scene": "fossil"
+    },
+    {
+      "scene": "eggs"
+    },
+    {
+      "scene": "fossil"
+    },
+    {
+      "scene": "sauropod"
+    }
+  ],
+  "music_style": "adventure",
+  "stat": "FOUND IN 2000, DESCRIBED IN 2021",
+  "gauge": {
+    "label": "AGE",
+    "value": 72,
+    "max": 80,
+    "unit": "M YRS"
+  }
+}

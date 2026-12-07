@@ -1,0 +1,32 @@
+{
+  "topic": "The La Brea Tar Pits",
+  "script": "In the middle of Los Angeles, there are pits of sticky asphalt full of Ice Age fossils. Animals got stuck in the tar, and predators that came to eat them got stuck too. Scientists have dug up millions of fossils there. Dire wolves are among the most common big animals found, with thousands of them. There are also saber-toothed cats, mammoths and giant ground sloths. The asphalt still oozes up today, and digging continues. Follow DinoBytes for more prehistoric facts.",
+  "title": "There Are Ice Age Fossils in the Middle of Los Angeles #IceAge #DinoFacts #Shorts",
+  "description": "The La Brea Tar Pits in Los Angeles have trapped millions of Ice Age fossils, including thousands of dire wolves.\n\nFollow DinoBytes for more prehistoric facts.\n\n#LaBrea #IceAge #Fossils #ScienceFacts #Shorts",
+  "last_sentence_is_cta": true,
+  "scenes": [
+    {
+      "scene": "fossil"
+    },
+    {
+      "scene": "mammoth"
+    },
+    {
+      "scene": "fossil"
+    },
+    {
+      "scene": "mammoth"
+    },
+    {
+      "scene": "mammoth"
+    },
+    {
+      "scene": "fossil"
+    },
+    {
+      "scene": "fossil"
+    }
+  ],
+  "music_style": "boss battle",
+  "stat": "THOUSANDS OF DIRE WOLVES FOUND"
+}

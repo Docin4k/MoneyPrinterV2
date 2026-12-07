@@ -1,0 +1,38 @@
+{
+  "topic": "The Irish elk, a giant Ice Age deer",
+  "script": "The Irish elk was a giant deer with antlers up to about 3.6 meters across. Despite its name, it was not an elk, and it did not only live in Ireland. It lived across Europe and Asia during the Ice Age. Many skeletons have been found in Irish bogs, which is how it got its name. Males probably used their huge antlers to show off and win mates. The last ones may have lived about 7,700 years ago, in Siberia. Follow DinoBytes for more prehistoric facts.",
+  "title": "This Deer Had Antlers 3.6 Meters Wide #IceAge #DinoFacts #Shorts",
+  "description": "The Irish elk was a giant Ice Age deer, not an elk, with antlers up to about 3.6 meters across.\n\nFollow DinoBytes for more prehistoric facts.\n\n#IrishElk #IceAge #Prehistoric #ScienceFacts #Shorts",
+  "last_sentence_is_cta": true,
+  "scenes": [
+    {
+      "scene": "mammoth"
+    },
+    {
+      "scene": "mammoth"
+    },
+    {
+      "scene": "mammoth"
+    },
+    {
+      "scene": "fossil"
+    },
+    {
+      "scene": "mammoth"
+    },
+    {
+      "scene": "mammoth"
+    },
+    {
+      "scene": "pterosaur"
+    }
+  ],
+  "music_style": "primeval",
+  "stat": "THE LAST ONES LIVED ABOUT 7,700 YEARS AGO",
+  "gauge": {
+    "label": "ANTLERS",
+    "value": 3.6,
+    "max": 4,
+    "unit": "M"
+  }
+}

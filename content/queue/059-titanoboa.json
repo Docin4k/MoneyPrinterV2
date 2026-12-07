@@ -1,0 +1,38 @@
+{
+  "topic": "Titanoboa, the giant snake",
+  "script": "Titanoboa was a snake about 13 meters long, as long as a bus. Scientists estimate it weighed around a tonne. It lived about 60 million years ago, not long after most dinosaurs died out. Its fossils were found in a coal mine in Colombia. It probably lived in rivers and swamps, a bit like an anaconda. A snake this big suggests the area was very warm back then. Follow DinoBytes for more prehistoric facts.",
+  "title": "A Snake as Long as a Bus #Titanoboa #DinoFacts #Shorts",
+  "description": "Titanoboa was a snake about 13 meters long that lived about 60 million years ago in what is now Colombia.\n\nFollow DinoBytes for more prehistoric facts.\n\n#Titanoboa #Snake #Prehistoric #ScienceFacts #Shorts",
+  "last_sentence_is_cta": true,
+  "scenes": [
+    {
+      "scene": "volcano"
+    },
+    {
+      "scene": "fossil"
+    },
+    {
+      "scene": "impact"
+    },
+    {
+      "scene": "fossil"
+    },
+    {
+      "scene": "volcano"
+    },
+    {
+      "scene": "volcano"
+    },
+    {
+      "scene": "fossil"
+    }
+  ],
+  "music_style": "dino stomp",
+  "stat": "FOUND IN A COAL MINE IN COLOMBIA",
+  "gauge": {
+    "label": "LENGTH",
+    "value": 13,
+    "max": 15,
+    "unit": "M"
+  }
+}

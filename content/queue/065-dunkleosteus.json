@@ -1,0 +1,38 @@
+{
+  "topic": "Dunkleosteus, the armored fish",
+  "script": "Dunkleosteus was an armored fish with no teeth, just sharp bony blades in its jaws. The blades rubbed together and kept themselves sharp. It lived about 360 million years ago, long before the dinosaurs. Its head and chest were covered in thick plates of bone. It was once thought to reach 10 meters, but newer studies suggest about 4 meters. Scientists think it could open its mouth very fast to suck in prey. Follow DinoBytes for more prehistoric facts.",
+  "title": "This Fish Had Blades Instead of Teeth #Dunkleosteus #DinoFacts #Shorts",
+  "description": "Dunkleosteus was an armored fish from about 360 million years ago with self-sharpening bony blades instead of teeth.\n\nFollow DinoBytes for more prehistoric facts.\n\n#Dunkleosteus #Prehistoric #Fossils #ScienceFacts #Shorts",
+  "last_sentence_is_cta": true,
+  "scenes": [
+    {
+      "scene": "cambrian"
+    },
+    {
+      "scene": "cambrian"
+    },
+    {
+      "scene": "deep_sea"
+    },
+    {
+      "scene": "fossil"
+    },
+    {
+      "scene": "shark"
+    },
+    {
+      "scene": "cambrian"
+    },
+    {
+      "scene": "sauropod"
+    }
+  ],
+  "music_style": "explorer",
+  "stat": "SELF-SHARPENING BONE BLADES",
+  "gauge": {
+    "label": "AGE",
+    "value": 360,
+    "max": 400,
+    "unit": "M YRS"
+  }
+}

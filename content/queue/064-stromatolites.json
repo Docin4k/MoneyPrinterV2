@@ -1,0 +1,33 @@
+{
+  "topic": "Stromatolites, rocks built by bacteria",
+  "script": "Some of the oldest signs of life on Earth are rocks built by bacteria. These layered rocks are called stromatolites, and some may be about 3.5 billion years old. They form as mats of microbes trap mud and grow upward, layer by layer. Microbes like these helped fill Earth's air with oxygen. Living stromatolites still grow today in a few salty bays, like Shark Bay in Australia. For most of Earth's history, all life was tiny like this. Follow DinoBytes for more prehistoric facts.",
+  "title": "These Rocks Were Built by Bacteria #EarlyLife #DinoFacts #Shorts",
+  "description": "Stromatolites are layered rocks built by microbes, some possibly 3.5 billion years old, and they still grow in Shark Bay.\n\nFollow DinoBytes for more prehistoric facts.\n\n#Stromatolites #EarlyLife #Prehistoric #ScienceFacts #Shorts",
+  "last_sentence_is_cta": true,
+  "scenes": [
+    {
+      "scene": "cambrian"
+    },
+    {
+      "scene": "fossil"
+    },
+    {
+      "scene": "cambrian"
+    },
+    {
+      "scene": "planet",
+      "preset": "earth"
+    },
+    {
+      "scene": "ocean_surface"
+    },
+    {
+      "scene": "cambrian"
+    },
+    {
+      "scene": "volcano"
+    }
+  ],
+  "music_style": "jungle",
+  "stat": "STILL GROWING IN SHARK BAY, AUSTRALIA"
+}

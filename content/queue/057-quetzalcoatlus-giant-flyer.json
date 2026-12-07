@@ -1,0 +1,39 @@
+{
+  "topic": "Quetzalcoatlus, one of the biggest flying animals ever",
+  "script": "Quetzalcoatlus was a flying reptile with wings about 10 meters across. Standing on the ground, it may have been about as tall as a giraffe. It was a pterosaur, not a dinosaur, though the two were close relatives. It lived about 68 to 66 million years ago, in what is now Texas. It is named after Quetzalcoatl, a feathered serpent god of the Aztecs. Scientists think it hunted small animals on the ground, a bit like a giant stork. Follow DinoBytes for more prehistoric facts.",
+  "title": "This Flyer Was as Tall as a Giraffe #Pterosaur #DinoFacts #Shorts",
+  "description": "Quetzalcoatlus was a pterosaur with wings about 10 meters across that may have stood as tall as a giraffe.\n\nFollow DinoBytes for more prehistoric facts.\n\n#Quetzalcoatlus #Pterosaur #Prehistoric #ScienceFacts #Shorts",
+  "last_sentence_is_cta": true,
+  "scenes": [
+    {
+      "scene": "pterosaur"
+    },
+    {
+      "scene": "pterosaur"
+    },
+    {
+      "scene": "pterosaur"
+    },
+    {
+      "scene": "sauropod",
+      "mood": "dusk"
+    },
+    {
+      "scene": "pterosaur"
+    },
+    {
+      "scene": "pterosaur"
+    },
+    {
+      "scene": "sauropod"
+    }
+  ],
+  "music_style": "explorer",
+  "stat": "A PTEROSAUR, NOT A DINOSAUR",
+  "gauge": {
+    "label": "WINGSPAN",
+    "value": 10,
+    "max": 12,
+    "unit": "M"
+  }
+}

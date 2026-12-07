@@ -1,0 +1,38 @@
+{
+  "topic": "Deinosuchus, the crocodile that hunted dinosaurs",
+  "script": "Deinosuchus was a giant relative of alligators that may have reached about 10 meters long. It lived about 80 to 75 million years ago in North America. Dinosaur bones have been found with its bite marks. Scientists think it ambushed dinosaurs at the water's edge. Its thick, blunt teeth were good for crushing turtles and bones. It was not a dinosaur, but a crocodylian, like today's crocodiles. Follow DinoBytes for more prehistoric facts.",
+  "title": "This Giant Crocodile Hunted Dinosaurs #Deinosuchus #DinoFacts #Shorts",
+  "description": "Deinosuchus, a giant alligator relative up to about 10 meters long, left bite marks on dinosaur bones.\n\nFollow DinoBytes for more prehistoric facts.\n\n#Deinosuchus #Crocodile #Prehistoric #ScienceFacts #Shorts",
+  "last_sentence_is_cta": true,
+  "scenes": [
+    {
+      "scene": "mosasaur"
+    },
+    {
+      "scene": "volcano"
+    },
+    {
+      "scene": "fossil"
+    },
+    {
+      "scene": "sauropod"
+    },
+    {
+      "scene": "mosasaur"
+    },
+    {
+      "scene": "mosasaur"
+    },
+    {
+      "scene": "fossil"
+    }
+  ],
+  "music_style": "dino stomp",
+  "stat": "DINOSAUR BONES WITH ITS BITE MARKS",
+  "gauge": {
+    "label": "LENGTH",
+    "value": 10,
+    "max": 12,
+    "unit": "M"
+  }
+}
