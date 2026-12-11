@@ -5,6 +5,7 @@ Run from the project folder:
     python scripts/queue_tools.py check             # validate every script in the queue
     python scripts/queue_tools.py topics            # list every topic/title already used
     python scripts/queue_tools.py add new.json      # validate, number and add new scripts
+    python scripts/queue_tools.py preview 155 168 out.png   # render a QA contact sheet
 
 `add` takes a JSON list of scripts, each like:
 
@@ -16,7 +17,14 @@ Run from the project folder:
      "hashtags": "#Pluto #Space #ScienceFacts #Shorts",
      "scenes": ["planet:pluto", "planet:pluto:75:215", "rocket", "sun", "planet:moon"],
      "stat": "A HEART 1,000 KM WIDE",                          (optional, HUD layout)
-     "gauge": {"label": "DISTANCE", "value": 5.9, "max": 7, "unit": "BN KM"}}   (optional)
+     "gauge": {"label": "DISTANCE", "value": 5.9, "max": 7, "unit": "BN KM"},   (optional)
+     "hook_type": "impossible_number",     (optional, one of HOOK_TYPES; used to learn what works)
+     "experiment": "short question hook",  (optional, what this video is testing)
+     "sources": ["https://..."]}           (optional, the fact checker's sources)
+
+New scripts must also pass the hook rules (see content/PIPELINE.md): the first
+sentence fits in one caption box so the hook reads in a single glance, and the
+title fits the title box.
 
 Scene shorthand: "planet:<preset>[:radius[:y]]", "surface:<preset>[:rover|:volcano|:footprints]",
 or a scene name (see content/README.md). The call to action sentence, its scene and
@@ -39,6 +47,12 @@ CHANNEL = json.load(open(os.path.join(ROOT, "content", "channel.json")))
 CTA = CHANNEL["cta"]
 # Scenes for the closing call to action, rotating (set "cta_scenes" in channel.json)
 CTA_SCENES = CHANNEL.get("cta_scenes", ["starfield", "nebula", "galaxy", "comet"])
+
+
+# Hook styles the Hook Editor labels each script with (content/PIPELINE.md)
+HOOK_TYPES = ("impossible_number", "comparison", "myth_bust", "superlative",
+              "you_hook", "question", "secret", "countdown")
+HOOK_MAX_WORDS = 14
 
 
 def split_sentences(script: str) -> list:
@@ -103,10 +117,86 @@ def validate(name: str, spec: dict) -> list:
         problems.append(f"characters the pixel font lacks: {missing}")
     if spec.get("music_style") and spec["music_style"] not in STYLES:
         problems.append(f"unknown music_style '{spec['music_style']}'")
+    if spec.get("title"):
+        import pixel_hud
+        title = re.sub(r"\s*#\w+", "", spec["title"]).strip()
+        inner = pixel_hud.HW - 2 * pixel_hud.MARGIN - 20
+        scale, lines = pixel_hud.title_layout(title)
+        if len(pixel_hud._lines(title, scale, inner)) > len(lines) or \
+                max((len(w) for w in title.split()), default=0) * 6 * scale - scale > inner:
+            problems.append("title is too long for the title box; shorten it")
+    if spec.get("hook_type") and spec["hook_type"] not in HOOK_TYPES:
+        problems.append(f"unknown hook_type '{spec['hook_type']}' (use one of {', '.join(HOOK_TYPES)})")
     for s in sentences:
         if len(s.split()) > 28:
             problems.append(f"sentence too long to read in time: {s[:50]}...")
     return [f"{name}: {p}" for p in problems]
+
+
+def hook_problems(first: str) -> list:
+    """Hook rules for new scripts: the opening sentence reads in one glance."""
+    import pixel_hud
+    problems = []
+    if len(first.split()) > HOOK_MAX_WORDS:
+        problems.append(f"hook is {len(first.split())} words (max {HOOK_MAX_WORDS}): {first}")
+    elif len(caption_chunks(first)) > 1:
+        problems.append(f"hook doesn't fit in one caption box: {first}")
+    return problems
+
+
+def caption_chunks(sentence: str) -> list:
+    """The caption pieces a sentence is shown in (same rule as YouTube._balanced_chunks)."""
+    import pixel_hud
+    words = sentence.split()
+    width = pixel_hud.HW - 2 * pixel_hud.MARGIN - 24
+    for n in range(1, len(words) + 1):
+        target = len(sentence) / n
+        chunks, current = [], []
+        for word in words:
+            if current and len(" ".join(current)) >= target and len(chunks) < n - 1:
+                chunks.append(" ".join(current))
+                current = []
+            current.append(word)
+        chunks.append(" ".join(current))
+        if all(len(pixel_hud._lines(c, 3, width)) <= 3 for c in chunks):
+            return chunks
+    return words
+
+
+def cmd_preview(first: int, last: int, out: str) -> int:
+    """Contact sheet for Visual QA: per script, the opening frame exactly as
+    viewers first see it (title, stat, gauge, hook caption) and every scene."""
+    import numpy as np
+    from PIL import Image, ImageDraw
+    files = [f for f in queue_files() if first <= int(f.split("-", 1)[0]) <= last]
+    if not files:
+        print("no scripts in that range")
+        return 1
+    handle = CHANNEL.get("handle") or "@" + re.sub(r"\W", "", CHANNEL.get("name", "")).upper()
+    rows = []
+    for f in files:
+        spec = json.load(open(os.path.join(QUEUE, f)))
+        sentences = split_sentences(spec["script"])
+        pa.OVERLAY = {"title": re.sub(r"\s*#\w+", "", spec["title"]).strip(), "stat": spec.get("stat", ""),
+                      "gauge": spec.get("gauge"), "handle": handle}
+        pa.CAPTIONS = [(0.0, 99.0, caption_chunks(sentences[0])[0])]
+        n = len(sentences) - 1
+        opening = pa.render_frame(spec["scenes"][0], 1.5, 7, footer=f"FACT 1 / {n}", t_abs=5.0)
+        pa.OVERLAY, pa.CAPTIONS = None, None
+        thumbs = [pa.upscale(pa.render_frame(sc, 1.0, 7 + i)) for i, sc in enumerate(spec["scenes"])]
+        h = 480
+        tiles = [Image.fromarray(opening).resize((270, h))]
+        tiles += [Image.fromarray(t).resize((135, 240)) for t in thumbs]
+        row = Image.new("RGB", (270 + 135 * 4 + 20, h + 24), (20, 20, 20))
+        row.paste(tiles[0], (0, 24))
+        for i, t in enumerate(tiles[1:]):
+            row.paste(t, (280 + (i % 4) * 135, 24 + (i // 4) * 240))
+        ImageDraw.Draw(row).text((4, 4), f[:-5], fill=(255, 220, 80))
+        rows.append(np.array(row))
+    sheet = np.concatenate(rows, axis=0)
+    Image.fromarray(sheet).save(out)
+    print(f"wrote {out} ({len(files)} scripts)")
+    return 0
 
 
 def cmd_check() -> int:
@@ -162,7 +252,11 @@ def cmd_add(path: str) -> int:
             spec["stat"] = item["stat"]
         if item.get("gauge"):
             spec["gauge"] = item["gauge"]
+        for key in ("hook_type", "experiment", "sources"):
+            if item.get(key):
+                spec[key] = item[key]
         problems += validate(name, spec)
+        problems += [f"{name}: {p}" for p in hook_problems(sentences[0] if sentences else "")]
         used_slugs.add(slug)
         out.append((name, spec))
 
@@ -178,9 +272,11 @@ def cmd_add(path: str) -> int:
 
 
 if __name__ == "__main__":
-    if len(sys.argv) < 2 or sys.argv[1] not in ("check", "topics", "add"):
+    if len(sys.argv) < 2 or sys.argv[1] not in ("check", "topics", "add", "preview"):
         print(__doc__)
         sys.exit(2)
+    if sys.argv[1] == "preview":
+        sys.exit(cmd_preview(int(sys.argv[2]), int(sys.argv[3]), sys.argv[4]))
     if sys.argv[1] == "add":
         sys.exit(cmd_add(sys.argv[2]))
     sys.exit(cmd_check() if sys.argv[1] == "check" else cmd_topics())
