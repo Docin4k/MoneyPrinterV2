@@ -1,0 +1,37 @@
+{
+  "topic": "Octopuses taste with their suckers",
+  "script": "Octopuses taste with their arms. Their suckers are covered in receptors that can taste what they touch. A large octopus can have around 2,000 suckers. So an arm can sense prey just by touching it. In 2020, scientists identified the taste receptors in the suckers of California two-spot octopuses. This lets octopuses hunt by feeling into cracks they can't see into. Follow Pixel Abyss for more strange facts from the deep.",
+  "title": "Octopus Arms Hunt by Taste #Octopus #OceanFacts #Shorts",
+  "description": "Octopus suckers are covered in receptors that taste what they touch, so their arms can find hidden prey.\n\nFollow Pixel Abyss for more strange facts from the deep.\n\n#Octopus #Ocean #Animals #ScienceFacts #Shorts",
+  "last_sentence_is_cta": true,
+  "scenes": [
+    {
+      "scene": "octopus"
+    },
+    {
+      "scene": "octopus"
+    },
+    {
+      "scene": "octopus"
+    },
+    {
+      "scene": "coral_reef"
+    },
+    {
+      "scene": "octopus"
+    },
+    {
+      "scene": "octopus"
+    },
+    {
+      "scene": "jellyfish"
+    }
+  ],
+  "music_style": "bioluminescence",
+  "stat": "AROUND 2,000 SUCKERS",
+  "hook_type": "secret",
+  "sources": [
+    "https://doi.org/10.1016/j.cell.2020.09.008",
+    "https://blogs.scientificamerican.com/octopus-chronicles/octopus-how-do-you-count-your-suckers/"
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "topic": "The lion's mane jellyfish",
+  "script": "One jellyfish outstretched a blue whale. The lion's mane jellyfish is one of the longest animals in the world. One found in the 1800s had tentacles about 37 meters long. The biggest blue whales reach about 30 meters long. Its sting is painful to people, but rarely deadly. It lives in cold waters of the Arctic, North Atlantic and North Pacific. Follow Pixel Abyss for more strange facts from the deep.",
+  "title": "This Jellyfish Was Longer Than a Blue Whale #Jellyfish #OceanFacts #Shorts",
+  "description": "A lion's mane jellyfish found in 1870 had tentacles about 37 meters long, longer than a blue whale.\n\nFollow Pixel Abyss for more strange facts from the deep.\n\n#Jellyfish #Ocean #Animals #ScienceFacts #Shorts",
+  "last_sentence_is_cta": true,
+  "scenes": [
+    {
+      "scene": "jellyfish"
+    },
+    {
+      "scene": "jellyfish"
+    },
+    {
+      "scene": "jellyfish"
+    },
+    {
+      "scene": "whale"
+    },
+    {
+      "scene": "jellyfish"
+    },
+    {
+      "scene": "ocean_surface"
+    },
+    {
+      "scene": "fish_school"
+    }
+  ],
+  "music_style": "deep current",
+  "stat": "FOUND IN COLD NORTHERN WATERS",
+  "gauge": {
+    "label": "TENTACLES",
+    "value": 37,
+    "max": 40,
+    "unit": "M"
+  },
+  "hook_type": "comparison",
+  "sources": [
+    "https://www.guinnessworldrecords.com/world-records/70599-largest-jellyfish"
+  ]
+}

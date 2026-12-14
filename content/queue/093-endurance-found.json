@@ -1,0 +1,44 @@
+{
+  "topic": "Shackleton's ship Endurance was found in 2022",
+  "script": "Shackleton's lost ship was found in 2022. The Endurance sank in 1915 after being crushed by sea ice near Antarctica. All 28 men of the Endurance crew survived after an epic escape. Searchers found it about 3,000 meters down in the Weddell Sea. Its name was still clearly readable on the stern after more than 100 years. The wreck is protected, so it's being left where it lies. Follow Pixel Abyss for more strange facts from the deep.",
+  "title": "The Ship Lost in the Antarctic Ice #Shipwreck #OceanFacts #Shorts",
+  "description": "Shackleton's Endurance sank in 1915 and was found in 2022 about 3,000 meters down, its name still readable.\n\nFollow Pixel Abyss for more strange facts from the deep.\n\n#Endurance #Shipwreck #Ocean #History #Shorts",
+  "last_sentence_is_cta": true,
+  "scenes": [
+    {
+      "scene": "shipwreck"
+    },
+    {
+      "scene": "ocean_surface"
+    },
+    {
+      "scene": "ocean_surface"
+    },
+    {
+      "scene": "submarine"
+    },
+    {
+      "scene": "shipwreck"
+    },
+    {
+      "scene": "shipwreck"
+    },
+    {
+      "scene": "jellyfish"
+    }
+  ],
+  "music_style": "bioluminescence",
+  "stat": "ITS NAME WAS STILL READABLE",
+  "gauge": {
+    "label": "DEPTH",
+    "value": 3000,
+    "max": 3500,
+    "unit": "M"
+  },
+  "hook_type": "secret",
+  "experiment": "famous person named in the hook",
+  "sources": [
+    "https://noc.ac.uk/news/sir-ernest-shackletons-ship-endurance-discovered",
+    "https://www.npr.org/2022/03/09/1085432575/ernest-shackleton-ship-endurance-found-antarctica"
+  ]
+}

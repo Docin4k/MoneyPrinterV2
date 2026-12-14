@@ -1,0 +1,37 @@
+{
+  "topic": "Sea turtles navigate with Earth's magnetic field",
+  "script": "Sea turtles read Earth's magnetic field. Baby loggerheads can sense both the strength and the angle of the field. Many parts of the ocean have their own magnetic signature, like an address. This helps hatchlings stay in safe ocean currents across the North Atlantic. Years later, females often return to nest near the beach where they hatched. Scientists think they may find it by remembering that beach's magnetic signature. Follow Pixel Abyss for more strange facts from the deep.",
+  "title": "How Sea Turtles Find Their Way Home #SeaTurtle #OceanFacts #Shorts",
+  "description": "Sea turtles sense Earth's magnetic field, which works like a map and may help females return to the beaches where they hatched.\n\nFollow Pixel Abyss for more strange facts from the deep.\n\n#SeaTurtle #Ocean #Animals #ScienceFacts #Shorts",
+  "last_sentence_is_cta": true,
+  "scenes": [
+    {
+      "scene": "sea_turtle"
+    },
+    {
+      "scene": "sea_turtle"
+    },
+    {
+      "scene": "planet",
+      "preset": "earth"
+    },
+    {
+      "scene": "ocean_surface"
+    },
+    {
+      "scene": "sea_turtle"
+    },
+    {
+      "scene": "sea_turtle"
+    },
+    {
+      "scene": "kelp_forest"
+    }
+  ],
+  "music_style": "explorer",
+  "stat": "IT WORKS LIKE A MAGNETIC ADDRESS",
+  "hook_type": "secret",
+  "sources": [
+    "https://lohmannlab.web.unc.edu/"
+  ]
+}

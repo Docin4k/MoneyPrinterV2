@@ -1,0 +1,44 @@
+{
+  "topic": "The leafy seadragon",
+  "script": "This fish looks just like seaweed. The leafy seadragon is covered in leaf-shaped flaps that help it hide. It lives only off the southern and western coasts of Australia. It drifts slowly, steered by tiny see-through fins. Like seahorses, it's the males that carry the eggs, under the tail. It grows to about 30 cm long and eats tiny shrimp-like animals. Follow Pixel Abyss for more strange facts from the deep.",
+  "title": "The Fish That Pretends to Be a Plant #Seadragon #OceanFacts #Shorts",
+  "description": "The leafy seadragon of southern Australia hides with leaf-shaped flaps, and the males carry the eggs.\n\nFollow Pixel Abyss for more strange facts from the deep.\n\n#Seadragon #KelpForest #Ocean #ScienceFacts #Shorts",
+  "last_sentence_is_cta": true,
+  "scenes": [
+    {
+      "scene": "kelp_forest"
+    },
+    {
+      "scene": "kelp_forest"
+    },
+    {
+      "scene": "planet",
+      "preset": "earth"
+    },
+    {
+      "scene": "kelp_forest"
+    },
+    {
+      "scene": "kelp_forest"
+    },
+    {
+      "scene": "kelp_forest"
+    },
+    {
+      "scene": "jellyfish"
+    }
+  ],
+  "music_style": "midnight zone",
+  "stat": "ONLY FOUND OFF AUSTRALIA",
+  "gauge": {
+    "label": "LENGTH",
+    "value": 30,
+    "max": 40,
+    "unit": "CM"
+  },
+  "hook_type": "secret",
+  "sources": [
+    "https://australian.museum/learn/animals/fishes/leafy-seadragon-phycodurus-eques/",
+    "https://fishesofaustralia.net.au/home/species/3126"
+  ]
+}

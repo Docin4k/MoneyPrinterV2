@@ -1,0 +1,42 @@
+{
+  "topic": "How fast baby blue whales grow",
+  "script": "Baby blue whales gain about 90 kg a day. A newborn blue whale is about 7 meters long. It can weigh around 2,500 kg at birth. It drinks hundreds of liters of very rich milk every day. Blue whale milk can be about 35 to 50% fat. Calves nurse for about 6 to 8 months before feeding on krill. Follow Pixel Abyss for more strange facts from the deep.",
+  "title": "Blue Whale Babies Drink Hundreds of Liters a Day #BlueWhale #OceanFacts #Shorts",
+  "description": "Blue whale calves are born about 7 meters long and gain about 90 kg a day on very fatty milk.\n\nFollow Pixel Abyss for more strange facts from the deep.\n\n#BlueWhale #Whales #Ocean #ScienceFacts #Shorts",
+  "last_sentence_is_cta": true,
+  "scenes": [
+    {
+      "scene": "whale"
+    },
+    {
+      "scene": "whale"
+    },
+    {
+      "scene": "whale"
+    },
+    {
+      "scene": "whale"
+    },
+    {
+      "scene": "whale"
+    },
+    {
+      "scene": "fish_school"
+    },
+    {
+      "scene": "kelp_forest"
+    }
+  ],
+  "music_style": "sonar",
+  "stat": "BORN ABOUT 7 METERS LONG",
+  "gauge": {
+    "label": "DAILY GAIN",
+    "value": 90,
+    "max": 100,
+    "unit": "KG"
+  },
+  "hook_type": "impossible_number",
+  "sources": [
+    "https://aquariumofpacific.org/onlinelearningcenter/species/blue_whale"
+  ]
+}

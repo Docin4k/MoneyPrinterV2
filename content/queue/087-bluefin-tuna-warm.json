@@ -1,0 +1,44 @@
+{
+  "topic": "Bluefin tuna are warm-bodied fish",
+  "script": "Why don't bluefin tuna get cold? Unlike most fish, they keep parts of their body warmer than the water. Their muscles can be more than 10 degrees Celsius warmer than the sea around them. A net of blood vessels traps heat from their muscles before it escapes through the gills. That lets Atlantic bluefin dive into cold depths and cross the whole Atlantic. The biggest can weigh over 600 kg. Follow Pixel Abyss for more strange facts from the deep.",
+  "title": "Bluefin Tuna Are Warm-Bodied Fish #Tuna #OceanFacts #Shorts",
+  "description": "Bluefin tuna keep their muscles more than 10 degrees Celsius warmer than the water, letting them dive deep and cross oceans.\n\nFollow Pixel Abyss for more strange facts from the deep.\n\n#Tuna #Ocean #Fish #ScienceFacts #Shorts",
+  "last_sentence_is_cta": true,
+  "scenes": [
+    {
+      "scene": "fish_school"
+    },
+    {
+      "scene": "fish_school"
+    },
+    {
+      "scene": "deep_sea"
+    },
+    {
+      "scene": "fish_school"
+    },
+    {
+      "scene": "trench"
+    },
+    {
+      "scene": "fish_school"
+    },
+    {
+      "scene": "fish_school"
+    }
+  ],
+  "music_style": "deep current",
+  "stat": "THEY CROSS THE WHOLE ATLANTIC",
+  "gauge": {
+    "label": "WEIGHT",
+    "value": 600,
+    "max": 700,
+    "unit": "KG"
+  },
+  "hook_type": "question",
+  "experiment": "question hook",
+  "sources": [
+    "https://www.floridamuseum.ufl.edu/discover-fish/species-profiles/bluefin-tuna/",
+    "https://fishbase.se/summary/SpeciesSummary.php?id=147"
+  ]
+}

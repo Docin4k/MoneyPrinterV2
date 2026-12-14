@@ -1,0 +1,37 @@
+{
+  "topic": "Lionfish invaded the Atlantic",
+  "script": "Lionfish don't belong in the Atlantic. They come from the Pacific and Indian Oceans. They were first reported off Florida in 1985, probably released from home aquariums. Now they've spread along the US East Coast, the Caribbean and the Gulf of Mexico. One female can release around 2 million eggs a year. Divers are encouraged to catch them, and people eat them to help control their numbers. Follow Pixel Abyss for more strange facts from the deep.",
+  "title": "The Fish That Invaded the Atlantic #Lionfish #OceanFacts #Shorts",
+  "description": "Lionfish from the Pacific and Indian Oceans were first reported off Florida in 1985 and have spread across the western Atlantic.\n\nFollow Pixel Abyss for more strange facts from the deep.\n\n#Lionfish #CoralReef #Ocean #ScienceFacts #Shorts",
+  "last_sentence_is_cta": true,
+  "scenes": [
+    {
+      "scene": "coral_reef"
+    },
+    {
+      "scene": "coral_reef"
+    },
+    {
+      "scene": "ocean_surface"
+    },
+    {
+      "scene": "coral_reef"
+    },
+    {
+      "scene": "fish_school"
+    },
+    {
+      "scene": "coral_reef"
+    },
+    {
+      "scene": "deep_sea"
+    }
+  ],
+  "music_style": "tide pool",
+  "stat": "FIRST SEEN OFF FLORIDA IN 1985",
+  "hook_type": "secret",
+  "sources": [
+    "https://oceanservice.noaa.gov/facts/Lionfish-facts.html",
+    "https://www.usgs.gov/centers/wetland-and-aquatic-research-center/science/lionfish-distribution-geographic-spread-biology"
+  ]
+}

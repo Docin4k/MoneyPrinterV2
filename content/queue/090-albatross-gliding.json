@@ -1,0 +1,44 @@
+{
+  "topic": "The wandering albatross glides for hours",
+  "script": "This bird glides for hours without flapping. The wandering albatross has the longest wings of any living bird, up to about 3.5 meters. It uses the wind over the waves to soar, barely beating its wings. A special lock in its shoulders holds its wings open with little effort. Some fly well over 10,000 km on a single feeding trip. Young albatrosses can spend several years at sea before returning to land. Follow Pixel Abyss for more strange facts from the deep.",
+  "title": "The Bird With 3.5 Meter Wings #Albatross #OceanFacts #Shorts",
+  "description": "The wandering albatross has the longest wings of any bird and can soar for hours over the ocean without flapping.\n\nFollow Pixel Abyss for more strange facts from the deep.\n\n#Albatross #Seabirds #Ocean #ScienceFacts #Shorts",
+  "last_sentence_is_cta": true,
+  "scenes": [
+    {
+      "scene": "ocean_surface"
+    },
+    {
+      "scene": "ocean_surface"
+    },
+    {
+      "scene": "ocean_surface"
+    },
+    {
+      "scene": "ocean_surface"
+    },
+    {
+      "scene": "planet",
+      "preset": "earth"
+    },
+    {
+      "scene": "ocean_surface"
+    },
+    {
+      "scene": "kelp_forest"
+    }
+  ],
+  "music_style": "sonar",
+  "stat": "A SHOULDER LOCK HOLDS ITS WINGS OPEN",
+  "gauge": {
+    "label": "WINGSPAN",
+    "value": 3.5,
+    "max": 4,
+    "unit": "M"
+  },
+  "hook_type": "superlative",
+  "sources": [
+    "https://www.nature.com/articles/343746a0",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC4289070"
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "topic": "The ocean's global conveyor belt",
+  "script": "The ocean has a 1,000-year conveyor belt. Cold, salty water near Greenland and Antarctica is heavy, so it sinks. It creeps along the deep sea floor and slowly rises again far away. One full loop of this global conveyor may take about 1,000 years. It moves heat around the planet and helps shape the climate. Scientists are watching closely because warming may be slowing parts of it. Follow Pixel Abyss for more strange facts from the deep.",
+  "title": "The Ocean's 1,000-Year Current #Ocean #OceanFacts #Shorts",
+  "description": "Cold, salty water sinks near the poles and drives a global ocean conveyor that may take about 1,000 years to complete a loop.\n\nFollow Pixel Abyss for more strange facts from the deep.\n\n#Ocean #Climate #Currents #ScienceFacts #Shorts",
+  "last_sentence_is_cta": true,
+  "scenes": [
+    {
+      "scene": "ocean_surface"
+    },
+    {
+      "scene": "planet",
+      "preset": "earth"
+    },
+    {
+      "scene": "trench"
+    },
+    {
+      "scene": "deep_sea"
+    },
+    {
+      "scene": "planet",
+      "preset": "earth"
+    },
+    {
+      "scene": "ocean_surface"
+    },
+    {
+      "scene": "fish_school"
+    }
+  ],
+  "music_style": "kelp drift",
+  "stat": "DRIVEN BY TEMPERATURE AND SALT",
+  "gauge": {
+    "label": "ONE LOOP",
+    "value": 1000,
+    "max": 1200,
+    "unit": "YRS"
+  },
+  "hook_type": "secret",
+  "sources": [
+    "https://oceanservice.noaa.gov/education/tutorial_currents/05conveyor2.html",
+    "https://oceanservice.noaa.gov/facts/conveyor.html"
+  ]
+}

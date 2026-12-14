@@ -1,0 +1,43 @@
+{
+  "topic": "The Denmark Strait underwater waterfall",
+  "script": "Earth's biggest waterfall is underwater. It's in the Denmark Strait, between Greenland and Iceland. Cold, dense water spills over a ridge and sinks about 3,500 meters. That's more than three times as high as Angel Falls, the tallest waterfall on land. Millions of cubic meters of water flow over it every second. You can't see it, because it's water falling through water. Follow Pixel Abyss for more strange facts from the deep.",
+  "title": "There's a Waterfall Under the Ocean #Ocean #OceanFacts #Shorts",
+  "description": "The Denmark Strait cataract sends cold water about 3,500 meters down, more than three times the height of Angel Falls.\n\nFollow Pixel Abyss for more strange facts from the deep.\n\n#Ocean #Waterfall #DeepSea #ScienceFacts #Shorts",
+  "last_sentence_is_cta": true,
+  "scenes": [
+    {
+      "scene": "trench"
+    },
+    {
+      "scene": "planet",
+      "preset": "earth"
+    },
+    {
+      "scene": "trench"
+    },
+    {
+      "scene": "trench"
+    },
+    {
+      "scene": "deep_sea"
+    },
+    {
+      "scene": "trench"
+    },
+    {
+      "scene": "jellyfish"
+    }
+  ],
+  "music_style": "midnight zone",
+  "stat": "BETWEEN GREENLAND AND ICELAND",
+  "gauge": {
+    "label": "DROP",
+    "value": 3500,
+    "max": 4000,
+    "unit": "M"
+  },
+  "hook_type": "superlative",
+  "sources": [
+    "https://oceanservice.noaa.gov/facts/largest-waterfall.html"
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "topic": "The cookiecutter shark",
+  "script": "This shark has bitten submarines. The cookiecutter shark is only about 50 cm long. It latches on with its lips and spins, carving out a round plug of flesh. It bites whales, dolphins, big fish and even other sharks. In the 1970s, it damaged rubber sonar covers on US Navy submarines. Its belly glows, except for a dark collar that may look like a small fish to predators. Follow Pixel Abyss for more strange facts from the deep.",
+  "title": "The Shark That Takes Cookie-Shaped Bites #Shark #OceanFacts #Shorts",
+  "description": "The small cookiecutter shark carves round plugs out of whales and dolphins, and once damaged Navy submarines.\n\nFollow Pixel Abyss for more strange facts from the deep.\n\n#Sharks #DeepSea #Ocean #ScienceFacts #Shorts",
+  "last_sentence_is_cta": true,
+  "scenes": [
+    {
+      "scene": "submarine"
+    },
+    {
+      "scene": "shark"
+    },
+    {
+      "scene": "shark"
+    },
+    {
+      "scene": "whale"
+    },
+    {
+      "scene": "submarine"
+    },
+    {
+      "scene": "deep_sea"
+    },
+    {
+      "scene": "deep_sea"
+    }
+  ],
+  "music_style": "sunken treasure",
+  "stat": "IT CARVES ROUND PLUGS OF FLESH",
+  "gauge": {
+    "label": "LENGTH",
+    "value": 50,
+    "max": 60,
+    "unit": "CM"
+  },
+  "hook_type": "secret",
+  "sources": [
+    "https://www.floridamuseum.ufl.edu/discover-fish/species-profiles/cookiecutter-shark"
+  ]
+}

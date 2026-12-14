@@ -1,0 +1,37 @@
+{
+  "topic": "Remoras ride on sharks",
+  "script": "Remoras hitchhike on sharks. A remora's head has a suction disc that evolved from a fin. It sticks to sharks, whales, turtles and rays to ride along for free. It eats scraps from its host's meals and parasites from its skin. The disc grips so well that it can hold on even at high speed. To let go, it simply swims forward to release the suction. Follow Pixel Abyss for more strange facts from the deep.",
+  "title": "This Fish Has a Suction Cup on Its Head #Remora #OceanFacts #Shorts",
+  "description": "Remoras ride on sharks, whales and turtles using a suction disc on their heads that evolved from a fin.\n\nFollow Pixel Abyss for more strange facts from the deep.\n\n#Remora #Sharks #Ocean #ScienceFacts #Shorts",
+  "last_sentence_is_cta": true,
+  "scenes": [
+    {
+      "scene": "shark"
+    },
+    {
+      "scene": "shark"
+    },
+    {
+      "scene": "sea_turtle"
+    },
+    {
+      "scene": "whale"
+    },
+    {
+      "scene": "shark"
+    },
+    {
+      "scene": "fish_school"
+    },
+    {
+      "scene": "deep_sea"
+    }
+  ],
+  "music_style": "tide pool",
+  "stat": "THE DISC WAS ONCE A FIN",
+  "hook_type": "secret",
+  "experiment": "very short hook (4 words)",
+  "sources": [
+    "https://www.floridamuseum.ufl.edu/discover-fish/species-profiles/"
+  ]
+}

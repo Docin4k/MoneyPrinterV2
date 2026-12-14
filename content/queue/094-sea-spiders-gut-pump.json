@@ -1,0 +1,43 @@
+{
+  "topic": "Sea spiders pump blood with their guts",
+  "script": "Sea spiders use their guts to help pump blood. Their bodies are so thin that parts of the gut reach into their legs. In 2017, scientists found that gut movements help move blood and oxygen around. They have no gills or lungs and take in oxygen through their skin. The biggest have legs spanning up to about 70 cm. Despite the name, they aren't true spiders. Follow Pixel Abyss for more strange facts from the deep.",
+  "title": "Sea Spiders Breathe Through Their Skin #SeaSpider #OceanFacts #Shorts",
+  "description": "Sea spiders have guts that reach into their legs and help pump blood, and they breathe through their skin.\n\nFollow Pixel Abyss for more strange facts from the deep.\n\n#SeaSpider #DeepSea #Ocean #ScienceFacts #Shorts",
+  "last_sentence_is_cta": true,
+  "scenes": [
+    {
+      "scene": "deep_sea"
+    },
+    {
+      "scene": "deep_sea"
+    },
+    {
+      "scene": "deep_sea"
+    },
+    {
+      "scene": "deep_sea"
+    },
+    {
+      "scene": "trench"
+    },
+    {
+      "scene": "deep_sea"
+    },
+    {
+      "scene": "kelp_forest"
+    }
+  ],
+  "music_style": "explorer",
+  "stat": "THE BIGGEST SPAN ABOUT 70 CM",
+  "gauge": {
+    "label": "LEG SPAN",
+    "value": 70,
+    "max": 80,
+    "unit": "CM"
+  },
+  "hook_type": "secret",
+  "sources": [
+    "https://www.sciencedaily.com/releases/2017/07/170710122947.htm",
+    "https://www.guinnessworldrecords.com/world-records/497411-largest-sea-spider"
+  ]
+}
