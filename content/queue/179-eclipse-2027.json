@@ -1,0 +1,45 @@
+{
+  "topic": "The long total solar eclipse of 2027",
+  "script": "In 2027, day becomes night for up to 6 minutes. On August 2, a total solar eclipse will be the longest seen from land until 2114. The Moon's shadow will cross southern Spain, North Africa and the Middle East. Totality lasts longest near Luxor in Egypt, at about 6 minutes 23 seconds. Many total eclipses last under 3 minutes. Only look without eye protection during totality, never during the partial phases. Follow WonderBytes for more facts that sound fake but are true.",
+  "title": "The Longest Eclipse for Decades Is Coming in 2027 #Eclipse #SpaceFacts #Shorts",
+  "description": "The total solar eclipse of August 2, 2027 lasts up to about 6 minutes 23 seconds near Luxor, the longest on land until 2114.\n\nFollow WonderBytes for more facts that sound fake but are true.\n\n#Eclipse #SolarEclipse #Astronomy #ScienceFacts #Shorts",
+  "last_sentence_is_cta": true,
+  "scenes": [
+    {
+      "scene": "eclipse"
+    },
+    {
+      "scene": "eclipse"
+    },
+    {
+      "scene": "planet",
+      "preset": "earth"
+    },
+    {
+      "scene": "eclipse"
+    },
+    {
+      "scene": "sun"
+    },
+    {
+      "scene": "eclipse"
+    },
+    {
+      "scene": "comet"
+    }
+  ],
+  "music_style": "music box",
+  "stat": "LONGEST NEAR LUXOR, EGYPT",
+  "gauge": {
+    "label": "TOTALITY",
+    "value": 6,
+    "max": 8,
+    "unit": "MIN"
+  },
+  "hook_type": "countdown",
+  "experiment": "countdown hook with a future date",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Solar_eclipse_of_August_2,_2027",
+    "https://www.space.com/total-solar-eclipse-2027-everything-you-need-to-know-where-when-to-see"
+  ]
+}

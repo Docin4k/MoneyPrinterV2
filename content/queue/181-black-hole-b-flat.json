@@ -1,0 +1,37 @@
+{
+  "topic": "The black hole that hums a B flat",
+  "script": "A black hole is humming a B flat. It sits in the Perseus galaxy cluster, about 250 million light-years away. Its outbursts send pressure waves rippling through the hot gas around it. The note is 57 octaves below middle C, the deepest NASA had ever detected. That's far too low for any human to hear. In 2022, NASA turned the waves into sound we can hear by raising the pitch. Follow WonderBytes for more facts that sound fake but are true.",
+  "title": "The Deepest Note NASA Ever Detected Comes From a Black Hole #BlackHole #SpaceFacts #Shorts",
+  "description": "A black hole in the Perseus cluster makes pressure waves that correspond to a B flat 57 octaves below middle C.\n\nFollow WonderBytes for more facts that sound fake but are true.\n\n#BlackHole #Perseus #Astronomy #ScienceFacts #Shorts",
+  "last_sentence_is_cta": true,
+  "scenes": [
+    {
+      "scene": "black_hole"
+    },
+    {
+      "scene": "galaxy"
+    },
+    {
+      "scene": "black_hole"
+    },
+    {
+      "scene": "black_hole"
+    },
+    {
+      "scene": "starfield"
+    },
+    {
+      "scene": "black_hole"
+    },
+    {
+      "scene": "nebula"
+    }
+  ],
+  "music_style": "funk",
+  "stat": "IN THE PERSEUS GALAXY CLUSTER",
+  "hook_type": "secret",
+  "sources": [
+    "https://chandra.harvard.edu/press/03_releases/press_090903.html",
+    "https://chandra.harvard.edu/photo/2022/sonify5/"
+  ]
+}

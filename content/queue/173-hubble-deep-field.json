@@ -1,0 +1,43 @@
+{
+  "topic": "The Hubble Deep Field",
+  "script": "Hubble stared at nothing and found galaxies. In 1995, it photographed a tiny dark spot near the Big Dipper for about 10 days and found about 3,000. The patch covered only about a 24-millionth of the whole sky. Almost every dot of light in the picture is a whole galaxy. Some of that light left its galaxy billions of years ago. Later deep fields from Hubble and Webb have revealed thousands more. Follow WonderBytes for more facts that sound fake but are true.",
+  "title": "Hubble Stared at an Empty Patch of Sky #Hubble #SpaceFacts #Shorts",
+  "description": "In 1995, Hubble photographed a tiny empty-looking patch of sky for about 10 days and found about 3,000 galaxies.\n\nFollow WonderBytes for more facts that sound fake but are true.\n\n#Hubble #Galaxies #Astronomy #ScienceFacts #Shorts",
+  "last_sentence_is_cta": true,
+  "scenes": [
+    {
+      "scene": "telescope"
+    },
+    {
+      "scene": "starfield"
+    },
+    {
+      "scene": "starfield"
+    },
+    {
+      "scene": "galaxy"
+    },
+    {
+      "scene": "galaxy"
+    },
+    {
+      "scene": "telescope"
+    },
+    {
+      "scene": "nebula"
+    }
+  ],
+  "music_style": "funk",
+  "stat": "A 24-MILLIONTH OF THE SKY",
+  "gauge": {
+    "label": "EXPOSURE",
+    "value": 10,
+    "max": 12,
+    "unit": "DAYS"
+  },
+  "hook_type": "superlative",
+  "sources": [
+    "https://science.nasa.gov/mission/hubble/science/universe-uncovered/hubble-deep-fields/",
+    "https://en.wikipedia.org/wiki/Hubble_Deep_Field"
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "topic": "Neutrinos pass through your body",
+  "script": "Ghost particles are flying through you now. They're called neutrinos, and many are made by nuclear reactions in the Sun's core. Tens of billions pass through each fingernail-sized patch of you every second. They pass right through the Earth, so at night they come up through your bed. Many could fly through a light-year of solid lead without hitting anything. To catch a few, scientists use giant detectors deep underground or in Antarctic ice. Follow WonderBytes for more facts that sound fake but are true.",
+  "title": "The Sun Is Shooting Ghost Particles Through You #Neutrinos #SpaceFacts #Shorts",
+  "description": "Tens of billions of neutrinos from the Sun pass through every square centimeter of you each second, even at night.\n\nFollow WonderBytes for more facts that sound fake but are true.\n\n#Neutrinos #Sun #Physics #ScienceFacts #Shorts",
+  "last_sentence_is_cta": true,
+  "scenes": [
+    {
+      "scene": "sun"
+    },
+    {
+      "scene": "sun"
+    },
+    {
+      "scene": "starfield"
+    },
+    {
+      "scene": "planet",
+      "preset": "earth"
+    },
+    {
+      "scene": "starfield"
+    },
+    {
+      "scene": "aurora"
+    },
+    {
+      "scene": "galaxy"
+    }
+  ],
+  "music_style": "adventure",
+  "stat": "THEY PASS THROUGH THE WHOLE EARTH",
+  "hook_type": "you_hook",
+  "experiment": "you_hook about the viewer's own body",
+  "sources": [
+    "https://neutrinos.fnal.gov/sources/solar-neutrinos/",
+    "https://en.wikipedia.org/wiki/Neutrino"
+  ]
+}

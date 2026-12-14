@@ -1,0 +1,55 @@
+{
+  "topic": "Uranus's moons are named after Shakespeare characters",
+  "script": "Uranus has moons called Juliet, Puck and Ophelia. Most of its moons are named after characters from Shakespeare's plays. A few take their names from a poem by Alexander Pope instead. Most other moons in the solar system are named after figures from myths. Its moon Miranda may have the tallest cliff in the solar system, up to about 20 km high. Only one spacecraft, Voyager 2, has ever visited Uranus, flying past in 1986. Follow WonderBytes for more facts that sound fake but are true.",
+  "title": "Uranus Has Moons Named After Shakespeare Characters #Uranus #SpaceFacts #Shorts",
+  "description": "Most of Uranus's moons are named after characters from Shakespeare, and its moon Miranda may have the tallest cliff in the solar system.\n\nFollow WonderBytes for more facts that sound fake but are true.\n\n#Uranus #Moons #Astronomy #ScienceFacts #Shorts",
+  "last_sentence_is_cta": true,
+  "scenes": [
+    {
+      "scene": "planet",
+      "preset": "uranus"
+    },
+    {
+      "scene": "planet",
+      "preset": "uranus",
+      "radius": 45,
+      "y": 200
+    },
+    {
+      "scene": "planet",
+      "preset": "ice"
+    },
+    {
+      "scene": "planet",
+      "preset": "moon"
+    },
+    {
+      "scene": "planet",
+      "preset": "ice",
+      "radius": 80,
+      "y": 225
+    },
+    {
+      "scene": "planet",
+      "preset": "uranus",
+      "radius": 80,
+      "y": 225
+    },
+    {
+      "scene": "nebula"
+    }
+  ],
+  "music_style": "chill",
+  "stat": "MIRANDA'S CLIFF MAY BE UP TO 20 KM TALL",
+  "gauge": {
+    "label": "CLIFF",
+    "value": 20,
+    "max": 25,
+    "unit": "KM"
+  },
+  "hook_type": "secret",
+  "sources": [
+    "https://science.nasa.gov/image-article/apod-2016-november-27-verona-rupes-tallest-known-cliff-in-the-solar-system/",
+    "https://spaceplace.nasa.gov/cliff-jumping/en"
+  ]
+}

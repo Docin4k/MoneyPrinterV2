@@ -14,6 +14,10 @@ then, use the hook rules in PIPELINE.md.)
 ## Experiments running
 (The Strategist lists each experiment here with its start date; the Analyst
 closes it with a result after at least 5 videos.)
+- 2026-12-14 question hook with a twist: 171 sky-blue-not-violet
+- 2026-12-14 you_hook about the viewer's body: 174 neutrinos-through-you
+- 2026-12-14 countdown hook with a future date: 179 eclipse-2027
+- 2026-12-14 very short hook (5 words): 180 uranus-coldest
 
 ## Checks learned
 - 2026-11: Long single words (e.g. a long name) can overflow the title box;
@@ -22,3 +26,14 @@ closes it with a result after at least 5 videos.)
   in 2024"), because records get broken.
 - 2026-12: Opening sentences over about 14 words drop to small caption text and
   take too long to read; keep the hook short.
+- 2026-12-14: The full-size caption box holds only about 45 characters, so a
+  hook is really about 6 to 9 words; write openings that short from the start.
+- 2026-12-14: A short hook can lose its meaning ("40 minutes longer" than
+  what?); the opening must make sense on its own.
+- 2026-12-14: The opening scene must match the hook's picture (a big Earth
+  contradicted "less than one pixel"; use a small planet radius).
+- 2026-12-14: Records and "first/deepest/coldest" claims need the source and
+  year ("the deepest NASA had ever detected"); new studies change planet facts
+  (Uranus was found in 2025 to give off some internal heat).
+- 2026-12-14: The `telescope` scene looks like Webb (gold mirror); fine as a
+  stand-in for Hubble or Kepler, but don't describe its look in captions.

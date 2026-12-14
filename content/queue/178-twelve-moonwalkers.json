@@ -1,0 +1,46 @@
+{
+  "topic": "The 12 people who walked on the Moon",
+  "script": "Every Moonwalk happened between 1969 and 1972. Twelve astronauts walked on the Moon, two on each of six Apollo landings. Harrison Schmitt was the only scientist among them; he was a geologist. Neil Armstrong and Buzz Aldrin spent only about 2 and a half hours outside on the first landing. The longest stay was about 3 days, on Apollo 17. The last person to leave the Moon was Gene Cernan, in December 1972. Follow WonderBytes for more facts that sound fake but are true.",
+  "title": "Only 12 People Have Walked on the Moon #Apollo #SpaceFacts #Shorts",
+  "description": "Twelve astronauts walked on the Moon on six Apollo missions between 1969 and 1972.\n\nFollow WonderBytes for more facts that sound fake but are true.\n\n#Apollo #Moon #Space #ScienceFacts #Shorts",
+  "last_sentence_is_cta": true,
+  "scenes": [
+    {
+      "scene": "surface",
+      "preset": "moon",
+      "footprints": true
+    },
+    {
+      "scene": "rocket"
+    },
+    {
+      "scene": "surface",
+      "preset": "moon",
+      "rover": true
+    },
+    {
+      "scene": "surface",
+      "preset": "moon",
+      "footprints": true
+    },
+    {
+      "scene": "surface",
+      "preset": "moon",
+      "rover": true
+    },
+    {
+      "scene": "surface",
+      "preset": "moon"
+    },
+    {
+      "scene": "galaxy"
+    }
+  ],
+  "music_style": "waltz",
+  "stat": "LAST FOOTSTEPS: DECEMBER 1972",
+  "hook_type": "superlative",
+  "sources": [
+    "https://www.nasa.gov/history/apollo-17-mission-details/",
+    "https://www.planetary.org/space-missions/apollo-17"
+  ]
+}

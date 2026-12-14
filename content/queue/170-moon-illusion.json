@@ -1,0 +1,48 @@
+{
+  "topic": "The Moon illusion",
+  "script": "The Moon isn't bigger near the horizon. Photos taken hours apart show it's the same size, high or low. At the horizon, it's actually a bit farther from you, by up to about one Earth radius. This trick of the brain is called the Moon illusion. People have argued about why it happens for over 2,000 years, and it's still debated. Try it: a pencil eraser at arm's length can cover the Moon, high or low. Follow WonderBytes for more facts that sound fake but are true.",
+  "title": "Your Brain Makes the Moon Look Huge #Moon #SpaceFacts #Shorts",
+  "description": "The Moon looks bigger near the horizon, but photos show it's the same size; the Moon illusion is still not fully explained.\n\nFollow WonderBytes for more facts that sound fake but are true.\n\n#Moon #Illusion #Astronomy #ScienceFacts #Shorts",
+  "last_sentence_is_cta": true,
+  "scenes": [
+    {
+      "scene": "planet",
+      "preset": "moon",
+      "radius": 80,
+      "y": 225
+    },
+    {
+      "scene": "planet",
+      "preset": "moon"
+    },
+    {
+      "scene": "planet",
+      "preset": "earth"
+    },
+    {
+      "scene": "planet",
+      "preset": "moon",
+      "radius": 45,
+      "y": 200
+    },
+    {
+      "scene": "starfield"
+    },
+    {
+      "scene": "planet",
+      "preset": "moon",
+      "radius": 80,
+      "y": 225
+    },
+    {
+      "scene": "galaxy"
+    }
+  ],
+  "music_style": "waltz",
+  "stat": "STILL DEBATED AFTER 2,000 YEARS",
+  "hook_type": "myth_bust",
+  "sources": [
+    "https://science.nasa.gov/earth/moon/the-moon-illusion-why-does-the-moon-look-so-big-sometimes/",
+    "https://www.scientificamerican.com/article/why-does-the-moon-look-bigger-near-the-horizon/"
+  ]
+}

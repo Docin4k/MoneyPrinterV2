@@ -1,0 +1,49 @@
+{
+  "topic": "Uranus is colder than Neptune",
+  "script": "Uranus is colder than Neptune. Yet Neptune is about 1.6 billion km farther from the Sun. Uranus has the coldest atmosphere measured on any planet, around minus 224 degrees Celsius. Unlike Neptune, Uranus gives off only a little heat from inside. Scientists think a giant ancient collision may have knocked it over and let its heat escape. Neptune gives off more than twice the heat it gets from the Sun. Follow WonderBytes for more facts that sound fake but are true.",
+  "title": "The Coldest Planet Isn't the Farthest One #Uranus #SpaceFacts #Shorts",
+  "description": "Uranus has the coldest planetary atmosphere measured, around minus 224 degrees Celsius, even though Neptune is farther out.\n\nFollow WonderBytes for more facts that sound fake but are true.\n\n#Uranus #Neptune #Astronomy #ScienceFacts #Shorts",
+  "last_sentence_is_cta": true,
+  "scenes": [
+    {
+      "scene": "planet",
+      "preset": "uranus"
+    },
+    {
+      "scene": "planet",
+      "preset": "neptune"
+    },
+    {
+      "scene": "planet",
+      "preset": "uranus",
+      "radius": 80,
+      "y": 225
+    },
+    {
+      "scene": "planet",
+      "preset": "uranus",
+      "radius": 45,
+      "y": 200
+    },
+    {
+      "scene": "asteroids"
+    },
+    {
+      "scene": "planet",
+      "preset": "neptune",
+      "radius": 80,
+      "y": 225
+    },
+    {
+      "scene": "starfield"
+    }
+  ],
+  "music_style": "space ambient",
+  "stat": "AROUND MINUS 224 DEGREES CELSIUS",
+  "hook_type": "myth_bust",
+  "experiment": "very short hook (5 words)",
+  "sources": [
+    "https://science.nasa.gov/science-research/planetary-science/nasa-oxford-discover-warmer-uranus-than-once-thought/",
+    "https://www.space.com/18707-uranus-temperature.html"
+  ]
+}

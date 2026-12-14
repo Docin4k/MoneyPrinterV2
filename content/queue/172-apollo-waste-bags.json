@@ -1,0 +1,45 @@
+{
+  "topic": "What astronauts left on the Moon",
+  "script": "Astronauts left 96 bags of waste on the Moon. They dumped them to save weight for the trip home with Moon rocks. Some scientists want to check whether any gut bacteria survived. The astronauts also left flags, rovers, cameras and boots behind. In 1971, Alan Shepard hit two golf balls on the Moon. In all, people have left hundreds of objects up there. Follow WonderBytes for more facts that sound fake but are true.",
+  "title": "What Astronauts Left Behind on the Moon #Moon #Apollo #Shorts",
+  "description": "Apollo crews left 96 bags of human waste, rovers, flags and even golf balls on the Moon.\n\nFollow WonderBytes for more facts that sound fake but are true.\n\n#Apollo #Moon #Space #ScienceFacts #Shorts",
+  "last_sentence_is_cta": true,
+  "scenes": [
+    {
+      "scene": "surface",
+      "preset": "moon",
+      "footprints": true
+    },
+    {
+      "scene": "rocket"
+    },
+    {
+      "scene": "surface",
+      "preset": "moon"
+    },
+    {
+      "scene": "surface",
+      "preset": "moon",
+      "rover": true
+    },
+    {
+      "scene": "surface",
+      "preset": "moon",
+      "footprints": true
+    },
+    {
+      "scene": "planet",
+      "preset": "moon"
+    },
+    {
+      "scene": "starfield"
+    }
+  ],
+  "music_style": "space ambient",
+  "stat": "TWO GOLF BALLS ARE UP THERE TOO",
+  "hook_type": "secret",
+  "sources": [
+    "https://www.sciencefocus.com/space/why-is-there-poo-on-the-moon/",
+    "https://www.history.com/articles/things-moon-astronauts-apollo"
+  ]
+}

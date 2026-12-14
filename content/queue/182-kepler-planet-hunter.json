@@ -1,0 +1,37 @@
+{
+  "topic": "The Kepler space telescope",
+  "script": "One telescope found over 2,600 planets. It was NASA's Kepler telescope, launched in 2009 to stare at one patch of stars. It watched for tiny dips in starlight when a planet passed in front of its star. Its results suggest most stars in our galaxy have planets. After two of its steering wheels failed, engineers used the pressure of sunlight to keep it steady. It ran out of fuel and was retired in 2018. Follow WonderBytes for more facts that sound fake but are true.",
+  "title": "The Planet Hunter That Kept Going on Sunlight #Kepler #SpaceFacts #Shorts",
+  "description": "NASA's Kepler telescope found over 2,600 planets and kept working after a breakdown by balancing on the pressure of sunlight.\n\nFollow WonderBytes for more facts that sound fake but are true.\n\n#Kepler #Exoplanets #Astronomy #ScienceFacts #Shorts",
+  "last_sentence_is_cta": true,
+  "scenes": [
+    {
+      "scene": "telescope"
+    },
+    {
+      "scene": "telescope"
+    },
+    {
+      "scene": "sun"
+    },
+    {
+      "scene": "galaxy"
+    },
+    {
+      "scene": "telescope"
+    },
+    {
+      "scene": "telescope"
+    },
+    {
+      "scene": "galaxy"
+    }
+  ],
+  "music_style": "adventure",
+  "stat": "RETIRED IN 2018, OUT OF FUEL",
+  "hook_type": "superlative",
+  "sources": [
+    "https://www.jpl.nasa.gov/news/nasa-retires-kepler-space-telescope",
+    "https://www.planetary.org/articles/farewell-kepler"
+  ]
+}

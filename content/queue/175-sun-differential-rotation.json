@@ -1,0 +1,43 @@
+{
+  "topic": "The Sun spins faster at its equator",
+  "script": "The Sun's equator spins faster than its poles. Its middle turns about once every 25 days, its poles about once every 35. That's possible because the Sun is a ball of hot, electrically charged gas, not solid rock. Scientists think this uneven spin twists the Sun's magnetic field. The twisted field helps drive sunspots and the Sun's 11-year activity cycle. Galileo tracked sunspots in the 1600s to show that the Sun rotates. Follow WonderBytes for more facts that sound fake but are true.",
+  "title": "The Sun Doesn't Spin All at Once #Sun #SpaceFacts #Shorts",
+  "description": "The Sun's equator turns about every 25 days and its poles about every 35, which helps twist its magnetic field.\n\nFollow WonderBytes for more facts that sound fake but are true.\n\n#Sun #Sunspots #Astronomy #ScienceFacts #Shorts",
+  "last_sentence_is_cta": true,
+  "scenes": [
+    {
+      "scene": "sun"
+    },
+    {
+      "scene": "sun"
+    },
+    {
+      "scene": "sun"
+    },
+    {
+      "scene": "eclipse"
+    },
+    {
+      "scene": "sun"
+    },
+    {
+      "scene": "telescope"
+    },
+    {
+      "scene": "comet"
+    }
+  ],
+  "music_style": "march",
+  "stat": "GALILEO TRACKED IT WITH SUNSPOTS",
+  "gauge": {
+    "label": "POLE SPIN",
+    "value": 35,
+    "max": 40,
+    "unit": "DAYS"
+  },
+  "hook_type": "impossible_number",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Solar_rotation",
+    "https://www.livescience.com/32894-does-the-sun-rotate.html"
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "topic": "The Pale Blue Dot photo",
+  "script": "Voyager saw Earth as less than one pixel. Voyager 1 took the photo in 1990, from about 6 billion km away. Earth appears as a tiny pale blue speck in a beam of scattered sunlight. Carl Sagan pushed NASA to turn the camera back toward home for the picture. Soon after, Voyager's cameras were switched off for good to save power. Sagan named the image the Pale Blue Dot. Follow WonderBytes for more facts that sound fake but are true.",
+  "title": "Voyager's Last Look Back at Earth #Voyager #SpaceFacts #Shorts",
+  "description": "In 1990, Voyager 1 photographed Earth from about 6 billion km away, where it was smaller than one pixel.\n\nFollow WonderBytes for more facts that sound fake but are true.\n\n#Voyager #PaleBlueDot #Astronomy #ScienceFacts #Shorts",
+  "last_sentence_is_cta": true,
+  "scenes": [
+    {
+      "scene": "planet",
+      "preset": "earth",
+      "radius": 5,
+      "y": 230
+    },
+    {
+      "scene": "starfield"
+    },
+    {
+      "scene": "planet",
+      "preset": "earth",
+      "radius": 4,
+      "y": 200
+    },
+    {
+      "scene": "sun"
+    },
+    {
+      "scene": "starfield"
+    },
+    {
+      "scene": "planet",
+      "preset": "earth",
+      "radius": 20,
+      "y": 205
+    },
+    {
+      "scene": "nebula"
+    }
+  ],
+  "music_style": "chill",
+  "stat": "6 BILLION KM FROM HOME",
+  "gauge": {
+    "label": "DISTANCE",
+    "value": 6,
+    "max": 7,
+    "unit": "BN KM"
+  },
+  "hook_type": "comparison",
+  "sources": [
+    "https://science.nasa.gov/photojournal/solar-system-portrait-earth-as-pale-blue-dot",
+    "https://www.planetary.org/worlds/pale-blue-dot"
+  ]
+}

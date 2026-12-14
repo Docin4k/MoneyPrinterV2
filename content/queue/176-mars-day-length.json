@@ -1,0 +1,55 @@
+{
+  "topic": "A day on Mars is almost as long as ours",
+  "script": "A Mars day is about 40 minutes longer than ours. Scientists call a Mars day a sol. Rover teams on Earth have lived on Mars time, shifting their schedules later every day. Mars is tilted about 25 degrees, close to Earth's tilt, so it has seasons too. But a year on Mars lasts 687 Earth days, so each season lasts roughly twice as long. That gives Mars the most Earth-like day of any planet. Follow WonderBytes for more facts that sound fake but are true.",
+  "title": "Mars Rover Teams Lived on Mars Time #Mars #SpaceFacts #Shorts",
+  "description": "A Mars day, called a sol, is about 40 minutes longer than ours, and rover teams have lived on Mars time.\n\nFollow WonderBytes for more facts that sound fake but are true.\n\n#Mars #Rover #Astronomy #ScienceFacts #Shorts",
+  "last_sentence_is_cta": true,
+  "scenes": [
+    {
+      "scene": "planet",
+      "preset": "mars"
+    },
+    {
+      "scene": "surface",
+      "preset": "mars_day",
+      "rover": true
+    },
+    {
+      "scene": "surface",
+      "preset": "mars_day",
+      "rover": true
+    },
+    {
+      "scene": "planet",
+      "preset": "mars",
+      "radius": 80,
+      "y": 225
+    },
+    {
+      "scene": "surface",
+      "preset": "mars_sunset"
+    },
+    {
+      "scene": "planet",
+      "preset": "mars",
+      "radius": 45,
+      "y": 200
+    },
+    {
+      "scene": "starfield"
+    }
+  ],
+  "music_style": "boss battle",
+  "stat": "A MARS YEAR LASTS 687 EARTH DAYS",
+  "gauge": {
+    "label": "LONGER DAY",
+    "value": 40,
+    "max": 60,
+    "unit": "MIN"
+  },
+  "hook_type": "comparison",
+  "sources": [
+    "https://science.nasa.gov/mars/facts/",
+    "https://www.npr.org/2004/04/01/1805866/working-mst-martian-standard-time"
+  ]
+}

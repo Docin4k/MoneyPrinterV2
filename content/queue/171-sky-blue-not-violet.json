@@ -1,0 +1,46 @@
+{
+  "topic": "Why the sky is blue and not violet",
+  "script": "Why is the sky blue and not violet? Air scatters short wavelengths of light, like blue and violet, much more than red. That scattered light reaches your eyes from every direction, so the whole sky glows. Sunlight contains less violet than blue, and our eyes are much more sensitive to blue. At sunset, light crosses so much air that most blue is scattered away, leaving reds and oranges. This effect is named after Lord Rayleigh, who explained it in 1871. Follow WonderBytes for more facts that sound fake but are true.",
+  "title": "Why Isn't the Sky Violet? #Sky #ScienceFacts #Shorts",
+  "description": "Air scatters blue and violet light the most, but sunlight has less violet and our eyes favor blue, so the sky looks blue.\n\nFollow WonderBytes for more facts that sound fake but are true.\n\n#Sky #Light #Science #ScienceFacts #Shorts",
+  "last_sentence_is_cta": true,
+  "scenes": [
+    {
+      "scene": "planet",
+      "preset": "earth"
+    },
+    {
+      "scene": "sun"
+    },
+    {
+      "scene": "planet",
+      "preset": "earth",
+      "radius": 80,
+      "y": 225
+    },
+    {
+      "scene": "sun"
+    },
+    {
+      "scene": "surface",
+      "preset": "mars_sunset"
+    },
+    {
+      "scene": "planet",
+      "preset": "earth",
+      "radius": 45,
+      "y": 200
+    },
+    {
+      "scene": "comet"
+    }
+  ],
+  "music_style": "music box",
+  "stat": "RAYLEIGH SCATTERING, EXPLAINED IN 1871",
+  "hook_type": "question",
+  "experiment": "question hook with a twist (blue vs violet)",
+  "sources": [
+    "https://scijinks.gov/blue-sky/",
+    "https://en.wikipedia.org/wiki/Rayleigh_scattering"
+  ]
+}
