@@ -1,0 +1,38 @@
+{
+  "topic": "The HMS Challenger expedition",
+  "script": "This voyage launched modern ocean science. HMS Challenger sailed around the world from 1872 to 1876. Its crew measured depths with weighted ropes, sometimes over 8 km long. They found the first sign of the Mariana Trench's deepest spot, later named Challenger Deep. They discovered about 4,700 new kinds of sea life. Writing up the results took about 20 years and filled 50 volumes. Follow Pixel Abyss for more strange facts from the deep.",
+  "title": "The Ship That First Sounded the Deepest Trench #Ocean #OceanFacts #Shorts",
+  "description": "The HMS Challenger expedition of 1872 to 1876 found about 4,700 new species and the first sign of Challenger Deep.\n\nFollow Pixel Abyss for more strange facts from the deep.\n\n#HMSChallenger #Ocean #History #ScienceFacts #Shorts",
+  "last_sentence_is_cta": true,
+  "scenes": [
+    {
+      "scene": "ocean_surface"
+    },
+    {
+      "scene": "ocean_surface"
+    },
+    {
+      "scene": "trench"
+    },
+    {
+      "scene": "trench"
+    },
+    {
+      "scene": "fish_school"
+    },
+    {
+      "scene": "shipwreck"
+    },
+    {
+      "scene": "kelp_forest"
+    }
+  ],
+  "music_style": "sunken treasure",
+  "stat": "ABOUT 4,700 NEW SPECIES",
+  "hook_type": "superlative",
+  "sources": [
+    "https://www.celebrating200years.noaa.gov/rarebooks/challenger/welcome.html",
+    "https://www.lindahall.org/about/news/scientist-of-the-day/hms-challenger/",
+    "https://exhibits-prod.library.cornell.edu/challenging-the-deep/feature/report-on-the-scientific-results-of-the-voyage-of-hms-challenger"
+  ]
+}

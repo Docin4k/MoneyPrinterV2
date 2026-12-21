@@ -1,0 +1,39 @@
+{
+  "topic": "Mudskippers walk on land",
+  "script": "This fish walks on land. Mudskippers live on muddy shores and in mangroves in tropical Africa, Asia and Australia. They use their strong front fins like crutches to skip across the mud. They can breathe through their skin and the lining of their mouth when out of water. They keep a little water in their gill chambers to keep breathing on land. In some species, males leap into the air to show off for females. Follow Pixel Abyss for more strange facts from the deep.",
+  "title": "The Fish That Walks Out of Water #Mudskipper #OceanFacts #Shorts",
+  "description": "Mudskippers skip across mud on their fins and breathe through their skin when out of water.\n\nFollow Pixel Abyss for more strange facts from the deep.\n\n#Mudskipper #Fish #Ocean #ScienceFacts #Shorts",
+  "last_sentence_is_cta": true,
+  "scenes": [
+    {
+      "scene": "ocean_surface"
+    },
+    {
+      "scene": "kelp_forest"
+    },
+    {
+      "scene": "ocean_surface"
+    },
+    {
+      "scene": "ocean_surface"
+    },
+    {
+      "scene": "kelp_forest"
+    },
+    {
+      "scene": "ocean_surface"
+    },
+    {
+      "scene": "deep_sea"
+    }
+  ],
+  "music_style": "explorer",
+  "stat": "SOME MALES JUMP TO SHOW OFF",
+  "hook_type": "secret",
+  "experiment": "very short hook (2nd sample)",
+  "sources": [
+    "https://www.kqed.org/science/2001332/this-fish-walks-on-land-and-leaps-for-love",
+    "https://en.wikipedia.org/wiki/Mudskipper",
+    "https://www.frontiersin.org/articles/10.3389/fevo.2022.967067"
+  ]
+}

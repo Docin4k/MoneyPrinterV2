@@ -1,0 +1,37 @@
+{
+  "topic": "Jacques Cousteau and the invention of scuba",
+  "script": "Jacques Cousteau helped invent modern scuba. In 1943, he and engineer Emile Gagnan created the Aqua-Lung. Its key part fed divers air at the same pressure as the water around them. Before that, most divers relied on air hoses from the surface or heavy helmets. Scuba stands for self-contained underwater breathing apparatus. Cousteau's films and TV shows brought the undersea world to millions of people. Follow Pixel Abyss for more strange facts from the deep.",
+  "title": "Why Divers Can Breathe Underwater #Scuba #OceanFacts #Shorts",
+  "description": "In 1943 Jacques Cousteau and Emile Gagnan created the Aqua-Lung, which made modern scuba diving possible.\n\nFollow Pixel Abyss for more strange facts from the deep.\n\n#Scuba #Cousteau #Ocean #History #Shorts",
+  "last_sentence_is_cta": true,
+  "scenes": [
+    {
+      "scene": "coral_reef"
+    },
+    {
+      "scene": "submarine"
+    },
+    {
+      "scene": "coral_reef"
+    },
+    {
+      "scene": "shipwreck"
+    },
+    {
+      "scene": "coral_reef"
+    },
+    {
+      "scene": "fish_school"
+    },
+    {
+      "scene": "fish_school"
+    }
+  ],
+  "music_style": "bioluminescence",
+  "stat": "CREATED IN 1943 WITH EMILE GAGNAN",
+  "hook_type": "secret",
+  "experiment": "famous person named in the hook (2nd sample)",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Aqua-Lung"
+  ]
+}

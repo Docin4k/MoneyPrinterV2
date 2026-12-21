@@ -1,0 +1,44 @@
+{
+  "topic": "The megamouth shark",
+  "script": "This shark wasn't discovered until 1976. A megamouth got tangled in a US Navy ship's sea anchor off Hawaii. It has a huge mouth and filters shrimp-like krill from the water. Only a few hundred have ever been seen. It may follow its food up toward the surface at night and back down by day. Adults can grow to about 5 meters long. Follow Pixel Abyss for more strange facts from the deep.",
+  "title": "The Shark Nobody Knew About Until 1976 #Shark #OceanFacts #Shorts",
+  "description": "The megamouth shark was unknown until 1976 and only a few hundred have ever been seen.\n\nFollow Pixel Abyss for more strange facts from the deep.\n\n#Megamouth #Sharks #Ocean #ScienceFacts #Shorts",
+  "last_sentence_is_cta": true,
+  "scenes": [
+    {
+      "scene": "deep_sea"
+    },
+    {
+      "scene": "submarine"
+    },
+    {
+      "scene": "fish_school"
+    },
+    {
+      "scene": "deep_sea"
+    },
+    {
+      "scene": "ocean_surface"
+    },
+    {
+      "scene": "deep_sea"
+    },
+    {
+      "scene": "jellyfish"
+    }
+  ],
+  "music_style": "deep current",
+  "stat": "ONLY A FEW HUNDRED EVER SEEN",
+  "gauge": {
+    "label": "LENGTH",
+    "value": 5,
+    "max": 6,
+    "unit": "M"
+  },
+  "hook_type": "secret",
+  "sources": [
+    "https://dlnr.hawaii.gov/sharks/?p=39",
+    "https://www.floridamuseum.ufl.edu/discover-fish/sharks/megamouths/",
+    "https://australian.museum/learn/animals/fishes/megamouth-shark-megachasma-pelagios/"
+  ]
+}

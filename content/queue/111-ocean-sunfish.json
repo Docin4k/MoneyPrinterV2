@@ -1,0 +1,44 @@
+{
+  "topic": "The ocean sunfish, heaviest bony fish",
+  "script": "This fish looks like a swimming head. Sunfish, or molas, are the heaviest bony fish known. The record, a bump-head sunfish found in 2021 near the Azores, weighed about 2,744 kg. It has no real tail; it steers with a rounded flap called a clavus. Sunfish lie flat at the surface, which may help them warm up after deep dives. One female was estimated to carry about 300 million eggs. Follow Pixel Abyss for more strange facts from the deep.",
+  "title": "The Heaviest Bony Fish in the World #Sunfish #OceanFacts #Shorts",
+  "description": "The ocean sunfish is the heaviest bony fish; the record, found in 2021, weighed about 2,700 kg.\n\nFollow Pixel Abyss for more strange facts from the deep.\n\n#Sunfish #Mola #Ocean #ScienceFacts #Shorts",
+  "last_sentence_is_cta": true,
+  "scenes": [
+    {
+      "scene": "ocean_surface"
+    },
+    {
+      "scene": "fish_school"
+    },
+    {
+      "scene": "ocean_surface"
+    },
+    {
+      "scene": "fish_school"
+    },
+    {
+      "scene": "ocean_surface"
+    },
+    {
+      "scene": "deep_sea"
+    },
+    {
+      "scene": "fish_school"
+    }
+  ],
+  "music_style": "midnight zone",
+  "stat": "ABOUT 300 MILLION EGGS IN ONE FEMALE",
+  "gauge": {
+    "label": "WEIGHT",
+    "value": 2700,
+    "max": 3000,
+    "unit": "KG"
+  },
+  "hook_type": "superlative",
+  "sources": [
+    "https://www.guinnessworldrecords.com/world-records/heaviest-bony-fish",
+    "https://www.livescience.com/heaviest-bony-fish-ever-recorded",
+    "https://australian.museum/learn/animals/fishes/ocean-sunfish-mola-mola/"
+  ]
+}

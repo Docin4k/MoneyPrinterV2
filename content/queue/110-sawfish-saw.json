@@ -1,0 +1,44 @@
+{
+  "topic": "Why sawfish have saws",
+  "script": "Why does this fish have a saw? A sawfish's long snout is covered in sensors that detect the electric fields of prey. It slashes the saw sideways to stun and pin fish. Sawfish are rays, not sharks, even though they look like sharks. Some species can grow to about 7 meters long. Every species of sawfish is critically endangered. Follow Pixel Abyss for more strange facts from the deep.",
+  "title": "The Ray With a Saw on Its Face #Sawfish #OceanFacts #Shorts",
+  "description": "A sawfish's saw senses the electric fields of prey and slashes to stun fish; all species are endangered.\n\nFollow Pixel Abyss for more strange facts from the deep.\n\n#Sawfish #Rays #Ocean #ScienceFacts #Shorts",
+  "last_sentence_is_cta": true,
+  "scenes": [
+    {
+      "scene": "coral_reef"
+    },
+    {
+      "scene": "coral_reef"
+    },
+    {
+      "scene": "fish_school"
+    },
+    {
+      "scene": "coral_reef"
+    },
+    {
+      "scene": "ocean_surface"
+    },
+    {
+      "scene": "ocean_surface"
+    },
+    {
+      "scene": "kelp_forest"
+    }
+  ],
+  "music_style": "tide pool",
+  "stat": "ALL CRITICALLY ENDANGERED",
+  "gauge": {
+    "label": "LENGTH",
+    "value": 7,
+    "max": 8,
+    "unit": "M"
+  },
+  "hook_type": "question",
+  "experiment": "question hook (2nd sample)",
+  "sources": [
+    "https://researchonline.jcu.edu.au/83682/",
+    "https://www.fisheries.noaa.gov/species/green-sawfish"
+  ]
+}

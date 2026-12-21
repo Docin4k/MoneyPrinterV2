@@ -1,0 +1,44 @@
+{
+  "topic": "The colossal squid filmed alive",
+  "script": "A colossal squid was filmed alive in 2025. It was the first confirmed footage of a live colossal squid in its deep sea home. It was a young one, only about 30 cm long, near the South Sandwich Islands. Adults are the heaviest known invertebrates; one caught in 2007 weighed about 495 kg. Their arms and tentacles have sharp hooks, and some can swivel. Scientists named the species in 1925, but had only seen dead or dying ones. Follow Pixel Abyss for more strange facts from the deep.",
+  "title": "The Colossal Squid Was Finally Filmed Alive #Squid #OceanFacts #Shorts",
+  "description": "In 2025 a young colossal squid was filmed alive in the deep sea for the first time; adults are the heaviest known invertebrates.\n\nFollow Pixel Abyss for more strange facts from the deep.\n\n#ColossalSquid #DeepSea #Ocean #ScienceFacts #Shorts",
+  "last_sentence_is_cta": true,
+  "scenes": [
+    {
+      "scene": "squid"
+    },
+    {
+      "scene": "submarine"
+    },
+    {
+      "scene": "squid"
+    },
+    {
+      "scene": "squid"
+    },
+    {
+      "scene": "squid"
+    },
+    {
+      "scene": "shipwreck"
+    },
+    {
+      "scene": "fish_school"
+    }
+  ],
+  "music_style": "bioluminescence",
+  "stat": "THE HEAVIEST INVERTEBRATE KNOWN",
+  "gauge": {
+    "label": "WEIGHT",
+    "value": 495,
+    "max": 500,
+    "unit": "KG"
+  },
+  "hook_type": "superlative",
+  "sources": [
+    "https://www.smithsonianmag.com/smart-news/check-out-the-first-confirmed-footage-of-the-colossal-squid-a-rare-and-enigmatic-deep-sea-species-180986440/",
+    "https://www.tepapa.govt.nz/discover-collections/read-watch-play/science/colossal-squid-te-papa/",
+    "https://collections.tepapa.govt.nz/topic/588"
+  ]
+}

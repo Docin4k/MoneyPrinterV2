@@ -1,0 +1,37 @@
+{
+  "topic": "The gulper eel",
+  "script": "This eel is mostly mouth. The gulper eel, or pelican eel, lives in the deep sea, often 500 meters down or more. Its loose jaw opens like a huge net to scoop up food. Despite its giant mouth, it mostly eats small shrimp-like animals. Its long, whip-like tail has a glowing tip that may help lure prey. Most are under 1 meter long, and much of that is tail. Follow Pixel Abyss for more strange facts from the deep.",
+  "title": "The Deep Sea Eel With a Pelican Mouth #DeepSea #OceanFacts #Shorts",
+  "description": "The gulper eel's huge, loose jaw scoops up food in the deep sea, though it mostly eats small shrimp-like animals.\n\nFollow Pixel Abyss for more strange facts from the deep.\n\n#GulperEel #DeepSea #Ocean #ScienceFacts #Shorts",
+  "last_sentence_is_cta": true,
+  "scenes": [
+    {
+      "scene": "deep_sea"
+    },
+    {
+      "scene": "trench"
+    },
+    {
+      "scene": "deep_sea"
+    },
+    {
+      "scene": "deep_sea"
+    },
+    {
+      "scene": "deep_sea"
+    },
+    {
+      "scene": "trench"
+    },
+    {
+      "scene": "fish_school"
+    }
+  ],
+  "music_style": "midnight zone",
+  "stat": "ITS TAIL TIP GLOWS",
+  "hook_type": "comparison",
+  "sources": [
+    "https://australian.museum/learn/animals/fishes/pelican-eel-eurypharynx-pelecanoides/",
+    "https://fishbase.org/summary/4526"
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "topic": "Orca grandmothers lead their families",
+  "script": "Orca grandmothers lead their families. Killer whales are one of very few animals known to go through menopause. Some females may live 80 years or more, decades after they stop having calves. Older females often lead their pods to salmon, especially in hard years. A 2019 study found grandchildren were more likely to survive when their grandmother was alive. Resident orca families can stay together their whole lives. Follow Pixel Abyss for more strange facts from the deep.",
+  "title": "Orcas Have Grandmothers in Charge #Orca #OceanFacts #Shorts",
+  "description": "Orca grandmothers live for decades after menopause, lead their pods to food and help their grandchildren survive.\n\nFollow Pixel Abyss for more strange facts from the deep.\n\n#Orca #KillerWhale #Ocean #ScienceFacts #Shorts",
+  "last_sentence_is_cta": true,
+  "scenes": [
+    {
+      "scene": "fish_school"
+    },
+    {
+      "scene": "whale"
+    },
+    {
+      "scene": "fish_school"
+    },
+    {
+      "scene": "fish_school"
+    },
+    {
+      "scene": "whale"
+    },
+    {
+      "scene": "ocean_surface"
+    },
+    {
+      "scene": "kelp_forest"
+    }
+  ],
+  "music_style": "tide pool",
+  "stat": "THEY LEAD THE POD TO SALMON",
+  "gauge": {
+    "label": "LIFESPAN",
+    "value": 80,
+    "max": 100,
+    "unit": "YRS"
+  },
+  "hook_type": "secret",
+  "sources": [
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC6377038",
+    "https://www.nhm.ac.uk/discover/killer-whale-behaviour-shows-granny-knows-best.html",
+    "https://www.whaleresearch.com/post/killer-whales-give-new-insight-into-the-evolution-of-menopause"
+  ]
+}

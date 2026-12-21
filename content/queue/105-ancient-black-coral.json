@@ -1,0 +1,42 @@
+{
+  "topic": "Black corals thousands of years old",
+  "script": "Some corals are over 4,000 years old. Deep sea black corals off Hawaii have been dated to more than 4,000 years old. They grow extremely slowly, only a tiny fraction of a millimeter thicker each year. That makes them among the oldest living animals on Earth. Black coral is named for its dark skeleton; the living tissue can be colorful. Each coral is a colony of many tiny animals called polyps. Follow Pixel Abyss for more strange facts from the deep.",
+  "title": "Black Coral Grows for Thousands of Years #Coral #OceanFacts #Shorts",
+  "description": "Deep sea black corals off Hawaii have been dated to more than 4,000 years old, among the oldest living animals.\n\nFollow Pixel Abyss for more strange facts from the deep.\n\n#Coral #DeepSea #Ocean #ScienceFacts #Shorts",
+  "last_sentence_is_cta": true,
+  "scenes": [
+    {
+      "scene": "coral_reef"
+    },
+    {
+      "scene": "submarine"
+    },
+    {
+      "scene": "coral_reef"
+    },
+    {
+      "scene": "coral_reef"
+    },
+    {
+      "scene": "coral_reef"
+    },
+    {
+      "scene": "coral_reef"
+    },
+    {
+      "scene": "jellyfish"
+    }
+  ],
+  "music_style": "kelp drift",
+  "stat": "FOUND DEEP OFF HAWAII",
+  "gauge": {
+    "label": "AGE",
+    "value": 4000,
+    "max": 5000,
+    "unit": "YRS"
+  },
+  "hook_type": "superlative",
+  "sources": [
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC2663997"
+  ]
+}

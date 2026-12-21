@@ -30,3 +30,32 @@ experiments, rejections and their reasons, dropped topics.
   remora facts were confirmed from well-known references rather than a fresh search.
 - Visual QA: no rejections. Too many scripts use "secret" (9 of 14); spread hook types next week.
 - Dropped topics: none.
+
+## 2026-12-20 weekly run (099-112)
+
+| # | Title | Hook type |
+|---|---|---|
+| 099 | The Colossal Squid Was Finally Filmed Alive | superlative |
+| 100 | The Fish That Walks Out of Water | secret (experiment: very short hook) |
+| 101 | Scientists Are Decoding Sperm Whale Clicks | secret |
+| 102 | Orcas Have Grandmothers in Charge | secret |
+| 103 | The Deep Sea Eel With a Pelican Mouth | comparison |
+| 104 | The Giant Bug of the Deep Sea | impossible_number |
+| 105 | Black Coral Grows for Thousands of Years | superlative |
+| 106 | The Ship That First Sounded the Deepest Trench | superlative |
+| 107 | Why Divers Can Breathe Underwater | secret (experiment: famous person) |
+| 108 | The Rainbow Animals That Aren't Jellyfish | myth_bust |
+| 109 | The Shark Nobody Knew About Until 1976 | secret |
+| 110 | The Ray With a Saw on Its Face | question (experiment) |
+| 111 | The Heaviest Bony Fish in the World | superlative |
+| 112 | Walruses Use Their Tusks to Climb | impossible_number |
+
+- Hook rules: all 14 openings passed on the first draft.
+- Fact check (separate agent, web sources): 0 cuts, 13 hedges across 11 scripts (colossal squid
+  hooks, mudskipper leaping is only some species, orca lifespan "may", HMS Challenger title,
+  Cousteau "modern" scuba, megamouth sea anchor, sawfish now all Critically Endangered (IUCN 2023),
+  sunfish record was a bump-head sunfish at 2,744 kg, walrus clams "a meal" not "at once").
+  Sources are stored in each script.
+- Visual QA: 2 rejections fixed by changing scenes: 109 megamouth and 110 sawfish showed the great
+  white shark sprite (sawfish says "rays, not sharks"); now deep sea and reef scenes.
+- Dropped topics: none. Hook types are better spread this week (5 secret, down from 9).

@@ -1,0 +1,44 @@
+{
+  "topic": "Walruses use their tusks to climb",
+  "script": "A walrus can eat thousands of clams a meal. It finds them with hundreds of sensitive whiskers on its snout. Then it sucks the soft clam out of its shell. Its tusks are giant teeth that can grow up to about 1 meter long. Walruses dig their tusks into the ice to pull themselves out of the water. Their scientific name means tooth-walking sea horse. Follow Pixel Abyss for more strange facts from the deep.",
+  "title": "Walruses Use Their Tusks to Climb #Walrus #OceanFacts #Shorts",
+  "description": "Walruses find clams with sensitive whiskers, suck them out of their shells and haul themselves onto ice with their tusks.\n\nFollow Pixel Abyss for more strange facts from the deep.\n\n#Walrus #Arctic #Ocean #ScienceFacts #Shorts",
+  "last_sentence_is_cta": true,
+  "scenes": [
+    {
+      "scene": "ocean_surface"
+    },
+    {
+      "scene": "kelp_forest"
+    },
+    {
+      "scene": "ocean_surface"
+    },
+    {
+      "scene": "whale"
+    },
+    {
+      "scene": "ocean_surface"
+    },
+    {
+      "scene": "ocean_surface"
+    },
+    {
+      "scene": "deep_sea"
+    }
+  ],
+  "music_style": "sonar",
+  "stat": "HUNDREDS OF SENSITIVE WHISKERS",
+  "gauge": {
+    "label": "TUSKS",
+    "value": 1,
+    "max": 1.2,
+    "unit": "M"
+  },
+  "hook_type": "impossible_number",
+  "sources": [
+    "https://seaworld.org/animals/all-about/walrus/diet/",
+    "https://www.pbs.org/wnet/nature/blog/walrus-fact-sheet",
+    "https://adfg.alaska.gov/static/education/wns/walrus.pdf"
+  ]
+}

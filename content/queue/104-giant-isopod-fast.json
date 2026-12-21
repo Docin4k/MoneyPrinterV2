@@ -1,0 +1,43 @@
+{
+  "topic": "The giant isopod that stopped eating",
+  "script": "One giant isopod didn't eat for 5 years. It lived at an aquarium in Japan and refused food from 2009 until it died in 2014. Giant isopods are deep sea relatives of the pill bugs in your garden. They can grow up to about 50 cm long. In the wild, food is rare, so they feast when a dead animal sinks to the bottom. Scientists think they store energy and use it very slowly. Follow Pixel Abyss for more strange facts from the deep.",
+  "title": "The Giant Bug of the Deep Sea #Isopod #OceanFacts #Shorts",
+  "description": "Giant isopods are deep sea relatives of pill bugs; one in a Japanese aquarium went 5 years without eating.\n\nFollow Pixel Abyss for more strange facts from the deep.\n\n#GiantIsopod #DeepSea #Ocean #ScienceFacts #Shorts",
+  "last_sentence_is_cta": true,
+  "scenes": [
+    {
+      "scene": "deep_sea"
+    },
+    {
+      "scene": "submarine"
+    },
+    {
+      "scene": "trench"
+    },
+    {
+      "scene": "deep_sea"
+    },
+    {
+      "scene": "whale"
+    },
+    {
+      "scene": "deep_sea"
+    },
+    {
+      "scene": "deep_sea"
+    }
+  ],
+  "music_style": "sonar",
+  "stat": "RELATIVES OF GARDEN PILL BUGS",
+  "gauge": {
+    "label": "NO FOOD",
+    "value": 5,
+    "max": 6,
+    "unit": "YRS"
+  },
+  "hook_type": "impossible_number",
+  "sources": [
+    "https://www.npr.org/blogs/krulwich/2014/02/22/280249001/i-wont-eat-you-cant-make-me-and-they-couldnt",
+    "https://www.nhm.ac.uk/discover/giant-isopods-curious-crustaceans-on-the-ocean-floor.html"
+  ]
+}

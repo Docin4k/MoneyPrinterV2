@@ -17,6 +17,9 @@ closes it with a result after at least 5 videos.)
 - 2026-12-14 question hook: 087 bluefin-tuna-warm
 - 2026-12-14 very short hook (4 words): 096 remora-suction-disc
 - 2026-12-14 famous person named in the hook: 093 endurance-found
+- 2026-12-20 question hook (2nd sample): 110 sawfish-saw
+- 2026-12-20 very short hook (2nd sample): 100 mudskipper-walks
+- 2026-12-20 famous person (2nd sample): 107 cousteau-aqualung
 
 ## Checks learned
 - 2026-11: Long single words (e.g. a long name) can overflow the title box;
@@ -36,3 +39,12 @@ closes it with a result after at least 5 videos.)
   ("all 28 men of the Endurance crew").
 - 2026-12-14: There are no scenes for seabirds, sea spiders or seadragons yet;
   their videos use the nearest scene. Don't describe what's on screen in the captions.
+- 2026-12-20: The shark scene is a great white. Don't use it for other sharks or
+  shark-like animals (megamouth, sawfish); a sawfish script that says "rays, not
+  sharks" must not show a shark.
+- 2026-12-20: Conservation status changes; check the latest IUCN assessment
+  (all five sawfish became Critically Endangered in 2023).
+- 2026-12-20: Record holders can be a related species (the 2021 heaviest bony fish
+  was a bump-head sunfish, not Mola mola); name the exact species or use the genus.
+- 2026-12-20: "At once" and "first" are risky in hooks (walrus clams per meal,
+  Cousteau helped invent *modern* scuba); check them before writing the hook.
