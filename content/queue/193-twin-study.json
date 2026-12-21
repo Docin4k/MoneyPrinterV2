@@ -1,0 +1,47 @@
+{
+  "topic": "NASA's twin study",
+  "script": "NASA sent one twin to space for a year. Scott Kelly spent 340 days on the space station, while his twin Mark stayed on Earth. Comparing them showed how a long spaceflight changes the body. Scott's telomeres, the caps on his chromosomes, got longer in space, then shortened after he returned. Most of the changes in his body went back to normal within months of landing. The results, published in 2019, help plan long missions to Mars. Follow WonderBytes for more facts that sound fake but are true.",
+  "title": "What a Year in Space Did to a Twin #Astronaut #SpaceFacts #Shorts",
+  "description": "NASA compared astronaut Scott Kelly after 340 days in space with his twin Mark on Earth; most changes returned to normal.\n\nFollow WonderBytes for more facts that sound fake but are true.\n\n#TwinStudy #Astronaut #Space #ScienceFacts #Shorts",
+  "last_sentence_is_cta": true,
+  "scenes": [
+    {
+      "scene": "orbit"
+    },
+    {
+      "scene": "orbit"
+    },
+    {
+      "scene": "planet",
+      "preset": "earth"
+    },
+    {
+      "scene": "orbit"
+    },
+    {
+      "scene": "planet",
+      "preset": "earth",
+      "radius": 45,
+      "y": 200
+    },
+    {
+      "scene": "planet",
+      "preset": "mars"
+    },
+    {
+      "scene": "nebula"
+    }
+  ],
+  "music_style": "music box",
+  "stat": "SCOTT FLEW, MARK STAYED HOME",
+  "gauge": {
+    "label": "IN SPACE",
+    "value": 340,
+    "max": 365,
+    "unit": "DAYS"
+  },
+  "hook_type": "secret",
+  "sources": [
+    "https://pubmed.ncbi.nlm.nih.gov/30975860/"
+  ]
+}

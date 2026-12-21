@@ -1,0 +1,36 @@
+{
+  "topic": "Objects from other star systems",
+  "script": "Objects from other stars fly past us. The first known one, Oumuamua, was spotted in 2017. It had an odd, stretched shape, and it sped up slightly in a way scientists still debate. The second, in 2019, was a comet named Borisov. In 2025, a third one, the comet 3I/ATLAS, was found. We know they come from outside because they move too fast for the Sun's gravity to hold them. Follow WonderBytes for more facts that sound fake but are true.",
+  "title": "The First Visitor From Another Star #Comet #SpaceFacts #Shorts",
+  "description": "Three objects from other star systems have been found passing through ours: Oumuamua in 2017, Borisov in 2019 and 3I/ATLAS in 2025.\n\nFollow WonderBytes for more facts that sound fake but are true.\n\n#Oumuamua #Interstellar #Astronomy #ScienceFacts #Shorts",
+  "last_sentence_is_cta": true,
+  "scenes": [
+    {
+      "scene": "asteroids"
+    },
+    {
+      "scene": "asteroids"
+    },
+    {
+      "scene": "asteroids"
+    },
+    {
+      "scene": "comet"
+    },
+    {
+      "scene": "comet"
+    },
+    {
+      "scene": "sun"
+    },
+    {
+      "scene": "comet"
+    }
+  ],
+  "music_style": "chill",
+  "stat": "TOO FAST TO BE TRAPPED BY THE SUN",
+  "hook_type": "superlative",
+  "sources": [
+    "https://arxiv.org/html/2507.02757v2"
+  ]
+}

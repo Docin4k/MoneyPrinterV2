@@ -1,0 +1,39 @@
+{
+  "topic": "Astronauts see flashes of light",
+  "script": "Astronauts see flashes with their eyes shut. Apollo crews first reported these mysterious streaks and sparks of light. Scientists think they're caused by cosmic rays, fast particles from space, hitting the eye or brain. On Earth, our atmosphere and magnetic field block most of these particles. Astronauts on the space station still report seeing them, often when trying to sleep. Cosmic rays are one of the big health risks for future trips to Mars. Follow WonderBytes for more facts that sound fake but are true.",
+  "title": "The Light Show Only Astronauts Can See #Astronaut #SpaceFacts #Shorts",
+  "description": "Astronauts see flashes of light even with their eyes closed, probably from cosmic rays hitting the eye or brain.\n\nFollow WonderBytes for more facts that sound fake but are true.\n\n#Astronaut #CosmicRays #Space #ScienceFacts #Shorts",
+  "last_sentence_is_cta": true,
+  "scenes": [
+    {
+      "scene": "orbit"
+    },
+    {
+      "scene": "rocket"
+    },
+    {
+      "scene": "starfield"
+    },
+    {
+      "scene": "planet",
+      "preset": "earth"
+    },
+    {
+      "scene": "orbit"
+    },
+    {
+      "scene": "planet",
+      "preset": "mars"
+    },
+    {
+      "scene": "nebula"
+    }
+  ],
+  "music_style": "march",
+  "stat": "PROBABLY CAUSED BY COSMIC RAYS",
+  "hook_type": "secret",
+  "sources": [
+    "https://www.nasa.gov/wp-content/uploads/2021/11/seeingcosmicraysinspace.pdf",
+    "https://www.sciencenews.org/article/cosmic-rays-apollo-astronauts-light-flashes"
+  ]
+}

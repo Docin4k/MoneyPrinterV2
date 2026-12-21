@@ -1,0 +1,47 @@
+{
+  "topic": "You can see Jupiter's moons with binoculars",
+  "script": "You can see Jupiter's moons with binoculars. Galileo first spotted four of them in 1610 with a simple telescope. They look like tiny stars lined up beside Jupiter. Night by night, they change places as they orbit the planet. Seeing them circle Jupiter helped show that not everything orbits Earth. The four are Io, Europa, Ganymede and Callisto. Follow WonderBytes for more facts that sound fake but are true.",
+  "title": "Galileo's Discovery You Can Repeat at Home #Jupiter #SpaceFacts #Shorts",
+  "description": "Jupiter's four big moons, first seen by Galileo in 1610, are visible with ordinary binoculars.\n\nFollow WonderBytes for more facts that sound fake but are true.\n\n#Jupiter #Galileo #Astronomy #ScienceFacts #Shorts",
+  "last_sentence_is_cta": true,
+  "scenes": [
+    {
+      "scene": "planet",
+      "preset": "jupiter"
+    },
+    {
+      "scene": "planet",
+      "preset": "jupiter",
+      "radius": 45,
+      "y": 200
+    },
+    {
+      "scene": "planet",
+      "preset": "io"
+    },
+    {
+      "scene": "planet",
+      "preset": "europa"
+    },
+    {
+      "scene": "planet",
+      "preset": "jupiter",
+      "radius": 80,
+      "y": 225
+    },
+    {
+      "scene": "planet",
+      "preset": "ganymede"
+    },
+    {
+      "scene": "galaxy"
+    }
+  ],
+  "music_style": "space ambient",
+  "stat": "THEY SHIFT PLACES NIGHT BY NIGHT",
+  "hook_type": "you_hook",
+  "experiment": "you_hook (2nd sample)",
+  "sources": [
+    "https://science.nasa.gov/jupiter/jupiter-moons/"
+  ]
+}

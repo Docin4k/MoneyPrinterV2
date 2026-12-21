@@ -1,0 +1,54 @@
+{
+  "topic": "Hyperion, Saturn's sponge-like moon",
+  "script": "This moon looks like a giant sponge. Hyperion, a moon of Saturn, is covered in deep, sharp-edged craters. Scientists think it's very porous, with a large part of it empty space. It's lumpy, not round, and about 360 km across at its longest. It tumbles chaotically, so its spin is impossible to predict precisely. The Cassini spacecraft took close-up photos of it in 2005. Follow WonderBytes for more facts that sound fake but are true.",
+  "title": "Saturn's Moon That Tumbles Out of Control #Saturn #SpaceFacts #Shorts",
+  "description": "Saturn's moon Hyperion looks like a sponge, is probably very porous and tumbles chaotically.\n\nFollow WonderBytes for more facts that sound fake but are true.\n\n#Saturn #Hyperion #Astronomy #ScienceFacts #Shorts",
+  "last_sentence_is_cta": true,
+  "scenes": [
+    {
+      "scene": "planet",
+      "preset": "ceres",
+      "radius": 80,
+      "y": 225
+    },
+    {
+      "scene": "planet",
+      "preset": "saturn"
+    },
+    {
+      "scene": "planet",
+      "preset": "ceres"
+    },
+    {
+      "scene": "planet",
+      "preset": "ceres",
+      "radius": 45,
+      "y": 200
+    },
+    {
+      "scene": "asteroids"
+    },
+    {
+      "scene": "planet",
+      "preset": "saturn",
+      "radius": 45,
+      "y": 200
+    },
+    {
+      "scene": "starfield"
+    }
+  ],
+  "music_style": "waltz",
+  "stat": "IT'S PROBABLY PARTLY EMPTY SPACE",
+  "gauge": {
+    "label": "LENGTH",
+    "value": 360,
+    "max": 400,
+    "unit": "KM"
+  },
+  "hook_type": "secret",
+  "sources": [
+    "https://www.scientificamerican.com/article/saturns-moon-hyperion-porous-like-sponge/",
+    "https://www.esa.int/Science_Exploration/Space_Science/Cassini-Huygens/Cassini_s_Hyperion_fly-by"
+  ]
+}

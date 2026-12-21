@@ -1,0 +1,48 @@
+{
+  "topic": "Why the Moon turns red in a lunar eclipse",
+  "script": "Why does the Moon turn red? During a total lunar eclipse, Earth blocks direct sunlight from reaching the Moon. But Earth's air bends some sunlight around the planet and onto the Moon. The air scatters away most blue light, so mostly red light gets through. In a way, the Moon is lit by every sunrise and sunset on Earth at once. Unlike a solar eclipse, a lunar eclipse is safe to watch with your bare eyes. Follow WonderBytes for more facts that sound fake but are true.",
+  "title": "What Makes a Blood Moon Red #Moon #SpaceFacts #Shorts",
+  "description": "In a total lunar eclipse, Earth's atmosphere bends reddened sunlight onto the Moon, as if lit by every sunrise and sunset at once.\n\nFollow WonderBytes for more facts that sound fake but are true.\n\n#BloodMoon #LunarEclipse #Astronomy #ScienceFacts #Shorts",
+  "last_sentence_is_cta": true,
+  "scenes": [
+    {
+      "scene": "planet",
+      "preset": "moon"
+    },
+    {
+      "scene": "planet",
+      "preset": "earth"
+    },
+    {
+      "scene": "planet",
+      "preset": "earth",
+      "radius": 80,
+      "y": 225
+    },
+    {
+      "scene": "sun"
+    },
+    {
+      "scene": "planet",
+      "preset": "earth",
+      "radius": 45,
+      "y": 200
+    },
+    {
+      "scene": "planet",
+      "preset": "moon",
+      "radius": 80,
+      "y": 225
+    },
+    {
+      "scene": "galaxy"
+    }
+  ],
+  "music_style": "boss battle",
+  "stat": "SAFE TO WATCH WITH BARE EYES",
+  "hook_type": "question",
+  "experiment": "question hook (2nd sample)",
+  "sources": [
+    "https://science.nasa.gov/moon/lunar-eclipses/"
+  ]
+}

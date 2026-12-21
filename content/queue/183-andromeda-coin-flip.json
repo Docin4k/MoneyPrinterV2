@@ -1,0 +1,43 @@
+{
+  "topic": "The Milky Way may not merge with Andromeda",
+  "script": "We may never crash into Andromeda. For decades, astronomers expected our galaxy to merge with Andromeda in about 5 billion years. One 2025 study using newer data found only about a 50% chance of a merger in the next 10 billion years. Andromeda is about 2.5 million light-years away and moving toward us. Even if the galaxies merge, their stars are so far apart that almost none would collide. Other nearby galaxies tug on both of them, and that changes the odds. Follow WonderBytes for more facts that sound fake but are true.",
+  "title": "Our Galaxy's Big Crash May Be a Coin Flip #Galaxy #SpaceFacts #Shorts",
+  "description": "A 2025 study found only about a 50% chance that the Milky Way and Andromeda merge in the next 10 billion years.\n\nFollow WonderBytes for more facts that sound fake but are true.\n\n#Andromeda #MilkyWay #Astronomy #ScienceFacts #Shorts",
+  "last_sentence_is_cta": true,
+  "scenes": [
+    {
+      "scene": "galaxy"
+    },
+    {
+      "scene": "galaxy"
+    },
+    {
+      "scene": "starfield"
+    },
+    {
+      "scene": "galaxy"
+    },
+    {
+      "scene": "nebula"
+    },
+    {
+      "scene": "galaxy"
+    },
+    {
+      "scene": "comet"
+    }
+  ],
+  "music_style": "chill",
+  "stat": "A 2025 STUDY CHANGED THE ODDS",
+  "gauge": {
+    "label": "MERGE ODDS",
+    "value": 50,
+    "max": 100,
+    "unit": "%"
+  },
+  "hook_type": "myth_bust",
+  "sources": [
+    "https://esahubble.org/news/heic2508/",
+    "https://arxiv.org/abs/2603.22863"
+  ]
+}

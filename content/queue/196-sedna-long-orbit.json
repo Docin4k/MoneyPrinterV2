@@ -1,0 +1,52 @@
+{
+  "topic": "Sedna's 11,000-year orbit",
+  "script": "One world takes about 11,000 years to orbit. It's called Sedna, a small icy world found in 2003. At its farthest, it's hundreds of times farther from the Sun than Earth is. It's one of the reddest objects in the solar system. It's heading toward its closest point to the Sun, which it will reach around 2076. Its strange orbit might come from a passing star or an unseen planet. Follow WonderBytes for more facts that sound fake but are true.",
+  "title": "Sedna Comes Closest in 2076 #Sedna #SpaceFacts #Shorts",
+  "description": "Sedna, an icy world found in 2003, takes about 11,000 years to orbit the Sun and reaches its closest point around 2076.\n\nFollow WonderBytes for more facts that sound fake but are true.\n\n#Sedna #DwarfPlanet #Astronomy #ScienceFacts #Shorts",
+  "last_sentence_is_cta": true,
+  "scenes": [
+    {
+      "scene": "planet",
+      "preset": "mars",
+      "radius": 45,
+      "y": 200
+    },
+    {
+      "scene": "planet",
+      "preset": "mars"
+    },
+    {
+      "scene": "sun"
+    },
+    {
+      "scene": "planet",
+      "preset": "mars",
+      "radius": 80,
+      "y": 225
+    },
+    {
+      "scene": "planet",
+      "preset": "mars",
+      "radius": 45,
+      "y": 200
+    },
+    {
+      "scene": "starfield"
+    },
+    {
+      "scene": "starfield"
+    }
+  ],
+  "music_style": "boss battle",
+  "stat": "ONE OF THE REDDEST THINGS AROUND THE SUN",
+  "gauge": {
+    "label": "ONE ORBIT",
+    "value": 11000,
+    "max": 12000,
+    "unit": "YRS"
+  },
+  "hook_type": "impossible_number",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Sedna_(dwarf_planet)"
+  ]
+}

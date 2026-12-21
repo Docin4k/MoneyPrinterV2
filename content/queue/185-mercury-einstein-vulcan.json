@@ -1,0 +1,44 @@
+{
+  "topic": "Mercury's orbit proved Einstein right",
+  "script": "Mercury proved Einstein right. Mercury's oval orbit slowly turns, tracing a rosette pattern around the Sun. Newton's laws explained most of that turning, but not all of it. Some astronomers even searched for a hidden planet, called Vulcan, to explain the rest. In 1915, Einstein's general relativity explained the missing amount exactly. There was no Vulcan: the extra turn comes from the Sun's gravity bending space and time. Follow WonderBytes for more facts that sound fake but are true.",
+  "title": "The Planet That Never Existed #Mercury #SpaceFacts #Shorts",
+  "description": "A tiny extra turning of Mercury's orbit led astronomers to hunt for a planet called Vulcan, until Einstein's relativity explained it in 1915.\n\nFollow WonderBytes for more facts that sound fake but are true.\n\n#Mercury #Einstein #Physics #ScienceFacts #Shorts",
+  "last_sentence_is_cta": true,
+  "scenes": [
+    {
+      "scene": "planet",
+      "preset": "mercury"
+    },
+    {
+      "scene": "sun"
+    },
+    {
+      "scene": "planet",
+      "preset": "mercury",
+      "radius": 45,
+      "y": 200
+    },
+    {
+      "scene": "starfield"
+    },
+    {
+      "scene": "planet",
+      "preset": "mercury",
+      "radius": 80,
+      "y": 225
+    },
+    {
+      "scene": "sun"
+    },
+    {
+      "scene": "nebula"
+    }
+  ],
+  "music_style": "music box",
+  "stat": "SOLVED BY GENERAL RELATIVITY, 1915",
+  "hook_type": "secret",
+  "experiment": "very short hook (2nd sample)",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Tests_of_general_relativity#Perihelion_precession_of_Mercury"
+  ]
+}

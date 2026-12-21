@@ -1,0 +1,50 @@
+{
+  "topic": "Venus is covered in volcanoes",
+  "script": "Venus has around 85,000 volcanoes. A 2023 study mapped them using radar images from NASA's Magellan spacecraft. Most are small, but some are huge shield volcanoes like those in Hawaii. In 2023, scientists also spotted a vent that changed shape between radar images from 1991. That suggests Venus may still have erupting volcanoes today. Thick clouds hide the surface, so we map it with radar. Follow WonderBytes for more facts that sound fake but are true.",
+  "title": "Venus May Still Have Erupting Volcanoes #Venus #SpaceFacts #Shorts",
+  "description": "A 2023 study counted about 85,000 volcanoes on Venus, and old radar images suggest some may still be active.\n\nFollow WonderBytes for more facts that sound fake but are true.\n\n#Venus #Volcanoes #Astronomy #ScienceFacts #Shorts",
+  "last_sentence_is_cta": true,
+  "scenes": [
+    {
+      "scene": "surface",
+      "preset": "venus",
+      "volcano": true
+    },
+    {
+      "scene": "planet",
+      "preset": "venus"
+    },
+    {
+      "scene": "surface",
+      "preset": "venus",
+      "volcano": true
+    },
+    {
+      "scene": "planet",
+      "preset": "venus",
+      "radius": 80,
+      "y": 225
+    },
+    {
+      "scene": "surface",
+      "preset": "venus",
+      "volcano": true
+    },
+    {
+      "scene": "planet",
+      "preset": "venus",
+      "radius": 45,
+      "y": 200
+    },
+    {
+      "scene": "comet"
+    }
+  ],
+  "music_style": "funk",
+  "stat": "SEEN BY RADAR THROUGH THICK CLOUDS",
+  "hook_type": "superlative",
+  "sources": [
+    "https://source.washu.edu/2023/03/scientists-share-comprehensive-map-of-volcanoes-on-venus-all-85000-of-them/",
+    "https://www.sciencenews.org/article/venus-thousands-volcanoes-map"
+  ]
+}

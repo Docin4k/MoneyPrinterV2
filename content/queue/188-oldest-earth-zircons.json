@@ -1,0 +1,49 @@
+{
+  "topic": "The oldest pieces of Earth",
+  "script": "The oldest bits of Earth are tiny crystals. Zircon crystals from the Jack Hills in Western Australia are about 4.4 billion years old. That's only about 150 million years after Earth formed. Each one is about the size of a fine grain of sand, but extremely tough. Their chemistry hints that liquid water may have existed on Earth very early. Scientists date them using the slow radioactive decay of uranium inside them. Follow WonderBytes for more facts that sound fake but are true.",
+  "title": "The Oldest Pieces of Earth Are in Australia #Earth #SpaceFacts #Shorts",
+  "description": "Zircon crystals from Western Australia are about 4.4 billion years old, the oldest known pieces of Earth.\n\nFollow WonderBytes for more facts that sound fake but are true.\n\n#Earth #Geology #Science #ScienceFacts #Shorts",
+  "last_sentence_is_cta": true,
+  "scenes": [
+    {
+      "scene": "planet",
+      "preset": "earth"
+    },
+    {
+      "scene": "planet",
+      "preset": "earth",
+      "radius": 80,
+      "y": 225
+    },
+    {
+      "scene": "planet",
+      "preset": "lava"
+    },
+    {
+      "scene": "planet",
+      "preset": "earth",
+      "radius": 45,
+      "y": 200
+    },
+    {
+      "scene": "planet",
+      "preset": "earth"
+    },
+    {
+      "scene": "planet",
+      "preset": "lava",
+      "radius": 45,
+      "y": 200
+    },
+    {
+      "scene": "starfield"
+    }
+  ],
+  "music_style": "adventure",
+  "stat": "FOUND IN THE JACK HILLS",
+  "hook_type": "superlative",
+  "sources": [
+    "https://ui.adsabs.harvard.edu/abs/2001Natur.409..175W/abstract",
+    "https://www.npr.org/2014/02/24/280888059/at-4-4-billion-years-old-oz-crystals-confirmed-as-worlds-oldest"
+  ]
+}

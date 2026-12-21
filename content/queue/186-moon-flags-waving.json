@@ -1,0 +1,45 @@
+{
+  "topic": "Why the Moon flags look like they wave",
+  "script": "The Moon flags didn't wave in the wind. There's no wind on the Moon, so NASA put a rod along the top to hold each flag out. The ripples came from the flag being folded up for the trip. When astronauts twisted the pole, the flag swung, and with no air it kept moving longer. The Apollo 11 flag was knocked over by engine exhaust when the astronauts left. Orbiter photos from 2012 show shadows from most of the other flags, still standing. Follow WonderBytes for more facts that sound fake but are true.",
+  "title": "Why the Moon Flag Looks Like It's Waving #Moon #Apollo #Shorts",
+  "description": "The Apollo flags were held out by a rod, and their ripples came from folding; most are still standing.\n\nFollow WonderBytes for more facts that sound fake but are true.\n\n#Apollo #Moon #Space #ScienceFacts #Shorts",
+  "last_sentence_is_cta": true,
+  "scenes": [
+    {
+      "scene": "surface",
+      "preset": "moon",
+      "footprints": true
+    },
+    {
+      "scene": "surface",
+      "preset": "moon"
+    },
+    {
+      "scene": "surface",
+      "preset": "moon",
+      "footprints": true
+    },
+    {
+      "scene": "surface",
+      "preset": "moon",
+      "rover": true
+    },
+    {
+      "scene": "rocket"
+    },
+    {
+      "scene": "planet",
+      "preset": "moon"
+    },
+    {
+      "scene": "galaxy"
+    }
+  ],
+  "music_style": "space ambient",
+  "stat": "A ROD HELD EACH FLAG OUT",
+  "hook_type": "myth_bust",
+  "sources": [
+    "https://www.nasa.gov/history/alsj/ApolloFlags-Condition.html",
+    "https://www.space.com/16798-american-flags-moon-apollo-photos.html"
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "topic": "Asteroid 2024 YR4 will miss Earth and the Moon",
+  "script": "An asteroid will just miss the Moon in 2032. It's called 2024 YR4, and it's about 60 meters wide. In early 2025, it briefly had a higher chance of hitting Earth than any asteroid its size on record. New observations then ruled out an Earth impact. In 2026, Webb telescope data ruled out a Moon impact too. It should pass about 21,000 km from the Moon in December 2032. Follow WonderBytes for more facts that sound fake but are true.",
+  "title": "The Asteroid That Will Just Miss the Moon #Asteroid #SpaceFacts #Shorts",
+  "description": "Asteroid 2024 YR4 once had a record chance of hitting Earth for its size; 2026 Webb data ruled out hitting Earth or the Moon.\n\nFollow WonderBytes for more facts that sound fake but are true.\n\n#Asteroid #Moon #Astronomy #ScienceFacts #Shorts",
+  "last_sentence_is_cta": true,
+  "scenes": [
+    {
+      "scene": "asteroids"
+    },
+    {
+      "scene": "asteroids"
+    },
+    {
+      "scene": "planet",
+      "preset": "earth"
+    },
+    {
+      "scene": "telescope"
+    },
+    {
+      "scene": "telescope"
+    },
+    {
+      "scene": "planet",
+      "preset": "moon",
+      "radius": 80,
+      "y": 225
+    },
+    {
+      "scene": "comet"
+    }
+  ],
+  "music_style": "funk",
+  "stat": "EARTH IS SAFE FROM THIS ONE",
+  "gauge": {
+    "label": "MISS BY",
+    "value": 21000,
+    "max": 25000,
+    "unit": "KM"
+  },
+  "hook_type": "countdown",
+  "experiment": "countdown hook (2nd sample)",
+  "sources": [
+    "https://science.nasa.gov/blogs/planetary-defense/2026/03/05/new-nasa-asteroid-observations-eliminate-chance-of-2032-lunar-impact/",
+    "https://www.scientificamerican.com/article/notorious-asteroid-2024-yr4-wont-crash-into-the-moon-after-all/"
+  ]
+}

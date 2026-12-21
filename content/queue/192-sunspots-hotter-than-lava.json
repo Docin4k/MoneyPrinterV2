@@ -1,0 +1,44 @@
+{
+  "topic": "Sunspots are dark but very hot",
+  "script": "Sunspots are dark but hotter than lava. They look dark only because the surface around them is even hotter. A sunspot can be around 3,500 degrees Celsius, while the surface is about 5,500. Some sunspots are bigger than the whole Earth. They form where strong magnetic fields block heat from rising. Never look at the Sun directly; astronomers view sunspots with special filters. Follow WonderBytes for more facts that sound fake but are true.",
+  "title": "Some Sunspots Are Bigger Than Earth #Sun #SpaceFacts #Shorts",
+  "description": "Sunspots are around 3,500 degrees Celsius, hotter than lava, and look dark only next to the even hotter surface.\n\nFollow WonderBytes for more facts that sound fake but are true.\n\n#Sun #Sunspots #Astronomy #ScienceFacts #Shorts",
+  "last_sentence_is_cta": true,
+  "scenes": [
+    {
+      "scene": "sun"
+    },
+    {
+      "scene": "sun"
+    },
+    {
+      "scene": "sun"
+    },
+    {
+      "scene": "planet",
+      "preset": "earth"
+    },
+    {
+      "scene": "sun"
+    },
+    {
+      "scene": "telescope"
+    },
+    {
+      "scene": "starfield"
+    }
+  ],
+  "music_style": "waltz",
+  "stat": "CAUSED BY TANGLED MAGNETIC FIELDS",
+  "gauge": {
+    "label": "SPOT TEMP",
+    "value": 3500,
+    "max": 6000,
+    "unit": "C"
+  },
+  "hook_type": "comparison",
+  "sources": [
+    "https://solarscience.msfc.nasa.gov/feature1.shtml",
+    "https://scied.ucar.edu/learning-zone/sun-space-weather/sunspots"
+  ]
+}
